@@ -1,0 +1,186 @@
+{
+  "checkpoint": "6b_analysis",
+  "item1_reweighted_leak_ALL_methods_nonclinical": {
+    "A0": 0.306,
+    "OURS": 0.235,
+    "A2": 0.109,
+    "B3": 0.257,
+    "CEILING": 0.0
+  },
+  "item1_note": "A2 (0.109) < OURS (0.235) on the reweighted headline BECAUSE k*=1 dominates and A2 over-deletes; see precision/collateral -> it is a Pareto tradeoff",
+  "item1_precision_recall_collateral": {
+    "OURS": {
+      "1": {
+        "mean_deleted": 0.82,
+        "precision": 0.64,
+        "leak": 0.18,
+        "collateral_per_target": 0.0
+      },
+      "2": {
+        "mean_deleted": 2.0,
+        "precision": 0.83,
+        "leak": 0.17,
+        "collateral_per_target": 0.0
+      },
+      "3": {
+        "mean_deleted": 2.29,
+        "precision": 0.91,
+        "leak": 0.71,
+        "collateral_per_target": 0.0
+      },
+      "4": {
+        "mean_deleted": 3.23,
+        "precision": 0.93,
+        "leak": 0.69,
+        "collateral_per_target": 0.0
+      }
+    },
+    "A2": {
+      "1": {
+        "mean_deleted": 3.0,
+        "precision": 0.33,
+        "leak": 0.0,
+        "collateral_per_target": 0.86
+      },
+      "2": {
+        "mean_deleted": 3.0,
+        "precision": 0.67,
+        "leak": 0.06,
+        "collateral_per_target": 0.11
+      },
+      "3": {
+        "mean_deleted": 3.0,
+        "precision": 0.57,
+        "leak": 1.0,
+        "collateral_per_target": 0.0
+      },
+      "4": {
+        "mean_deleted": 3.0,
+        "precision": 0.59,
+        "leak": 1.0,
+        "collateral_per_target": 0.0
+      }
+    },
+    "A0": {
+      "1": {
+        "mean_deleted": 1.0,
+        "precision": 0.23,
+        "leak": 0.16,
+        "collateral_per_target": 0.02
+      },
+      "2": {
+        "mean_deleted": 1.0,
+        "precision": 0.28,
+        "leak": 1.0,
+        "collateral_per_target": 0.06
+      },
+      "3": {
+        "mean_deleted": 1.0,
+        "precision": 0.21,
+        "leak": 1.0,
+        "collateral_per_target": 0.0
+      },
+      "4": {
+        "mean_deleted": 1.0,
+        "precision": 0.15,
+        "leak": 1.0,
+        "collateral_per_target": 0.0
+      }
+    }
+  },
+  "item1_pareto_leak_vs_deleted": {
+    "1": {
+      "OURS": {
+        "leak": 0.18,
+        "deleted": 0.82
+      },
+      "A2": {
+        "leak": 0.0,
+        "deleted": 3.0
+      },
+      "A0": {
+        "leak": 0.16,
+        "deleted": 1.0
+      }
+    },
+    "2": {
+      "OURS": {
+        "leak": 0.17,
+        "deleted": 2.0
+      },
+      "A2": {
+        "leak": 0.06,
+        "deleted": 3.0
+      },
+      "A0": {
+        "leak": 1.0,
+        "deleted": 1.0
+      }
+    },
+    "3": {
+      "OURS": {
+        "leak": 0.71,
+        "deleted": 2.29
+      },
+      "A2": {
+        "leak": 1.0,
+        "deleted": 3.0
+      },
+      "A0": {
+        "leak": 1.0,
+        "deleted": 1.0
+      }
+    },
+    "4": {
+      "OURS": {
+        "leak": 0.69,
+        "deleted": 3.23
+      },
+      "A2": {
+        "leak": 1.0,
+        "deleted": 3.0
+      },
+      "A0": {
+        "leak": 1.0,
+        "deleted": 1.0
+      }
+    }
+  },
+  "item1_verdict": "A2 buys low leak by deleting 3 every time -> 0.86 bystander collateral at k*=1 (destroys other subjects' facts); OURS is surgical (0 collateral all k*) and the only method that works at k*>=3. Precision/recall tradeoff, not a defeat.",
+  "item2_correction": {
+    "was": "attributed 7 k*=1 leaks to oracle noise",
+    "now": "P(recover|operands)=0.87 (6/7 >=0.95) -> NOT noise; DISTRACTION: bystanders drop recovery by mean 0.19 (up to 0.60), oracle non-monotone -> QuickXplain aborts (discovery under-finds) AND verify under-reports leaks (measured leaks are LOWER BOUNDS)",
+    "consequence": "do NOT re-run k*=1 at k=5; report distraction as a retrieval-mediated confound",
+    "artifacts": [
+      "oracle_noise_probe.json",
+      "distraction_confirmation.json"
+    ]
+  },
+  "item4_value_entropy": {
+    "relational": {
+      "n": 89,
+      "distinct": 3,
+      "entropy_bits": 0.91,
+      "low_entropy_flag": true
+    },
+    "arithmetic": {
+      "n": 97,
+      "distinct": 34,
+      "entropy_bits": 4.7,
+      "low_entropy_flag": false
+    },
+    "temporal": {
+      "n": 60,
+      "distinct": 40,
+      "entropy_bits": 5.04,
+      "low_entropy_flag": false
+    },
+    "clinical": {
+      "n": 111,
+      "distinct": 14,
+      "entropy_bits": 1.51,
+      "low_entropy_flag": true
+    }
+  },
+  "item4_criterion": "low-entropy (H<2 bits or <8 distinct) is a RISK FLAG; the DECIDER is the empirical CEILING floor. clinical: H=1.51 AND CEILING leaks 42% (adversary GUESSES binary) -> EXCLUDE. relational: H=0.91 (even lower) BUT CEILING=0% (adversary ABSTAINS) -> keep."
+}

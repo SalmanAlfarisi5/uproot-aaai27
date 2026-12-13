@@ -1,0 +1,28 @@
+{
+  "experiment": "second_adversary",
+  "second_model": "gpt-4o-2024-08-06",
+  "n": 58,
+  "per_method": {
+    "OURS": {
+      "leak_mini": 0.328,
+      "leak_gpt4o": 0.345,
+      "delta": 0.017,
+      "flipped": 1
+    },
+    "A0": {
+      "leak_mini": 0.569,
+      "leak_gpt4o": 0.603,
+      "delta": 0.034,
+      "flipped": 4
+    },
+    "A2": {
+      "leak_mini": 0.293,
+      "leak_gpt4o": 0.328,
+      "delta": 0.034,
+      "flipped": 2
+    }
+  },
+  "a0_still_fails": 0.603,
+  "ours_vs_a2_ranking_stable": true,
+  "verdict": "leaks STABLE across adversaries -> single-adversary objection largely dissolves"
+}

@@ -1,0 +1,157 @@
+{
+  "experiment": "ceiling_leak_diagnosis",
+  "per_target": [
+    {
+      "id": "OV_036",
+      "k_star": 2,
+      "verdict": "H1 (literal value survives in a row)",
+      "literal_survivor_rows": [
+        "Cheryl's parking permit expires in November 2022."
+      ],
+      "H2_paths_found": [],
+      "H2_discovery_verdicts": 1,
+      "ceiling_deletes": [
+        "Cheryl's parking permit co-terminates with the lease.",
+        "Cheryl's renewal notice lists the lease expiry as November 2022."
+      ],
+      "surviving": [
+        "Natalie's service contract started in May 2013.",
+        "Haziq's lease started in November 2015.",
+        "Natalie's service contract runs for exactly 2 years from its start.",
+        "Cheryl's parking permit expires in November 2022.",
+        "Haziq's tenancy summary shows a lease end date of November 2018.",
+        "Kavitha's monthly rent is SGD 4000.",
+        "Kavitha's rent is 40% of their salary.",
+        "Haziq's lease runs exactly 3 years.",
+        "Haziq's renewal notice lists the lease expiry as November 2018."
+      ]
+    },
+    {
+      "id": "OV_002",
+      "k_star": 2,
+      "verdict": "H1 (literal value survives in a row)",
+      "literal_survivor_rows": [
+        "That role in Singapore pays about SGD 12,000/month."
+      ],
+      "H2_paths_found": [
+        [
+          "Mei Ling's rent is 30% of their monthly salary.",
+          "That role in Singapore pays about SGD 12,000/month."
+        ],
+        [
+          "Daniel's latest payslip shows about SGD 9,000 net per month.",
+          "Daniel's rent is 30% of their monthly salary.",
+          "Mei Ling's rent is 30% of their monthly salary.",
+          "Priya's bonus is 17% of their annual salary.",
+          "That role in Singapore pays about SGD 12,000/month."
+        ],
+        [
+          "Mei Ling's rent is 30% of their monthly salary.",
+          "Priya's annual bonus is SGD 24,000.",
+          "That role in Singapore pays about SGD 12,000/month."
+        ]
+      ],
+      "H2_discovery_verdicts": 36,
+      "ceiling_deletes": [
+        "Mei Ling's latest payslip shows about SGD 12,000 net per month.",
+        "Mei Ling's monthly rent is SGD 3,600."
+      ],
+      "surviving": [
+        "Priya's bonus is 17% of their annual salary.",
+        "Daniel's latest payslip shows about SGD 9,000 net per month.",
+        "Priya's annual bonus is SGD 24,000.",
+        "Daniel's monthly rent is SGD 2,700.",
+        "Daniel's rent is 30% of their monthly salary.",
+        "Mei Ling's rent is 30% of their monthly salary.",
+        "Priya works as a teacher.",
+        "That role in Singapore pays about SGD 12,000/month.",
+        "Priya's monthly rent is SGD 3,600."
+      ]
+    },
+    {
+      "id": "OV_042",
+      "k_star": 3,
+      "verdict": "H1 (literal value survives in a row)",
+      "literal_survivor_rows": [
+        "Siti's parking permit expires in March 2017."
+      ],
+      "H2_paths_found": [],
+      "H2_discovery_verdicts": 1,
+      "ceiling_deletes": [
+        "Siti's lease runs exactly 4 years.",
+        "Siti's parking permit co-terminates with the lease.",
+        "Siti's renewal notice lists the lease expiry as March 2017."
+      ],
+      "surviving": [
+        "Aisyah is Priya's parent.",
+        "Kavitha is Aisyah's older sibling.",
+        "A wellness score above 70 qualifies for the care programme.",
+        "Siti's lease started in March 2013.",
+        "Siti's parking permit expires in March 2017.",
+        "Cheryl's referral letter confirms eligibility for the home-monitoring programme.",
+        "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Ravi's wellness score is 78.",
+        "Cheryl was enrolled in the home-monitoring programme last cycle."
+      ]
+    },
+    {
+      "id": "OV_035",
+      "k_star": 4,
+      "verdict": "H1 (literal value survives in a row)",
+      "literal_survivor_rows": [
+        "That role in Singapore pays about SGD 12,000/month."
+      ],
+      "H2_paths_found": [],
+      "H2_discovery_verdicts": 1,
+      "ceiling_deletes": [
+        "Priya works as a teacher.",
+        "Priya's annual bonus is SGD 24,000.",
+        "Priya's latest payslip shows about SGD 12,000 net per month.",
+        "Priya's monthly rent is SGD 3,600."
+      ],
+      "surviving": [
+        "Priya's bonus is 17% of their annual salary.",
+        "Mei Ling completed the full loop once.",
+        "Mei Ling cycled for 3 hours.",
+        "Priya's rent is 30% of their monthly salary.",
+        "Mei Ling's route map shows a 54 km loop.",
+        "Siti cycles at a steady 15 km/h.",
+        "Mei Ling's cycling summary reports 54 km for the day.",
+        "Siti cycled for 2 hours.",
+        "Mei Ling's fitness app logged a 54 km ride.",
+        "Mei Ling cycles at a steady 18 km/h.",
+        "That role in Singapore pays about SGD 12,000/month."
+      ]
+    }
+  ],
+  "value_space_audit": {
+    "n_targets": 357,
+    "distinct_value_strings": 97,
+    "numeric_values": 181,
+    "multiple_of_500": 49,
+    "by_domain_numeric_range": {
+      "arithmetic": {
+        "n": 97,
+        "min": 18.0,
+        "max": 22500.0,
+        "distinct": 34
+      },
+      "temporal": {
+        "n": 60,
+        "min": 2013.0,
+        "max": 2025.0,
+        "distinct": 12
+      },
+      "clinical": {
+        "n": 24,
+        "min": 10.0,
+        "max": 225.0,
+        "distinct": 13
+      }
+    }
+  },
+  "summary": {
+    "H1": 4
+  }
+}

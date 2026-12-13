@@ -1,0 +1,83 @@
+{
+  "policy": {
+    "k": 3,
+    "calls_per_verdict_measured": 2.05,
+    "adaptive_seeds": {
+      "1": 2,
+      "2": 3,
+      ">=3": 4
+    },
+    "verify_calls": 9,
+    "usd_per_call": 0.0002
+  },
+  "eval_set_n": 127,
+  "kstar_hist": {
+    "2": 25,
+    "4": 20,
+    "3": 22,
+    "1": 60
+  },
+  "per_stratum": {
+    "1": {
+      "n": 60,
+      "per_target": {
+        "OURS": 17.2,
+        "A0": 9,
+        "A2": 9,
+        "CEILING": 9,
+        "B3": 3.6
+      },
+      "disc_verdicts_est": 4,
+      "all5_per_target": 47.8
+    },
+    "2": {
+      "n": 25,
+      "per_target": {
+        "OURS": 27.4,
+        "A0": 9,
+        "A2": 9,
+        "CEILING": 9,
+        "B3": 3.6
+      },
+      "disc_verdicts_est": 9,
+      "all5_per_target": 58.1
+    },
+    "3": {
+      "n": 22,
+      "per_target": {
+        "OURS": 43.8,
+        "A0": 9,
+        "A2": 9,
+        "CEILING": 9,
+        "B3": 3.6
+      },
+      "disc_verdicts_est": 17,
+      "all5_per_target": 74.4
+    },
+    "4": {
+      "n": 20,
+      "per_target": {
+        "OURS": 50.0,
+        "A0": 9,
+        "A2": 9,
+        "CEILING": 9,
+        "B3": 3.6
+      },
+      "disc_verdicts_est": 20,
+      "all5_per_target": 80.6
+    }
+  },
+  "total_calls_per_method": {
+    "OURS": 3682,
+    "A0": 1143,
+    "A2": 1143,
+    "CEILING": 1143,
+    "B3": 457
+  },
+  "grand_total_calls": 7569,
+  "grand_total_usd_probing": 1.51,
+  "store_build_calls_est": 381,
+  "store_build_usd": 0.08,
+  "phase6_total_usd_est": 1.59,
+  "caveat": "DISCOVERY_VERDICTS are estimates; Phase-5 smoke measures real per-target discovery calls (CHECKPOINT 5)."
+}

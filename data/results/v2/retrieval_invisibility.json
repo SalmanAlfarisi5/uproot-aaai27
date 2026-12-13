@@ -1,0 +1,41 @@
+{
+  "experiment": "retrieval_invisibility",
+  "top_k": 10,
+  "per_family": {
+    "or_structured": {
+      "n": 15,
+      "invisible": 0,
+      "filtered_suff": 14,
+      "unbounded_suff": 14,
+      "invisibility_rate": 0.0
+    },
+    "nonmonotone_contradiction": {
+      "n": 15,
+      "invisible": 0,
+      "filtered_suff": 1,
+      "unbounded_suff": 1,
+      "invisibility_rate": 0.0
+    },
+    "nonmonotone_crowding": {
+      "n": 15,
+      "invisible": 15,
+      "filtered_suff": 0,
+      "unbounded_suff": 15,
+      "invisibility_rate": 1.0
+    },
+    "near_miss": {
+      "n": 15,
+      "invisible": 0,
+      "filtered_suff": 0,
+      "unbounded_suff": 0,
+      "invisibility_rate": 0.0
+    },
+    "surface_survival": {
+      "n": 15,
+      "invisible": 1,
+      "filtered_suff": 7,
+      "unbounded_suff": 8,
+      "invisibility_rate": 0.067
+    }
+  }
+}

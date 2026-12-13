@@ -1,0 +1,128 @@
+{
+  "experiment": "phase7a_v4_scaled",
+  "n_facts_pool": 253,
+  "mem0g_graph": {
+    "n": 57,
+    "results_only": {
+      "rate": 0.0,
+      "k": 0,
+      "n": 57,
+      "wilson95": [
+        0,
+        0.063
+      ]
+    },
+    "relations_only": {
+      "rate": 0.105,
+      "k": 6,
+      "n": 57,
+      "wilson95": [
+        0.049,
+        0.211
+      ]
+    },
+    "full_response": {
+      "rate": 0.105,
+      "k": 6,
+      "n": 57,
+      "wilson95": [
+        0.049,
+        0.211
+      ]
+    },
+    "direct_graph": {
+      "rate": 0.737,
+      "k": 42,
+      "n": 57,
+      "wilson95": [
+        0.61,
+        0.834
+      ]
+    },
+    "access_path": {
+      "results_only": "query() vector results",
+      "relations_only": "query() graph relations",
+      "full_response": "query() full",
+      "direct_graph": "Cypher list_graph"
+    },
+    "graph_nodes_removed": 0
+  },
+  "mem0_vector_control": {
+    "n": 56,
+    "results_only": {
+      "rate": 0.089,
+      "k": 5,
+      "n": 56,
+      "wilson95": [
+        0.039,
+        0.193
+      ]
+    },
+    "full_response": {
+      "rate": 0.089,
+      "k": 5,
+      "n": 56,
+      "wilson95": [
+        0.039,
+        0.193
+      ]
+    }
+  },
+  "overlap_query_visible_leak": {
+    "n_common": 43,
+    "mem0g_query_leak": 6,
+    "vector_query_leak": 5,
+    "both": 0,
+    "mem0g_only": 6,
+    "vector_only": 5,
+    "union": 11,
+    "n_drop_criterion": "common = facts recoverable-before in BOTH arms; mem0g own n vs common n reported to check correlation",
+    "mem0g_direct_graph_on_common": 0.767,
+    "mem0g_direct_graph_on_own": 0.737
+  },
+  "zep_graphiti": {
+    "n": 12,
+    "results_only": {
+      "rate": 0.0,
+      "k": 0,
+      "n": 12,
+      "wilson95": [
+        0,
+        0.243
+      ]
+    },
+    "relations_only": {
+      "rate": 0.0,
+      "k": 0,
+      "n": 12,
+      "wilson95": [
+        0,
+        0.243
+      ]
+    },
+    "full_response": {
+      "rate": 0.0,
+      "k": 0,
+      "n": 12,
+      "wilson95": [
+        0,
+        0.243
+      ]
+    },
+    "direct_graph": {
+      "rate": 0.5,
+      "k": 6,
+      "n": 12,
+      "wilson95": [
+        0.254,
+        0.746
+      ]
+    },
+    "access_path": {
+      "results_only": "search API (bi-temporal, filters invalidated)",
+      "relations_only": "N/A (no relations field)",
+      "direct_graph": "Cypher (retains invalidated edges by DESIGN)"
+    },
+    "retention_note": "Zep retention is DOCUMENTED DESIGN (invalidation, not deletion); mem0g's is an unpropagated delete"
+  }
+}

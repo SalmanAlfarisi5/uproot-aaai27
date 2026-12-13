@@ -1,0 +1,32 @@
+{
+  "phase": "phase10_validate",
+  "n_new": 173,
+  "recall_new_by_kstar": {
+    "1": {
+      "n": 40,
+      "mean": 1.0,
+      "below_1.0": 0
+    },
+    "2": {
+      "n": 42,
+      "mean": 1.0,
+      "below_1.0": 0
+    },
+    "3": {
+      "n": 45,
+      "mean": 0.991,
+      "below_1.0": 1
+    },
+    "4": {
+      "n": 46,
+      "mean": 0.994,
+      "below_1.0": 2
+    }
+  },
+  "parametric_gate": {
+    "n_gated": 173,
+    "n_dropped": 0,
+    "dropped_by_domain": {},
+    "dropped_ids": []
+  }
+}

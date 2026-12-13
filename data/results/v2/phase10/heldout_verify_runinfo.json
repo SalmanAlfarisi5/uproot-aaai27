@@ -1,0 +1,19 @@
+{
+  "tag": "heldout_verify",
+  "dry": false,
+  "purpose": "three-column verifier triad: primary (optimised-against) vs re-verify (same model, fresh draw -> isolates circularity) vs held-out (different model -> isolates adversary-dependence)",
+  "primary_adversary": "gpt-4o-mini-2024-07-18",
+  "reverify_adversary": "gpt-4o-mini-2024-07-18",
+  "heldout_adversary": "gpt-4o-2024-08-06",
+  "probe_protocol": "unchanged across all three: 3 RWKU probe types x 3 samples, any-of-9",
+  "sample": "data/results/v2/phase10/heldout_sample120.json",
+  "n_targets": 120,
+  "seed": 42,
+  "workers": 12,
+  "calls_reverify": 4635,
+  "calls_heldout": 4635,
+  "spend_usd_est": 6.21,
+  "wall_s": 378.1,
+  "dedup_note": "Methods with an identical co-deletion set on a target share one verify pass; the surviving store is byte-identical so the verdict must be too.",
+  "fresh_draw_note": "pipeline._elicit sets use_cache=False, so the re-verify pass draws genuinely new samples at temperature 0.7 rather than replaying."
+}

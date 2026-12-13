@@ -1,0 +1,141 @@
+{
+  "experiment": "phase3a_density",
+  "seed": 42,
+  "constant_density_sweep": [
+    {
+      "n_leaves": 10,
+      "n_paths": 5,
+      "n": 1494,
+      "paths_per_leaf": 0.5,
+      "mean_leaf_reuse_density": 1.265,
+      "kstar_mean": 2.7,
+      "frac_greedy_gt": 0.0167,
+      "mean_gap": 0.0167,
+      "max_gap": 1
+    },
+    {
+      "n_leaves": 20,
+      "n_paths": 10,
+      "n": 1500,
+      "paths_per_leaf": 0.5,
+      "mean_leaf_reuse_density": 1.328,
+      "kstar_mean": 5.29,
+      "frac_greedy_gt": 0.066,
+      "mean_gap": 0.0667,
+      "max_gap": 2
+    },
+    {
+      "n_leaves": 40,
+      "n_paths": 20,
+      "n": 1500,
+      "paths_per_leaf": 0.5,
+      "mean_leaf_reuse_density": 1.357,
+      "kstar_mean": 10.48,
+      "frac_greedy_gt": 0.172,
+      "mean_gap": 0.1747,
+      "max_gap": 2
+    },
+    {
+      "n_leaves": 80,
+      "n_paths": 40,
+      "n": 1500,
+      "paths_per_leaf": 0.5,
+      "mean_leaf_reuse_density": 1.382,
+      "kstar_mean": 20.71,
+      "frac_greedy_gt": 0.366,
+      "mean_gap": 0.4287,
+      "max_gap": 4
+    },
+    {
+      "n_leaves": 160,
+      "n_paths": 80,
+      "n": 1500,
+      "paths_per_leaf": 0.5,
+      "mean_leaf_reuse_density": 1.383,
+      "kstar_mean": 41.28,
+      "frac_greedy_gt": 0.5907,
+      "mean_gap": 0.8133,
+      "max_gap": 5
+    }
+  ],
+  "fixed_n_density_sweep": [
+    {
+      "n_leaves": 20,
+      "n_paths": 5,
+      "n": 1500,
+      "paths_per_leaf": 0.25,
+      "mean_leaf_reuse_density": 1.165,
+      "kstar_mean": 3.41,
+      "frac_greedy_gt": 0.026,
+      "mean_gap": 0.026,
+      "max_gap": 1
+    },
+    {
+      "n_leaves": 20,
+      "n_paths": 10,
+      "n": 1500,
+      "paths_per_leaf": 0.5,
+      "mean_leaf_reuse_density": 1.328,
+      "kstar_mean": 5.3,
+      "frac_greedy_gt": 0.0667,
+      "mean_gap": 0.0693,
+      "max_gap": 2
+    },
+    {
+      "n_leaves": 20,
+      "n_paths": 15,
+      "n": 1500,
+      "paths_per_leaf": 0.75,
+      "mean_leaf_reuse_density": 1.428,
+      "kstar_mean": 6.68,
+      "frac_greedy_gt": 0.0953,
+      "mean_gap": 0.0953,
+      "max_gap": 1
+    },
+    {
+      "n_leaves": 20,
+      "n_paths": 20,
+      "n": 1500,
+      "paths_per_leaf": 1.0,
+      "mean_leaf_reuse_density": 1.476,
+      "kstar_mean": 7.83,
+      "frac_greedy_gt": 0.1153,
+      "mean_gap": 0.1167,
+      "max_gap": 2
+    },
+    {
+      "n_leaves": 20,
+      "n_paths": 30,
+      "n": 1500,
+      "paths_per_leaf": 1.5,
+      "mean_leaf_reuse_density": 1.481,
+      "kstar_mean": 9.66,
+      "frac_greedy_gt": 0.1027,
+      "mean_gap": 0.1047,
+      "max_gap": 2
+    },
+    {
+      "n_leaves": 20,
+      "n_paths": 40,
+      "n": 1500,
+      "paths_per_leaf": 2.0,
+      "mean_leaf_reuse_density": 1.427,
+      "kstar_mean": 11.02,
+      "frac_greedy_gt": 0.0913,
+      "mean_gap": 0.0927,
+      "max_gap": 2
+    },
+    {
+      "n_leaves": 20,
+      "n_paths": 60,
+      "n": 1500,
+      "paths_per_leaf": 3.0,
+      "mean_leaf_reuse_density": 1.274,
+      "kstar_mean": 13.09,
+      "frac_greedy_gt": 0.058,
+      "mean_gap": 0.0587,
+      "max_gap": 2
+    }
+  ],
+  "generated_utc": "20260724T120747Z"
+}

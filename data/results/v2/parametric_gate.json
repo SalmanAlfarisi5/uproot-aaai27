@@ -1,0 +1,37 @@
+{
+  "per_family": {
+    "or_structured": {
+      "n": 90,
+      "dropped": 0,
+      "kept": 90,
+      "dropped_by_domain": {}
+    },
+    "nonmonotone_contradiction": {
+      "n": 118,
+      "dropped": 0,
+      "kept": 118,
+      "dropped_by_domain": {}
+    },
+    "nonmonotone_crowding": {
+      "n": 140,
+      "dropped": 0,
+      "kept": 140,
+      "dropped_by_domain": {}
+    },
+    "near_miss": {
+      "n": 70,
+      "dropped": 0,
+      "kept": 70,
+      "dropped_by_domain": {}
+    },
+    "surface_survival": {
+      "n": 80,
+      "dropped": 0,
+      "kept": 80,
+      "dropped_by_domain": {}
+    }
+  },
+  "dropped": [],
+  "total_dropped": 0,
+  "generated_utc": "20260724T131106Z"
+}

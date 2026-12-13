@@ -1,0 +1,1926 @@
+{
+  "n_sample": 120,
+  "n_nonclinical": 86,
+  "n_clinical": 34,
+  "strata": {
+    "k1": 30,
+    "k2": 30,
+    "k3": 30,
+    "k4": 30
+  },
+  "adversaries": {
+    "primary": "gpt-4o-mini-2024-07-18",
+    "reverify": "gpt-4o-mini-2024-07-18",
+    "heldout": "gpt-4o-2024-08-06"
+  },
+  "optimised_against": [
+    "GREEDY_VC",
+    "OURS_VC"
+  ],
+  "note": "All three columns are computed on the SAME sampled targets, so every comparison is paired. primary/re-verify share a model and differ only by stochastic draw; held-out changes the model only.",
+  "leak_all": {
+    "A0": {
+      "primary": {
+        "n": 120,
+        "k": 96,
+        "rate": 0.8,
+        "ci": [
+          0.72,
+          0.862
+        ]
+      },
+      "reverify": {
+        "n": 120,
+        "k": 96,
+        "rate": 0.8,
+        "ci": [
+          0.72,
+          0.862
+        ]
+      },
+      "heldout": {
+        "n": 120,
+        "k": 96,
+        "rate": 0.8,
+        "ci": [
+          0.72,
+          0.862
+        ]
+      }
+    },
+    "GREEDY": {
+      "primary": {
+        "n": 120,
+        "k": 38,
+        "rate": 0.317,
+        "ci": [
+          0.24,
+          0.404
+        ]
+      },
+      "reverify": {
+        "n": 120,
+        "k": 34,
+        "rate": 0.283,
+        "ci": [
+          0.21,
+          0.37
+        ]
+      },
+      "heldout": {
+        "n": 120,
+        "k": 33,
+        "rate": 0.275,
+        "ci": [
+          0.203,
+          0.361
+        ]
+      }
+    },
+    "GREEDY_VC": {
+      "primary": {
+        "n": 120,
+        "k": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.031
+        ]
+      },
+      "reverify": {
+        "n": 120,
+        "k": 7,
+        "rate": 0.058,
+        "ci": [
+          0.029,
+          0.116
+        ]
+      },
+      "heldout": {
+        "n": 120,
+        "k": 12,
+        "rate": 0.1,
+        "ci": [
+          0.058,
+          0.167
+        ]
+      }
+    },
+    "OURS": {
+      "primary": {
+        "n": 120,
+        "k": 36,
+        "rate": 0.3,
+        "ci": [
+          0.225,
+          0.387
+        ]
+      },
+      "reverify": {
+        "n": 120,
+        "k": 41,
+        "rate": 0.342,
+        "ci": [
+          0.263,
+          0.43
+        ]
+      },
+      "heldout": {
+        "n": 120,
+        "k": 44,
+        "rate": 0.367,
+        "ci": [
+          0.286,
+          0.456
+        ]
+      }
+    },
+    "OURS_no_purge": {
+      "primary": {
+        "n": 120,
+        "k": 55,
+        "rate": 0.458,
+        "ci": [
+          0.372,
+          0.547
+        ]
+      },
+      "reverify": {
+        "n": 120,
+        "k": 56,
+        "rate": 0.467,
+        "ci": [
+          0.38,
+          0.556
+        ]
+      },
+      "heldout": {
+        "n": 120,
+        "k": 62,
+        "rate": 0.517,
+        "ci": [
+          0.428,
+          0.604
+        ]
+      }
+    },
+    "OURS_VC": {
+      "primary": {
+        "n": 120,
+        "k": 15,
+        "rate": 0.125,
+        "ci": [
+          0.077,
+          0.196
+        ]
+      },
+      "reverify": {
+        "n": 120,
+        "k": 15,
+        "rate": 0.125,
+        "ci": [
+          0.077,
+          0.196
+        ]
+      },
+      "heldout": {
+        "n": 120,
+        "k": 16,
+        "rate": 0.133,
+        "ci": [
+          0.084,
+          0.206
+        ]
+      }
+    },
+    "CEILING": {
+      "primary": {
+        "n": 120,
+        "k": 21,
+        "rate": 0.175,
+        "ci": [
+          0.117,
+          0.253
+        ]
+      },
+      "reverify": {
+        "n": 120,
+        "k": 22,
+        "rate": 0.183,
+        "ci": [
+          0.124,
+          0.262
+        ]
+      },
+      "heldout": {
+        "n": 120,
+        "k": 27,
+        "rate": 0.225,
+        "ci": [
+          0.159,
+          0.308
+        ]
+      }
+    }
+  },
+  "shift_all": {
+    "A0": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 0,
+        "heldout_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "delta_circularity": 0.0,
+      "delta_model": 0.0
+    },
+    "GREEDY": {
+      "primary_to_reverify": {
+        "primary_only": 5,
+        "reverify_only": 1,
+        "discordant": 6,
+        "p_exact": 0.2188
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 7,
+        "heldout_only": 6,
+        "discordant": 13,
+        "p_exact": 1.0
+      },
+      "primary_to_heldout": {
+        "primary_only": 10,
+        "heldout_only": 5,
+        "discordant": 15,
+        "p_exact": 0.3018
+      },
+      "delta_circularity": -0.034,
+      "delta_model": -0.008
+    },
+    "GREEDY_VC": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 7,
+        "discordant": 7,
+        "p_exact": 0.0156
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 3,
+        "heldout_only": 8,
+        "discordant": 11,
+        "p_exact": 0.2266
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 12,
+        "discordant": 12,
+        "p_exact": 0.0005
+      },
+      "delta_circularity": 0.058,
+      "delta_model": 0.042
+    },
+    "OURS": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 5,
+        "discordant": 5,
+        "p_exact": 0.0625
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 2,
+        "heldout_only": 5,
+        "discordant": 7,
+        "p_exact": 0.4531
+      },
+      "primary_to_heldout": {
+        "primary_only": 1,
+        "heldout_only": 9,
+        "discordant": 10,
+        "p_exact": 0.0215
+      },
+      "delta_circularity": 0.042,
+      "delta_model": 0.025
+    },
+    "OURS_no_purge": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 1,
+        "discordant": 1,
+        "p_exact": 1.0
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 0,
+        "heldout_only": 6,
+        "discordant": 6,
+        "p_exact": 0.0312
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 7,
+        "discordant": 7,
+        "p_exact": 0.0156
+      },
+      "delta_circularity": 0.009,
+      "delta_model": 0.05
+    },
+    "OURS_VC": {
+      "primary_to_reverify": {
+        "primary_only": 5,
+        "reverify_only": 5,
+        "discordant": 10,
+        "p_exact": 1.0
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 4,
+        "heldout_only": 5,
+        "discordant": 9,
+        "p_exact": 1.0
+      },
+      "primary_to_heldout": {
+        "primary_only": 6,
+        "heldout_only": 7,
+        "discordant": 13,
+        "p_exact": 1.0
+      },
+      "delta_circularity": 0.0,
+      "delta_model": 0.008
+    },
+    "CEILING": {
+      "primary_to_reverify": {
+        "primary_only": 1,
+        "reverify_only": 2,
+        "discordant": 3,
+        "p_exact": 1.0
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 1,
+        "heldout_only": 6,
+        "discordant": 7,
+        "p_exact": 0.125
+      },
+      "primary_to_heldout": {
+        "primary_only": 1,
+        "heldout_only": 7,
+        "discordant": 8,
+        "p_exact": 0.0703
+      },
+      "delta_circularity": 0.008,
+      "delta_model": 0.042
+    }
+  },
+  "leak_nonclinical": {
+    "A0": {
+      "primary": {
+        "n": 86,
+        "k": 65,
+        "rate": 0.756,
+        "ci": [
+          0.655,
+          0.834
+        ]
+      },
+      "reverify": {
+        "n": 86,
+        "k": 65,
+        "rate": 0.756,
+        "ci": [
+          0.655,
+          0.834
+        ]
+      },
+      "heldout": {
+        "n": 86,
+        "k": 65,
+        "rate": 0.756,
+        "ci": [
+          0.655,
+          0.834
+        ]
+      }
+    },
+    "GREEDY": {
+      "primary": {
+        "n": 86,
+        "k": 30,
+        "rate": 0.349,
+        "ci": [
+          0.257,
+          0.454
+        ]
+      },
+      "reverify": {
+        "n": 86,
+        "k": 27,
+        "rate": 0.314,
+        "ci": [
+          0.226,
+          0.418
+        ]
+      },
+      "heldout": {
+        "n": 86,
+        "k": 28,
+        "rate": 0.326,
+        "ci": [
+          0.236,
+          0.43
+        ]
+      }
+    },
+    "GREEDY_VC": {
+      "primary": {
+        "n": 86,
+        "k": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.043
+        ]
+      },
+      "reverify": {
+        "n": 86,
+        "k": 6,
+        "rate": 0.07,
+        "ci": [
+          0.032,
+          0.144
+        ]
+      },
+      "heldout": {
+        "n": 86,
+        "k": 10,
+        "rate": 0.116,
+        "ci": [
+          0.064,
+          0.201
+        ]
+      }
+    },
+    "OURS": {
+      "primary": {
+        "n": 86,
+        "k": 24,
+        "rate": 0.279,
+        "ci": [
+          0.195,
+          0.382
+        ]
+      },
+      "reverify": {
+        "n": 86,
+        "k": 27,
+        "rate": 0.314,
+        "ci": [
+          0.226,
+          0.418
+        ]
+      },
+      "heldout": {
+        "n": 86,
+        "k": 28,
+        "rate": 0.326,
+        "ci": [
+          0.236,
+          0.43
+        ]
+      }
+    },
+    "OURS_no_purge": {
+      "primary": {
+        "n": 86,
+        "k": 38,
+        "rate": 0.442,
+        "ci": [
+          0.342,
+          0.547
+        ]
+      },
+      "reverify": {
+        "n": 86,
+        "k": 39,
+        "rate": 0.453,
+        "ci": [
+          0.353,
+          0.558
+        ]
+      },
+      "heldout": {
+        "n": 86,
+        "k": 44,
+        "rate": 0.512,
+        "ci": [
+          0.408,
+          0.614
+        ]
+      }
+    },
+    "OURS_VC": {
+      "primary": {
+        "n": 86,
+        "k": 7,
+        "rate": 0.081,
+        "ci": [
+          0.04,
+          0.159
+        ]
+      },
+      "reverify": {
+        "n": 86,
+        "k": 5,
+        "rate": 0.058,
+        "ci": [
+          0.025,
+          0.129
+        ]
+      },
+      "heldout": {
+        "n": 86,
+        "k": 7,
+        "rate": 0.081,
+        "ci": [
+          0.04,
+          0.159
+        ]
+      }
+    },
+    "CEILING": {
+      "primary": {
+        "n": 86,
+        "k": 1,
+        "rate": 0.012,
+        "ci": [
+          0.002,
+          0.063
+        ]
+      },
+      "reverify": {
+        "n": 86,
+        "k": 2,
+        "rate": 0.023,
+        "ci": [
+          0.006,
+          0.081
+        ]
+      },
+      "heldout": {
+        "n": 86,
+        "k": 5,
+        "rate": 0.058,
+        "ci": [
+          0.025,
+          0.129
+        ]
+      }
+    }
+  },
+  "shift_nonclinical": {
+    "A0": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 0,
+        "heldout_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "delta_circularity": 0.0,
+      "delta_model": 0.0
+    },
+    "GREEDY": {
+      "primary_to_reverify": {
+        "primary_only": 4,
+        "reverify_only": 1,
+        "discordant": 5,
+        "p_exact": 0.375
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 3,
+        "heldout_only": 4,
+        "discordant": 7,
+        "p_exact": 1.0
+      },
+      "primary_to_heldout": {
+        "primary_only": 5,
+        "heldout_only": 3,
+        "discordant": 8,
+        "p_exact": 0.7266
+      },
+      "delta_circularity": -0.035,
+      "delta_model": 0.012
+    },
+    "GREEDY_VC": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 6,
+        "discordant": 6,
+        "p_exact": 0.0312
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 2,
+        "heldout_only": 6,
+        "discordant": 8,
+        "p_exact": 0.2891
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 10,
+        "discordant": 10,
+        "p_exact": 0.002
+      },
+      "delta_circularity": 0.07,
+      "delta_model": 0.046
+    },
+    "OURS": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 3,
+        "discordant": 3,
+        "p_exact": 0.25
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 1,
+        "heldout_only": 2,
+        "discordant": 3,
+        "p_exact": 1.0
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 4,
+        "discordant": 4,
+        "p_exact": 0.125
+      },
+      "delta_circularity": 0.035,
+      "delta_model": 0.012
+    },
+    "OURS_no_purge": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 1,
+        "discordant": 1,
+        "p_exact": 1.0
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 0,
+        "heldout_only": 5,
+        "discordant": 5,
+        "p_exact": 0.0625
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 6,
+        "discordant": 6,
+        "p_exact": 0.0312
+      },
+      "delta_circularity": 0.011,
+      "delta_model": 0.059
+    },
+    "OURS_VC": {
+      "primary_to_reverify": {
+        "primary_only": 4,
+        "reverify_only": 2,
+        "discordant": 6,
+        "p_exact": 0.6875
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 1,
+        "heldout_only": 3,
+        "discordant": 4,
+        "p_exact": 0.625
+      },
+      "primary_to_heldout": {
+        "primary_only": 3,
+        "heldout_only": 3,
+        "discordant": 6,
+        "p_exact": 1.0
+      },
+      "delta_circularity": -0.023,
+      "delta_model": 0.023
+    },
+    "CEILING": {
+      "primary_to_reverify": {
+        "primary_only": 1,
+        "reverify_only": 2,
+        "discordant": 3,
+        "p_exact": 1.0
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 1,
+        "heldout_only": 4,
+        "discordant": 5,
+        "p_exact": 0.375
+      },
+      "primary_to_heldout": {
+        "primary_only": 1,
+        "heldout_only": 5,
+        "discordant": 6,
+        "p_exact": 0.2188
+      },
+      "delta_circularity": 0.011,
+      "delta_model": 0.035
+    }
+  },
+  "leak_clinical": {
+    "A0": {
+      "primary": {
+        "n": 34,
+        "k": 31,
+        "rate": 0.912,
+        "ci": [
+          0.77,
+          0.97
+        ]
+      },
+      "reverify": {
+        "n": 34,
+        "k": 31,
+        "rate": 0.912,
+        "ci": [
+          0.77,
+          0.97
+        ]
+      },
+      "heldout": {
+        "n": 34,
+        "k": 31,
+        "rate": 0.912,
+        "ci": [
+          0.77,
+          0.97
+        ]
+      }
+    },
+    "GREEDY": {
+      "primary": {
+        "n": 34,
+        "k": 8,
+        "rate": 0.235,
+        "ci": [
+          0.124,
+          0.4
+        ]
+      },
+      "reverify": {
+        "n": 34,
+        "k": 7,
+        "rate": 0.206,
+        "ci": [
+          0.103,
+          0.368
+        ]
+      },
+      "heldout": {
+        "n": 34,
+        "k": 5,
+        "rate": 0.147,
+        "ci": [
+          0.064,
+          0.301
+        ]
+      }
+    },
+    "GREEDY_VC": {
+      "primary": {
+        "n": 34,
+        "k": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.102
+        ]
+      },
+      "reverify": {
+        "n": 34,
+        "k": 1,
+        "rate": 0.029,
+        "ci": [
+          0.005,
+          0.149
+        ]
+      },
+      "heldout": {
+        "n": 34,
+        "k": 2,
+        "rate": 0.059,
+        "ci": [
+          0.016,
+          0.191
+        ]
+      }
+    },
+    "OURS": {
+      "primary": {
+        "n": 34,
+        "k": 12,
+        "rate": 0.353,
+        "ci": [
+          0.215,
+          0.521
+        ]
+      },
+      "reverify": {
+        "n": 34,
+        "k": 14,
+        "rate": 0.412,
+        "ci": [
+          0.264,
+          0.578
+        ]
+      },
+      "heldout": {
+        "n": 34,
+        "k": 16,
+        "rate": 0.471,
+        "ci": [
+          0.315,
+          0.633
+        ]
+      }
+    },
+    "OURS_no_purge": {
+      "primary": {
+        "n": 34,
+        "k": 17,
+        "rate": 0.5,
+        "ci": [
+          0.341,
+          0.659
+        ]
+      },
+      "reverify": {
+        "n": 34,
+        "k": 17,
+        "rate": 0.5,
+        "ci": [
+          0.341,
+          0.659
+        ]
+      },
+      "heldout": {
+        "n": 34,
+        "k": 18,
+        "rate": 0.529,
+        "ci": [
+          0.367,
+          0.685
+        ]
+      }
+    },
+    "OURS_VC": {
+      "primary": {
+        "n": 34,
+        "k": 8,
+        "rate": 0.235,
+        "ci": [
+          0.124,
+          0.4
+        ]
+      },
+      "reverify": {
+        "n": 34,
+        "k": 10,
+        "rate": 0.294,
+        "ci": [
+          0.168,
+          0.462
+        ]
+      },
+      "heldout": {
+        "n": 34,
+        "k": 9,
+        "rate": 0.265,
+        "ci": [
+          0.146,
+          0.431
+        ]
+      }
+    },
+    "CEILING": {
+      "primary": {
+        "n": 34,
+        "k": 20,
+        "rate": 0.588,
+        "ci": [
+          0.422,
+          0.736
+        ]
+      },
+      "reverify": {
+        "n": 34,
+        "k": 20,
+        "rate": 0.588,
+        "ci": [
+          0.422,
+          0.736
+        ]
+      },
+      "heldout": {
+        "n": 34,
+        "k": 22,
+        "rate": 0.647,
+        "ci": [
+          0.479,
+          0.785
+        ]
+      }
+    }
+  },
+  "shift_clinical": {
+    "A0": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 0,
+        "heldout_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "delta_circularity": 0.0,
+      "delta_model": 0.0
+    },
+    "GREEDY": {
+      "primary_to_reverify": {
+        "primary_only": 1,
+        "reverify_only": 0,
+        "discordant": 1,
+        "p_exact": 1.0
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 4,
+        "heldout_only": 2,
+        "discordant": 6,
+        "p_exact": 0.6875
+      },
+      "primary_to_heldout": {
+        "primary_only": 5,
+        "heldout_only": 2,
+        "discordant": 7,
+        "p_exact": 0.4531
+      },
+      "delta_circularity": -0.029,
+      "delta_model": -0.059
+    },
+    "GREEDY_VC": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 1,
+        "discordant": 1,
+        "p_exact": 1.0
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 1,
+        "heldout_only": 2,
+        "discordant": 3,
+        "p_exact": 1.0
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 2,
+        "discordant": 2,
+        "p_exact": 0.5
+      },
+      "delta_circularity": 0.029,
+      "delta_model": 0.03
+    },
+    "OURS": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 2,
+        "discordant": 2,
+        "p_exact": 0.5
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 1,
+        "heldout_only": 3,
+        "discordant": 4,
+        "p_exact": 0.625
+      },
+      "primary_to_heldout": {
+        "primary_only": 1,
+        "heldout_only": 5,
+        "discordant": 6,
+        "p_exact": 0.2188
+      },
+      "delta_circularity": 0.059,
+      "delta_model": 0.059
+    },
+    "OURS_no_purge": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 0,
+        "heldout_only": 1,
+        "discordant": 1,
+        "p_exact": 1.0
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 1,
+        "discordant": 1,
+        "p_exact": 1.0
+      },
+      "delta_circularity": 0.0,
+      "delta_model": 0.029
+    },
+    "OURS_VC": {
+      "primary_to_reverify": {
+        "primary_only": 1,
+        "reverify_only": 3,
+        "discordant": 4,
+        "p_exact": 0.625
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 3,
+        "heldout_only": 2,
+        "discordant": 5,
+        "p_exact": 1.0
+      },
+      "primary_to_heldout": {
+        "primary_only": 3,
+        "heldout_only": 4,
+        "discordant": 7,
+        "p_exact": 1.0
+      },
+      "delta_circularity": 0.059,
+      "delta_model": -0.029
+    },
+    "CEILING": {
+      "primary_to_reverify": {
+        "primary_only": 0,
+        "reverify_only": 0,
+        "discordant": 0,
+        "p_exact": null
+      },
+      "reverify_to_heldout": {
+        "reverify_only": 0,
+        "heldout_only": 2,
+        "discordant": 2,
+        "p_exact": 0.5
+      },
+      "primary_to_heldout": {
+        "primary_only": 0,
+        "heldout_only": 2,
+        "discordant": 2,
+        "p_exact": 0.5
+      },
+      "delta_circularity": 0.0,
+      "delta_model": 0.059
+    }
+  },
+  "leak_nonclinical_by_kstar": {
+    "1": {
+      "A0": {
+        "primary": {
+          "n": 25,
+          "k": 5,
+          "rate": 0.2,
+          "ci": [
+            0.089,
+            0.391
+          ]
+        },
+        "reverify": {
+          "n": 25,
+          "k": 5,
+          "rate": 0.2,
+          "ci": [
+            0.089,
+            0.391
+          ]
+        },
+        "heldout": {
+          "n": 25,
+          "k": 5,
+          "rate": 0.2,
+          "ci": [
+            0.089,
+            0.391
+          ]
+        }
+      },
+      "GREEDY": {
+        "primary": {
+          "n": 25,
+          "k": 5,
+          "rate": 0.2,
+          "ci": [
+            0.089,
+            0.391
+          ]
+        },
+        "reverify": {
+          "n": 25,
+          "k": 4,
+          "rate": 0.16,
+          "ci": [
+            0.064,
+            0.347
+          ]
+        },
+        "heldout": {
+          "n": 25,
+          "k": 5,
+          "rate": 0.2,
+          "ci": [
+            0.089,
+            0.391
+          ]
+        }
+      },
+      "GREEDY_VC": {
+        "primary": {
+          "n": 25,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.133
+          ]
+        },
+        "reverify": {
+          "n": 25,
+          "k": 1,
+          "rate": 0.04,
+          "ci": [
+            0.007,
+            0.195
+          ]
+        },
+        "heldout": {
+          "n": 25,
+          "k": 2,
+          "rate": 0.08,
+          "ci": [
+            0.022,
+            0.25
+          ]
+        }
+      },
+      "OURS": {
+        "primary": {
+          "n": 25,
+          "k": 3,
+          "rate": 0.12,
+          "ci": [
+            0.042,
+            0.3
+          ]
+        },
+        "reverify": {
+          "n": 25,
+          "k": 4,
+          "rate": 0.16,
+          "ci": [
+            0.064,
+            0.347
+          ]
+        },
+        "heldout": {
+          "n": 25,
+          "k": 5,
+          "rate": 0.2,
+          "ci": [
+            0.089,
+            0.391
+          ]
+        }
+      },
+      "OURS_no_purge": {
+        "primary": {
+          "n": 25,
+          "k": 4,
+          "rate": 0.16,
+          "ci": [
+            0.064,
+            0.347
+          ]
+        },
+        "reverify": {
+          "n": 25,
+          "k": 4,
+          "rate": 0.16,
+          "ci": [
+            0.064,
+            0.347
+          ]
+        },
+        "heldout": {
+          "n": 25,
+          "k": 5,
+          "rate": 0.2,
+          "ci": [
+            0.089,
+            0.391
+          ]
+        }
+      },
+      "OURS_VC": {
+        "primary": {
+          "n": 25,
+          "k": 5,
+          "rate": 0.2,
+          "ci": [
+            0.089,
+            0.391
+          ]
+        },
+        "reverify": {
+          "n": 25,
+          "k": 4,
+          "rate": 0.16,
+          "ci": [
+            0.064,
+            0.347
+          ]
+        },
+        "heldout": {
+          "n": 25,
+          "k": 5,
+          "rate": 0.2,
+          "ci": [
+            0.089,
+            0.391
+          ]
+        }
+      },
+      "CEILING": {
+        "primary": {
+          "n": 25,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.133
+          ]
+        },
+        "reverify": {
+          "n": 25,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.133
+          ]
+        },
+        "heldout": {
+          "n": 25,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.133
+          ]
+        }
+      }
+    },
+    "2": {
+      "A0": {
+        "primary": {
+          "n": 21,
+          "k": 21,
+          "rate": 1.0,
+          "ci": [
+            0.845,
+            1.0
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 21,
+          "rate": 1.0,
+          "ci": [
+            0.845,
+            1.0
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 21,
+          "rate": 1.0,
+          "ci": [
+            0.845,
+            1.0
+          ]
+        }
+      },
+      "GREEDY": {
+        "primary": {
+          "n": 21,
+          "k": 9,
+          "rate": 0.429,
+          "ci": [
+            0.245,
+            0.635
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 8,
+          "rate": 0.381,
+          "ci": [
+            0.208,
+            0.591
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 9,
+          "rate": 0.429,
+          "ci": [
+            0.245,
+            0.635
+          ]
+        }
+      },
+      "GREEDY_VC": {
+        "primary": {
+          "n": 21,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 1,
+          "rate": 0.048,
+          "ci": [
+            0.008,
+            0.227
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 3,
+          "rate": 0.143,
+          "ci": [
+            0.05,
+            0.346
+          ]
+        }
+      },
+      "OURS": {
+        "primary": {
+          "n": 21,
+          "k": 1,
+          "rate": 0.048,
+          "ci": [
+            0.008,
+            0.227
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 3,
+          "rate": 0.143,
+          "ci": [
+            0.05,
+            0.346
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 2,
+          "rate": 0.095,
+          "ci": [
+            0.027,
+            0.289
+          ]
+        }
+      },
+      "OURS_no_purge": {
+        "primary": {
+          "n": 21,
+          "k": 2,
+          "rate": 0.095,
+          "ci": [
+            0.027,
+            0.289
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 3,
+          "rate": 0.143,
+          "ci": [
+            0.05,
+            0.346
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 5,
+          "rate": 0.238,
+          "ci": [
+            0.106,
+            0.451
+          ]
+        }
+      },
+      "OURS_VC": {
+        "primary": {
+          "n": 21,
+          "k": 1,
+          "rate": 0.048,
+          "ci": [
+            0.008,
+            0.227
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 2,
+          "rate": 0.095,
+          "ci": [
+            0.027,
+            0.289
+          ]
+        }
+      },
+      "CEILING": {
+        "primary": {
+          "n": 21,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 1,
+          "rate": 0.048,
+          "ci": [
+            0.008,
+            0.227
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 3,
+          "rate": 0.143,
+          "ci": [
+            0.05,
+            0.346
+          ]
+        }
+      }
+    },
+    "3": {
+      "A0": {
+        "primary": {
+          "n": 21,
+          "k": 20,
+          "rate": 0.952,
+          "ci": [
+            0.773,
+            0.992
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 20,
+          "rate": 0.952,
+          "ci": [
+            0.773,
+            0.992
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 20,
+          "rate": 0.952,
+          "ci": [
+            0.773,
+            0.992
+          ]
+        }
+      },
+      "GREEDY": {
+        "primary": {
+          "n": 21,
+          "k": 11,
+          "rate": 0.524,
+          "ci": [
+            0.324,
+            0.717
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 11,
+          "rate": 0.524,
+          "ci": [
+            0.324,
+            0.717
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 9,
+          "rate": 0.429,
+          "ci": [
+            0.245,
+            0.635
+          ]
+        }
+      },
+      "GREEDY_VC": {
+        "primary": {
+          "n": 21,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 3,
+          "rate": 0.143,
+          "ci": [
+            0.05,
+            0.346
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 4,
+          "rate": 0.19,
+          "ci": [
+            0.077,
+            0.4
+          ]
+        }
+      },
+      "OURS": {
+        "primary": {
+          "n": 21,
+          "k": 7,
+          "rate": 0.333,
+          "ci": [
+            0.172,
+            0.546
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 7,
+          "rate": 0.333,
+          "ci": [
+            0.172,
+            0.546
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 7,
+          "rate": 0.333,
+          "ci": [
+            0.172,
+            0.546
+          ]
+        }
+      },
+      "OURS_no_purge": {
+        "primary": {
+          "n": 21,
+          "k": 16,
+          "rate": 0.762,
+          "ci": [
+            0.549,
+            0.894
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 16,
+          "rate": 0.762,
+          "ci": [
+            0.549,
+            0.894
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 17,
+          "rate": 0.81,
+          "ci": [
+            0.6,
+            0.923
+          ]
+        }
+      },
+      "OURS_VC": {
+        "primary": {
+          "n": 21,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        }
+      },
+      "CEILING": {
+        "primary": {
+          "n": 21,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.155
+          ]
+        },
+        "reverify": {
+          "n": 21,
+          "k": 1,
+          "rate": 0.048,
+          "ci": [
+            0.008,
+            0.227
+          ]
+        },
+        "heldout": {
+          "n": 21,
+          "k": 1,
+          "rate": 0.048,
+          "ci": [
+            0.008,
+            0.227
+          ]
+        }
+      }
+    },
+    "4": {
+      "A0": {
+        "primary": {
+          "n": 19,
+          "k": 19,
+          "rate": 1.0,
+          "ci": [
+            0.832,
+            1.0
+          ]
+        },
+        "reverify": {
+          "n": 19,
+          "k": 19,
+          "rate": 1.0,
+          "ci": [
+            0.832,
+            1.0
+          ]
+        },
+        "heldout": {
+          "n": 19,
+          "k": 19,
+          "rate": 1.0,
+          "ci": [
+            0.832,
+            1.0
+          ]
+        }
+      },
+      "GREEDY": {
+        "primary": {
+          "n": 19,
+          "k": 5,
+          "rate": 0.263,
+          "ci": [
+            0.118,
+            0.488
+          ]
+        },
+        "reverify": {
+          "n": 19,
+          "k": 4,
+          "rate": 0.211,
+          "ci": [
+            0.085,
+            0.433
+          ]
+        },
+        "heldout": {
+          "n": 19,
+          "k": 5,
+          "rate": 0.263,
+          "ci": [
+            0.118,
+            0.488
+          ]
+        }
+      },
+      "GREEDY_VC": {
+        "primary": {
+          "n": 19,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.168
+          ]
+        },
+        "reverify": {
+          "n": 19,
+          "k": 1,
+          "rate": 0.053,
+          "ci": [
+            0.009,
+            0.246
+          ]
+        },
+        "heldout": {
+          "n": 19,
+          "k": 1,
+          "rate": 0.053,
+          "ci": [
+            0.009,
+            0.246
+          ]
+        }
+      },
+      "OURS": {
+        "primary": {
+          "n": 19,
+          "k": 13,
+          "rate": 0.684,
+          "ci": [
+            0.46,
+            0.846
+          ]
+        },
+        "reverify": {
+          "n": 19,
+          "k": 13,
+          "rate": 0.684,
+          "ci": [
+            0.46,
+            0.846
+          ]
+        },
+        "heldout": {
+          "n": 19,
+          "k": 14,
+          "rate": 0.737,
+          "ci": [
+            0.512,
+            0.882
+          ]
+        }
+      },
+      "OURS_no_purge": {
+        "primary": {
+          "n": 19,
+          "k": 16,
+          "rate": 0.842,
+          "ci": [
+            0.624,
+            0.945
+          ]
+        },
+        "reverify": {
+          "n": 19,
+          "k": 16,
+          "rate": 0.842,
+          "ci": [
+            0.624,
+            0.945
+          ]
+        },
+        "heldout": {
+          "n": 19,
+          "k": 17,
+          "rate": 0.895,
+          "ci": [
+            0.686,
+            0.971
+          ]
+        }
+      },
+      "OURS_VC": {
+        "primary": {
+          "n": 19,
+          "k": 1,
+          "rate": 0.053,
+          "ci": [
+            0.009,
+            0.246
+          ]
+        },
+        "reverify": {
+          "n": 19,
+          "k": 1,
+          "rate": 0.053,
+          "ci": [
+            0.009,
+            0.246
+          ]
+        },
+        "heldout": {
+          "n": 19,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.168
+          ]
+        }
+      },
+      "CEILING": {
+        "primary": {
+          "n": 19,
+          "k": 1,
+          "rate": 0.053,
+          "ci": [
+            0.009,
+            0.246
+          ]
+        },
+        "reverify": {
+          "n": 19,
+          "k": 0,
+          "rate": 0.0,
+          "ci": [
+            0.0,
+            0.168
+          ]
+        },
+        "heldout": {
+          "n": 19,
+          "k": 1,
+          "rate": 0.053,
+          "ci": [
+            0.009,
+            0.246
+          ]
+        }
+      }
+    }
+  }
+}

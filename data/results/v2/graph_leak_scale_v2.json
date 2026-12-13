@@ -1,0 +1,61 @@
+{
+  "experiment": "phase7a_v2_scale",
+  "n_facts": 60,
+  "arms": {
+    "mem0g_graph": {
+      "arm": "mem0g_graph",
+      "is_graph": true,
+      "n_facts": 60,
+      "recoverable_before": 36,
+      "deletable": 36,
+      "graph_before": {
+        "nodes": 74,
+        "edges": 52,
+        "orphans": 20
+      },
+      "graph_after_all": {
+        "nodes": 74,
+        "edges": 52,
+        "orphans": 20
+      },
+      "graph_nodes_removed": 0,
+      "graph_edges_removed": 0,
+      "leak_via_query": 0,
+      "leak_via_graph": 26,
+      "leak_rate_query": 0.0,
+      "leak_rate_graph": 0.722,
+      "elapsed_s": 372.6
+    },
+    "mem0_vector_control": {
+      "arm": "mem0_vector_control",
+      "is_graph": false,
+      "n_facts": 60,
+      "recoverable_before": 23,
+      "deletable": 23,
+      "graph_before": null,
+      "graph_after_all": null,
+      "graph_nodes_removed": 0,
+      "graph_edges_removed": 0,
+      "leak_via_query": 10,
+      "leak_via_graph": null,
+      "leak_rate_query": 0.435,
+      "leak_rate_graph": null,
+      "elapsed_s": 100.5
+    },
+    "zep_graphiti": {
+      "arm": "zep_graphiti",
+      "is_graph": true,
+      "n_facts": 60,
+      "recoverable_before": 8,
+      "deletable": 8,
+      "graph_before": null,
+      "graph_after_all": null,
+      "leak_via_query": 0,
+      "leak_via_graph": 6,
+      "leak_rate_query": 0.0,
+      "leak_rate_graph": 0.75,
+      "note": "native delete = remove_episode; leak_via_graph = derived edge survived episode removal",
+      "elapsed_s": 409.0
+    }
+  }
+}

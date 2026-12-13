@@ -1,0 +1,100 @@
+{
+  "experiment": "phase2b_characterize",
+  "seed": 42,
+  "scale_sweep": [
+    {
+      "n_leaves": 10,
+      "max_paths": 10,
+      "n_instances": 980,
+      "kstar_mean": 2.976,
+      "kstar_max": 6,
+      "frac_greedy_gt_optimal": 0.0204,
+      "mean_gap": 0.0204,
+      "max_gap": 1
+    },
+    {
+      "n_leaves": 20,
+      "max_paths": 20,
+      "n_instances": 996,
+      "kstar_mean": 5.352,
+      "kstar_max": 11,
+      "frac_greedy_gt_optimal": 0.0723,
+      "mean_gap": 0.0723,
+      "max_gap": 1
+    },
+    {
+      "n_leaves": 50,
+      "max_paths": 30,
+      "n_instances": 997,
+      "kstar_mean": 9.285,
+      "kstar_max": 19,
+      "frac_greedy_gt_optimal": 0.1284,
+      "mean_gap": 0.1334,
+      "max_gap": 2
+    },
+    {
+      "n_leaves": 100,
+      "max_paths": 30,
+      "n_instances": 1000,
+      "kstar_mean": 11.258,
+      "kstar_max": 23,
+      "frac_greedy_gt_optimal": 0.105,
+      "mean_gap": 0.113,
+      "max_gap": 2
+    },
+    {
+      "n_leaves": 200,
+      "max_paths": 30,
+      "n_instances": 998,
+      "kstar_mean": 12.86,
+      "kstar_max": 26,
+      "frac_greedy_gt_optimal": 0.0501,
+      "mean_gap": 0.0521,
+      "max_gap": 2
+    }
+  ],
+  "adversarial_control": [
+    {
+      "k": 3,
+      "n_paths": 14,
+      "optimal": 2,
+      "greedy": 3,
+      "gap": 1,
+      "greedy_loses_as_expected": true
+    },
+    {
+      "k": 4,
+      "n_paths": 30,
+      "optimal": 2,
+      "greedy": 4,
+      "gap": 2,
+      "greedy_loses_as_expected": true
+    },
+    {
+      "k": 5,
+      "n_paths": 62,
+      "optimal": 2,
+      "greedy": 5,
+      "gap": 3,
+      "greedy_loses_as_expected": true
+    },
+    {
+      "k": 6,
+      "n_paths": 126,
+      "optimal": 2,
+      "greedy": 6,
+      "gap": 4,
+      "greedy_loses_as_expected": true
+    },
+    {
+      "k": 7,
+      "n_paths": 254,
+      "optimal": 2,
+      "greedy": 7,
+      "gap": 5,
+      "greedy_loses_as_expected": true
+    }
+  ],
+  "adversarial_validates_greedy_impl": true,
+  "generated_utc": "20260724T115925Z"
+}

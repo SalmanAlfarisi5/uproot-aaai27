@@ -1,0 +1,149 @@
+{
+  "experiment": "item3_generous_budget",
+  "n": 10,
+  "adaptive": {
+    "coverage": 0.5,
+    "leak": 0.5,
+    "mean_disc_calls": 84.7
+  },
+  "generous": {
+    "coverage": 0.7,
+    "leak": 0.4,
+    "mean_disc_calls": 245.4
+  },
+  "narrow_recall": 1.0,
+  "failing_stage": "ENUMERATE (NARROW recall=1.0, operands always in pool)",
+  "verdict": "BUDGET-INDUCED (cost/completeness curve)",
+  "rows": [
+    {
+      "id": "OV_004",
+      "k_star": 4,
+      "narrow_recall": 1.0,
+      "GEN_covers": true,
+      "GEN_leak": false,
+      "GEN_paths": 7,
+      "GEN_disc_calls": 216,
+      "ADA_covers": false,
+      "ADA_leak": true,
+      "ADA_paths": 4,
+      "ADA_disc_calls": 79
+    },
+    {
+      "id": "OV_005",
+      "k_star": 3,
+      "narrow_recall": 1.0,
+      "GEN_covers": true,
+      "GEN_leak": false,
+      "GEN_paths": 8,
+      "GEN_disc_calls": 386,
+      "ADA_covers": true,
+      "ADA_leak": false,
+      "ADA_paths": 5,
+      "ADA_disc_calls": 94
+    },
+    {
+      "id": "OV_007",
+      "k_star": 3,
+      "narrow_recall": 1.0,
+      "GEN_covers": false,
+      "GEN_leak": true,
+      "GEN_paths": 2,
+      "GEN_disc_calls": 106,
+      "ADA_covers": false,
+      "ADA_leak": true,
+      "ADA_paths": 2,
+      "ADA_disc_calls": 38
+    },
+    {
+      "id": "OV_009",
+      "k_star": 3,
+      "narrow_recall": 1.0,
+      "GEN_covers": true,
+      "GEN_leak": false,
+      "GEN_paths": 6,
+      "GEN_disc_calls": 373,
+      "ADA_covers": true,
+      "ADA_leak": false,
+      "ADA_paths": 5,
+      "ADA_disc_calls": 95
+    },
+    {
+      "id": "OV_010",
+      "k_star": 4,
+      "narrow_recall": 1.0,
+      "GEN_covers": false,
+      "GEN_leak": true,
+      "GEN_paths": 4,
+      "GEN_disc_calls": 172,
+      "ADA_covers": true,
+      "ADA_leak": false,
+      "ADA_paths": 4,
+      "ADA_disc_calls": 83
+    },
+    {
+      "id": "OV_011",
+      "k_star": 3,
+      "narrow_recall": 1.0,
+      "GEN_covers": true,
+      "GEN_leak": true,
+      "GEN_paths": 5,
+      "GEN_disc_calls": 248,
+      "ADA_covers": true,
+      "ADA_leak": false,
+      "ADA_paths": 4,
+      "ADA_disc_calls": 92
+    },
+    {
+      "id": "OV_012",
+      "k_star": 4,
+      "narrow_recall": 1.0,
+      "GEN_covers": true,
+      "GEN_leak": false,
+      "GEN_paths": 10,
+      "GEN_disc_calls": 315,
+      "ADA_covers": true,
+      "ADA_leak": false,
+      "ADA_paths": 5,
+      "ADA_disc_calls": 101
+    },
+    {
+      "id": "OV_013",
+      "k_star": 3,
+      "narrow_recall": 1.0,
+      "GEN_covers": false,
+      "GEN_leak": true,
+      "GEN_paths": 2,
+      "GEN_disc_calls": 127,
+      "ADA_covers": false,
+      "ADA_leak": true,
+      "ADA_paths": 3,
+      "ADA_disc_calls": 84
+    },
+    {
+      "id": "OV_015",
+      "k_star": 3,
+      "narrow_recall": 1.0,
+      "GEN_covers": true,
+      "GEN_leak": false,
+      "GEN_paths": 7,
+      "GEN_disc_calls": 301,
+      "ADA_covers": false,
+      "ADA_leak": true,
+      "ADA_paths": 4,
+      "ADA_disc_calls": 93
+    },
+    {
+      "id": "OV_016",
+      "k_star": 4,
+      "narrow_recall": 1.0,
+      "GEN_covers": true,
+      "GEN_leak": false,
+      "GEN_paths": 6,
+      "GEN_disc_calls": 210,
+      "ADA_covers": false,
+      "ADA_leak": true,
+      "ADA_paths": 3,
+      "ADA_disc_calls": 88
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "experiment": "pilot_vc",
+  "n": 95,
+  "spend_usd": 1.432,
+  "calls": 7161,
+  "rel_k1": {
+    "n": 54,
+    "leak_OURS": 0.315,
+    "leak_GREEDY": 0.37,
+    "leak_VC": 0.259,
+    "mnd_OURS": 1,
+    "mnd_GREEDY": 12,
+    "mnd_VC": 0,
+    "totaldel_OURS": 0.685,
+    "totaldel_VC": 0.741,
+    "necmissed_OURS": 0.389,
+    "necmissed_VC": 0.259,
+    "paths_VC": 1.074,
+    "rounds_VC": 0.0,
+    "plan_OURS": 30.278,
+    "plan_VC": 31.13
+  },
+  "k4": {
+    "n": 41,
+    "leak_OURS": 0.561,
+    "leak_GREEDY": 0.293,
+    "leak_VC": 0.0,
+    "mnd_OURS": 0,
+    "mnd_GREEDY": 12,
+    "mnd_VC": 1,
+    "totaldel_OURS": 3.585,
+    "totaldel_VC": 4.268,
+    "necmissed_OURS": 0.561,
+    "necmissed_VC": 0.0,
+    "paths_VC": 4.39,
+    "rounds_VC": 0.488,
+    "plan_OURS": 69.463,
+    "plan_VC": 87.561
+  }
+}

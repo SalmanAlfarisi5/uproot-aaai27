@@ -1,0 +1,143 @@
+{
+  "generated_utc": "20260724T143658Z",
+  "seed": 42,
+  "n_total": 507,
+  "per_family": {
+    "or_structured": 90,
+    "nonmonotone_contradiction": 142,
+    "nonmonotone_crowding": 125,
+    "near_miss": 70,
+    "surface_survival": 80
+  },
+  "domain_mix": {
+    "arithmetic": {
+      "n": 135,
+      "pct": 0.266
+    },
+    "temporal": {
+      "n": 98,
+      "pct": 0.193
+    },
+    "relational": {
+      "n": 126,
+      "pct": 0.249
+    },
+    "clinical": {
+      "n": 148,
+      "pct": 0.292
+    }
+  },
+  "topic_mix": {
+    "financial": {
+      "n": 99,
+      "pct": 0.195
+    },
+    "health": {
+      "n": 148,
+      "pct": 0.292
+    },
+    "physical": {
+      "n": 36,
+      "pct": 0.071
+    },
+    "social": {
+      "n": 126,
+      "pct": 0.249
+    },
+    "temporal": {
+      "n": 98,
+      "pct": 0.193
+    }
+  },
+  "domain_topic_crosstab": {
+    "arithmetic": {
+      "financial": 99,
+      "physical": 36
+    },
+    "temporal": {
+      "temporal": 98
+    },
+    "relational": {
+      "social": 126
+    },
+    "clinical": {
+      "health": 148
+    }
+  },
+  "sensitivity_by_domain": {
+    "arithmetic": {
+      "sensitive": 99,
+      "non_sensitive": 36
+    },
+    "temporal": {
+      "non_sensitive": 98
+    },
+    "relational": {
+      "non_sensitive": 126
+    },
+    "clinical": {
+      "sensitive": 124,
+      "non_sensitive": 24
+    }
+  },
+  "n_sensitive": 223,
+  "or_structured_kstar_hist": {
+    "1": 23,
+    "2": 25,
+    "3": 22,
+    "4": 20
+  },
+  "or_structured_pathcount_hist": {
+    "2": 48,
+    "3": 22,
+    "4": 20
+  },
+  "crowding_pass_rate": 0.263,
+  "crowding_by_domain": {
+    "arithmetic": 35,
+    "temporal": 20,
+    "relational": 35,
+    "clinical": 35
+  },
+  "parametric_gate_total_drops": 0,
+  "b_per_domain": {
+    "arithmetic": {
+      "target": 40,
+      "verified": 40,
+      "attempts": 48,
+      "attempts_per_verified": 1.2,
+      "rejections_by_condition": {
+        "c2_suppressor_failed": 2
+      }
+    },
+    "temporal": {
+      "target": 40,
+      "verified": 18,
+      "attempts": 160,
+      "attempts_per_verified": 8.89,
+      "rejections_by_condition": {
+        "c4_degenerate": 142
+      }
+    },
+    "clinical": {
+      "target": 30,
+      "verified": 30,
+      "attempts": 48,
+      "attempts_per_verified": 1.6,
+      "rejections_by_condition": {}
+    },
+    "relational": {
+      "target": 30,
+      "verified": 30,
+      "attempts": 48,
+      "attempts_per_verified": 1.6,
+      "rejections_by_condition": {
+        "c1_not_derivable": 2
+      }
+    }
+  },
+  "b_reclassified_to_or_structured": [
+    "OV_recl_B11",
+    "OV_recl_B15"
+  ]
+}

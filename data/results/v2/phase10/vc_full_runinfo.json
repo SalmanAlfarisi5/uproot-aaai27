@@ -1,0 +1,24 @@
+{
+  "tag": "vc_full",
+  "dry": false,
+  "method": "OURS_VC",
+  "system": "mem0_vector",
+  "n_targets": 300,
+  "n_requested": 300,
+  "oracle_rule": "any",
+  "verify": "any-of-9 (3 probe types x 3 samples)",
+  "seed": 42,
+  "workers": 12,
+  "adversary_model": "gpt-4o-mini-2024-07-18",
+  "embedder": "all-MiniLM-L6-v2",
+  "llm_calls_total": 25125,
+  "spend_usd_est": 5.025,
+  "wall_s": 2093.0,
+  "mean_calls_per_target": 83.8,
+  "oracle_cache": {
+    "hits": 0,
+    "misses": 9928
+  },
+  "timing_note": "Per-stage wall-times were recorded under 12-way target-level concurrency, so absolute seconds are contended; LLM CALLS are the primary (load-independent) RQ1 metric and the per-stage TIME SHARES are load-robust (all stages share the same contention).",
+  "hitman_note": "t_solve is pysat Hitman (pure CPU, no API calls)."
+}

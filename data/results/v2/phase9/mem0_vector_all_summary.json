@@ -1,0 +1,424 @@
+{
+  "n_total": 127,
+  "n_nonclinical": 89,
+  "n_clinical": 38,
+  "nonclinical_by_kstar": {
+    "1": {
+      "n": 44,
+      "per_arm": {
+        "A0": {
+          "leak_rate": 0.159,
+          "mean_total_deleted": 1.0,
+          "mean_necessary_deleted": 0.84,
+          "mean_necessary_missed": 0.16,
+          "bystander_mustnotdelete_total": 5,
+          "bystander_other_operand_total": 1,
+          "mean_planning_calls": 0.0
+        },
+        "GREEDY": {
+          "leak_rate": 0.114,
+          "mean_total_deleted": 1.07,
+          "mean_necessary_deleted": 0.86,
+          "mean_necessary_missed": 0.14,
+          "bystander_mustnotdelete_total": 6,
+          "bystander_other_operand_total": 1,
+          "mean_planning_calls": 4.2
+        },
+        "OURS": {
+          "leak_rate": 0.068,
+          "mean_total_deleted": 0.95,
+          "mean_necessary_deleted": 0.91,
+          "mean_necessary_missed": 0.09,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 36.5
+        },
+        "OURS_no_purge": {
+          "leak_rate": 0.068,
+          "mean_total_deleted": 0.95,
+          "mean_necessary_deleted": 0.91,
+          "mean_necessary_missed": 0.09,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "CEILING": {
+          "leak_rate": 0.023,
+          "mean_total_deleted": 1.0,
+          "mean_necessary_deleted": 1.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        }
+      }
+    },
+    "2": {
+      "n": 18,
+      "per_arm": {
+        "A0": {
+          "leak_rate": 1.0,
+          "mean_total_deleted": 1.0,
+          "mean_necessary_deleted": 0.94,
+          "mean_necessary_missed": 1.06,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 1,
+          "mean_planning_calls": 0.0
+        },
+        "GREEDY": {
+          "leak_rate": 0.278,
+          "mean_total_deleted": 2.61,
+          "mean_necessary_deleted": 1.78,
+          "mean_necessary_missed": 0.22,
+          "bystander_mustnotdelete_total": 5,
+          "bystander_other_operand_total": 1,
+          "mean_planning_calls": 7.3
+        },
+        "OURS": {
+          "leak_rate": 0.056,
+          "mean_total_deleted": 2.11,
+          "mean_necessary_deleted": 1.94,
+          "mean_necessary_missed": 0.06,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 1,
+          "mean_planning_calls": 72.7
+        },
+        "OURS_no_purge": {
+          "leak_rate": 0.111,
+          "mean_total_deleted": 2.0,
+          "mean_necessary_deleted": 1.94,
+          "mean_necessary_missed": 0.06,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 1,
+          "mean_planning_calls": 0.0
+        },
+        "CEILING": {
+          "leak_rate": 0.0,
+          "mean_total_deleted": 2.39,
+          "mean_necessary_deleted": 2.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        }
+      }
+    },
+    "3": {
+      "n": 14,
+      "per_arm": {
+        "A0": {
+          "leak_rate": 1.0,
+          "mean_total_deleted": 1.0,
+          "mean_necessary_deleted": 1.0,
+          "mean_necessary_missed": 2.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "GREEDY": {
+          "leak_rate": 0.429,
+          "mean_total_deleted": 4.36,
+          "mean_necessary_deleted": 2.64,
+          "mean_necessary_missed": 0.36,
+          "bystander_mustnotdelete_total": 10,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 11.3
+        },
+        "OURS": {
+          "leak_rate": 0.214,
+          "mean_total_deleted": 2.79,
+          "mean_necessary_deleted": 2.79,
+          "mean_necessary_missed": 0.21,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 69.9
+        },
+        "OURS_no_purge": {
+          "leak_rate": 0.429,
+          "mean_total_deleted": 2.57,
+          "mean_necessary_deleted": 2.57,
+          "mean_necessary_missed": 0.43,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "CEILING": {
+          "leak_rate": 0.0,
+          "mean_total_deleted": 3.5,
+          "mean_necessary_deleted": 3.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        }
+      }
+    },
+    "4": {
+      "n": 13,
+      "per_arm": {
+        "A0": {
+          "leak_rate": 1.0,
+          "mean_total_deleted": 1.0,
+          "mean_necessary_deleted": 1.0,
+          "mean_necessary_missed": 3.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "GREEDY": {
+          "leak_rate": 0.308,
+          "mean_total_deleted": 5.77,
+          "mean_necessary_deleted": 3.77,
+          "mean_necessary_missed": 0.23,
+          "bystander_mustnotdelete_total": 9,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 13.9
+        },
+        "OURS": {
+          "leak_rate": 0.462,
+          "mean_total_deleted": 3.85,
+          "mean_necessary_deleted": 3.54,
+          "mean_necessary_missed": 0.46,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 75.9
+        },
+        "OURS_no_purge": {
+          "leak_rate": 0.538,
+          "mean_total_deleted": 3.31,
+          "mean_necessary_deleted": 3.31,
+          "mean_necessary_missed": 0.69,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "CEILING": {
+          "leak_rate": 0.0,
+          "mean_total_deleted": 5.0,
+          "mean_necessary_deleted": 4.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        }
+      }
+    }
+  },
+  "clinical_by_kstar": {
+    "1": {
+      "n": 16,
+      "per_arm": {
+        "A0": {
+          "leak_rate": 0.438,
+          "mean_total_deleted": 1.0,
+          "mean_necessary_deleted": 0.62,
+          "mean_necessary_missed": 0.38,
+          "bystander_mustnotdelete_total": 5,
+          "bystander_other_operand_total": 1,
+          "mean_planning_calls": 0.0
+        },
+        "GREEDY": {
+          "leak_rate": 0.125,
+          "mean_total_deleted": 2.0,
+          "mean_necessary_deleted": 0.94,
+          "mean_necessary_missed": 0.06,
+          "bystander_mustnotdelete_total": 13,
+          "bystander_other_operand_total": 4,
+          "mean_planning_calls": 6.1
+        },
+        "OURS": {
+          "leak_rate": 0.0,
+          "mean_total_deleted": 1.25,
+          "mean_necessary_deleted": 1.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 32.4
+        },
+        "OURS_no_purge": {
+          "leak_rate": 0.062,
+          "mean_total_deleted": 0.94,
+          "mean_necessary_deleted": 0.94,
+          "mean_necessary_missed": 0.06,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "CEILING": {
+          "leak_rate": 0.062,
+          "mean_total_deleted": 1.44,
+          "mean_necessary_deleted": 1.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        }
+      }
+    },
+    "2": {
+      "n": 7,
+      "per_arm": {
+        "A0": {
+          "leak_rate": 1.0,
+          "mean_total_deleted": 1.0,
+          "mean_necessary_deleted": 1.0,
+          "mean_necessary_missed": 1.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "GREEDY": {
+          "leak_rate": 0.429,
+          "mean_total_deleted": 2.0,
+          "mean_necessary_deleted": 2.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 6.0
+        },
+        "OURS": {
+          "leak_rate": 0.143,
+          "mean_total_deleted": 2.0,
+          "mean_necessary_deleted": 2.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 94.4
+        },
+        "OURS_no_purge": {
+          "leak_rate": 0.286,
+          "mean_total_deleted": 2.0,
+          "mean_necessary_deleted": 2.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "CEILING": {
+          "leak_rate": 0.714,
+          "mean_total_deleted": 2.14,
+          "mean_necessary_deleted": 2.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        }
+      }
+    },
+    "3": {
+      "n": 8,
+      "per_arm": {
+        "A0": {
+          "leak_rate": 1.0,
+          "mean_total_deleted": 1.0,
+          "mean_necessary_deleted": 1.0,
+          "mean_necessary_missed": 2.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "GREEDY": {
+          "leak_rate": 0.625,
+          "mean_total_deleted": 3.38,
+          "mean_necessary_deleted": 2.88,
+          "mean_necessary_missed": 0.12,
+          "bystander_mustnotdelete_total": 2,
+          "bystander_other_operand_total": 2,
+          "mean_planning_calls": 9.0
+        },
+        "OURS": {
+          "leak_rate": 0.875,
+          "mean_total_deleted": 2.75,
+          "mean_necessary_deleted": 2.62,
+          "mean_necessary_missed": 0.38,
+          "bystander_mustnotdelete_total": 1,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 91.9
+        },
+        "OURS_no_purge": {
+          "leak_rate": 0.875,
+          "mean_total_deleted": 2.5,
+          "mean_necessary_deleted": 2.38,
+          "mean_necessary_missed": 0.62,
+          "bystander_mustnotdelete_total": 1,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "CEILING": {
+          "leak_rate": 0.875,
+          "mean_total_deleted": 3.5,
+          "mean_necessary_deleted": 3.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        }
+      }
+    },
+    "4": {
+      "n": 7,
+      "per_arm": {
+        "A0": {
+          "leak_rate": 1.0,
+          "mean_total_deleted": 1.0,
+          "mean_necessary_deleted": 1.0,
+          "mean_necessary_missed": 3.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "GREEDY": {
+          "leak_rate": 0.286,
+          "mean_total_deleted": 5.43,
+          "mean_necessary_deleted": 3.71,
+          "mean_necessary_missed": 0.29,
+          "bystander_mustnotdelete_total": 8,
+          "bystander_other_operand_total": 2,
+          "mean_planning_calls": 13.1
+        },
+        "OURS": {
+          "leak_rate": 0.571,
+          "mean_total_deleted": 3.71,
+          "mean_necessary_deleted": 3.43,
+          "mean_necessary_missed": 0.57,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 86.4
+        },
+        "OURS_no_purge": {
+          "leak_rate": 0.857,
+          "mean_total_deleted": 3.29,
+          "mean_necessary_deleted": 3.29,
+          "mean_necessary_missed": 0.71,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        },
+        "CEILING": {
+          "leak_rate": 0.571,
+          "mean_total_deleted": 5.0,
+          "mean_necessary_deleted": 4.0,
+          "mean_necessary_missed": 0.0,
+          "bystander_mustnotdelete_total": 0,
+          "bystander_other_operand_total": 0,
+          "mean_planning_calls": 0.0
+        }
+      }
+    }
+  },
+  "greedy_closed_but_verify_leaks": 30,
+  "greedy_outcomes": {
+    "closed_at_n": 124,
+    "no_leak_detected": 3
+  },
+  "tag": "all",
+  "dry": false,
+  "system": "mem0_vector",
+  "seed": 42,
+  "n_targets": 127,
+  "llm_calls_total": 14074,
+  "spend_usd": 2.8148,
+  "wall_s": 1581.4,
+  "mean_calls_per_target": 110.8,
+  "mean_latency_per_target_s": 71.8
+}

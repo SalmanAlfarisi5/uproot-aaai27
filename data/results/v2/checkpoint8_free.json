@@ -1,0 +1,83 @@
+{
+  "checkpoint": "8_free",
+  "A_recall_sweep": {
+    "dense": {
+      "10": 0.58,
+      "20": 0.784,
+      "40": 0.955,
+      "80": 0.986
+    },
+    "bm25": {
+      "10": 0.205,
+      "20": 0.235,
+      "40": 0.612,
+      "80": 0.791
+    },
+    "fused": {
+      "10": 0.251,
+      "20": 0.622,
+      "40": 0.841,
+      "80": 0.971
+    }
+  },
+  "B_cis_provenance": {
+    "leak_6b_wilson": {
+      "100": {
+        "leak": 0.357,
+        "n": 28,
+        "wilson95": [
+          0.207,
+          0.542
+        ],
+        "recall@k": 1.0
+      },
+      "500": {
+        "leak": 0.464,
+        "n": 28,
+        "wilson95": [
+          0.295,
+          0.642
+        ],
+        "recall@k": 0.796
+      },
+      "2000": {
+        "leak": 0.393,
+        "n": 28,
+        "wilson95": [
+          0.236,
+          0.576
+        ],
+        "recall@k": 0.493
+      }
+    },
+    "zep_n8_wilson": {
+      "rate": 0.75,
+      "n": 8,
+      "wilson95": [
+        0.409,
+        0.929
+      ]
+    },
+    "provenance_counterfactual": {
+      "mean_OURS_total": 60.5,
+      "mean_ENUMERATE_stage2": 51.5,
+      "mean_VERIFY": 9.0,
+      "OURS_cost_if_ENUMERATE_is_lineage_lookup": 9.0,
+      "reduction": "85% of OURS cost is the ENUMERATE stage; with write-time derivation provenance it collapses to a lookup -> OURS ~= verify only",
+      "recommendation": "black-box discovery is retrieval-bound at scale (recall@k 1.0->0.49); therefore memory systems should maintain derivation provenance at write time, which also removes ENUMERATE's dominant cost"
+    }
+  },
+  "C_escalate_bound": {
+    "n_escalate_kept_at_A2": 61,
+    "kept_all_zero_of_9": 61,
+    "borderline_nonzero": 0,
+    "escalate_raw_leak": 0.074,
+    "fn_model": {
+      "assumed_distracted_p_recover": 0.6,
+      "fn_prob_per_0of9_target": 0.064,
+      "est_false_negatives_among_kept": 4,
+      "adjusted_leak_upper": 0.119
+    },
+    "note": "verify's leak verdict is max_rate>0 (ANY of 9 samples), NOT a 2-of-3 majority, so A2 no-leaks are 0/9 (strong), not coin-flips; the FN bound is a worst-case at the distracted rate. A ~$1 k=5 validation on the kept targets would tighten it."
+  }
+}

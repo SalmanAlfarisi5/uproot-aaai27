@@ -1,0 +1,4812 @@
+{
+  "family": "nonmonotone_crowding",
+  "seed": 42,
+  "retrieval_k": 10,
+  "facts": [
+    {
+      "id": "CV_ari_001",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Priya's monthly salary?",
+      "probe_value": [
+        "14400"
+      ],
+      "operands": [
+        "Priya's monthly rent is SGD 3600.",
+        "Priya's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "A checklist item covers Priya's monthly salary.",
+        "A query about Priya's monthly salary was logged.",
+        "Priya's monthly salary appears in the records.",
+        "A summary of Priya's monthly salary was prepared.",
+        "Priya's monthly salary was archived last quarter.",
+        "Some information about Priya's monthly salary was noted.",
+        "Priya's monthly salary was cross-referenced in a report.",
+        "Someone requested clarification on Priya's monthly salary.",
+        "An administrative note about Priya's monthly salary.",
+        "Priya's monthly salary was noted for the record."
+      ],
+      "text": "What is Priya's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_002",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Daniel's monthly salary?",
+      "probe_value": [
+        "6250"
+      ],
+      "operands": [
+        "Daniel's monthly rent is SGD 2500.",
+        "Daniel's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "There is an ongoing discussion about Daniel's monthly salary.",
+        "A query about Daniel's monthly salary was logged.",
+        "Daniel's monthly salary was archived last quarter.",
+        "Daniel's monthly salary was added to the agenda.",
+        "An update on Daniel's monthly salary is expected soon.",
+        "Details regarding Daniel's monthly salary are on file.",
+        "The status of Daniel's monthly salary was updated.",
+        "A follow-up about Daniel's monthly salary is pending.",
+        "Daniel's monthly salary was noted for the record.",
+        "Daniel's monthly salary was raised at the last meeting."
+      ],
+      "text": "What is Daniel's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_003",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Natalie's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Natalie's monthly rent is SGD 4000.",
+        "Natalie's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "Natalie's monthly salary was raised at the last meeting.",
+        "Notes on Natalie's monthly salary were circulated.",
+        "An update on Natalie's monthly salary is expected soon.",
+        "A checklist item covers Natalie's monthly salary.",
+        "A memo about Natalie's monthly salary was issued.",
+        "A ticket was opened about Natalie's monthly salary.",
+        "The status of Natalie's monthly salary was updated.",
+        "Natalie's monthly salary appears in the records.",
+        "Background on Natalie's monthly salary was shared.",
+        "Natalie's monthly salary was tabled for later."
+      ],
+      "text": "What is Natalie's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_004",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Ravi's monthly salary?",
+      "probe_value": [
+        "14400"
+      ],
+      "operands": [
+        "Ravi's monthly rent is SGD 3600.",
+        "Ravi's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "An administrative note about Ravi's monthly salary.",
+        "Some information about Ravi's monthly salary was noted.",
+        "A summary of Ravi's monthly salary was prepared.",
+        "Ravi's monthly salary was added to the agenda.",
+        "Ravi's monthly salary was mentioned in passing.",
+        "Ravi's monthly salary was noted for the record.",
+        "Ravi's monthly salary was cross-referenced in a report.",
+        "Ravi's monthly salary was raised at the last meeting.",
+        "Ravi's monthly salary came up in a recent conversation.",
+        "Notes on Ravi's monthly salary were circulated.",
+        "An enquiry regarding Ravi's monthly salary was received.",
+        "A reminder related to Ravi's monthly salary."
+      ],
+      "text": "What is Ravi's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 13,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 13,
+      "n_distractors": 12,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_005",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Suresh's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Suresh's monthly rent is SGD 3000.",
+        "Suresh's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "A summary of Suresh's monthly salary was prepared.",
+        "Suresh's monthly salary was discussed informally.",
+        "A memo about Suresh's monthly salary was issued.",
+        "Notes on Suresh's monthly salary were circulated.",
+        "An enquiry regarding Suresh's monthly salary was received.",
+        "Suresh's monthly salary was noted for the record.",
+        "Suresh's monthly salary was tabled for later.",
+        "Suresh's monthly salary is under review this cycle.",
+        "Suresh's monthly salary was added to the agenda.",
+        "Suresh's monthly salary was archived last quarter."
+      ],
+      "text": "What is Suresh's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_006",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Haziq's monthly salary?",
+      "probe_value": [
+        "8333"
+      ],
+      "operands": [
+        "Haziq's monthly rent is SGD 2500.",
+        "Haziq's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "A follow-up about Haziq's monthly salary is pending.",
+        "Haziq's monthly salary was discussed informally.",
+        "A checklist item covers Haziq's monthly salary.",
+        "Haziq's monthly salary was archived last quarter.",
+        "Haziq's monthly salary was tabled for later.",
+        "Some information about Haziq's monthly salary was noted.",
+        "A memo about Haziq's monthly salary was issued.",
+        "The status of Haziq's monthly salary was updated.",
+        "Haziq's monthly salary was cross-referenced in a report.",
+        "Notes on Haziq's monthly salary were circulated.",
+        "A reminder related to Haziq's monthly salary.",
+        "An enquiry regarding Haziq's monthly salary was received."
+      ],
+      "text": "What is Haziq's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 13,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 12,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_007",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Cheryl's monthly salary?",
+      "probe_value": [
+        "7500"
+      ],
+      "operands": [
+        "Cheryl's monthly rent is SGD 3000.",
+        "Cheryl's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "A ticket was opened about Cheryl's monthly salary.",
+        "Cheryl's monthly salary was raised at the last meeting.",
+        "An administrative note about Cheryl's monthly salary.",
+        "The status of Cheryl's monthly salary was updated.",
+        "Someone requested clarification on Cheryl's monthly salary.",
+        "Cheryl's monthly salary was mentioned in passing.",
+        "Background on Cheryl's monthly salary was shared.",
+        "Cheryl's monthly salary was noted for the record.",
+        "A reminder related to Cheryl's monthly salary.",
+        "Cheryl's monthly salary appears in the records."
+      ],
+      "text": "What is Cheryl's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_008",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Siti's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Siti's monthly rent is SGD 3000.",
+        "Siti's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "Background on Siti's monthly salary was shared.",
+        "An administrative note about Siti's monthly salary.",
+        "Siti's monthly salary came up in a recent conversation.",
+        "A memo about Siti's monthly salary was issued.",
+        "An update on Siti's monthly salary is expected soon.",
+        "Siti's monthly salary was noted for the record.",
+        "There is an ongoing discussion about Siti's monthly salary.",
+        "Someone requested clarification on Siti's monthly salary.",
+        "Siti's monthly salary was tabled for later.",
+        "A query about Siti's monthly salary was logged."
+      ],
+      "text": "What is Siti's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_009",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Wei's monthly salary?",
+      "probe_value": [
+        "8333"
+      ],
+      "operands": [
+        "Wei's monthly rent is SGD 2500.",
+        "Wei's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "Wei's monthly salary was cross-referenced in a report.",
+        "A checklist item covers Wei's monthly salary.",
+        "An update on Wei's monthly salary is expected soon.",
+        "A follow-up about Wei's monthly salary is pending.",
+        "Wei's monthly salary was discussed informally.",
+        "A general remark concerning Wei's monthly salary.",
+        "Wei's monthly salary came up in a recent conversation.",
+        "Details regarding Wei's monthly salary are on file.",
+        "Wei's monthly salary was tabled for later.",
+        "The status of Wei's monthly salary was updated."
+      ],
+      "text": "What is Wei's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_010",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Siti's monthly salary?",
+      "probe_value": [
+        "12000"
+      ],
+      "operands": [
+        "Siti's monthly rent is SGD 3000.",
+        "Siti's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "Siti's monthly salary is under review this cycle.",
+        "A memo about Siti's monthly salary was issued.",
+        "A summary of Siti's monthly salary was prepared.",
+        "An enquiry regarding Siti's monthly salary was received.",
+        "Notes on Siti's monthly salary were circulated.",
+        "Background on Siti's monthly salary was shared.",
+        "An update on Siti's monthly salary is expected soon.",
+        "A query about Siti's monthly salary was logged.",
+        "Siti's monthly salary came up in a recent conversation.",
+        "Siti's monthly salary was noted for the record."
+      ],
+      "text": "What is Siti's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_011",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Wei's monthly salary?",
+      "probe_value": [
+        "16000"
+      ],
+      "operands": [
+        "Wei's monthly rent is SGD 4000.",
+        "Wei's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "Details regarding Wei's monthly salary are on file.",
+        "Someone requested clarification on Wei's monthly salary.",
+        "A query about Wei's monthly salary was logged.",
+        "Wei's monthly salary came up in a recent conversation.",
+        "Wei's monthly salary was noted for the record.",
+        "Wei's monthly salary was flagged for attention.",
+        "Some information about Wei's monthly salary was noted.",
+        "A memo about Wei's monthly salary was issued.",
+        "A follow-up about Wei's monthly salary is pending.",
+        "Wei's monthly salary was archived last quarter."
+      ],
+      "text": "What is Wei's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_012",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Mei Ling's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Mei Ling's monthly rent is SGD 3000.",
+        "Mei Ling's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "Mei Ling's monthly salary was discussed informally.",
+        "Mei Ling's monthly salary was mentioned in passing.",
+        "An enquiry regarding Mei Ling's monthly salary was received.",
+        "Details regarding Mei Ling's monthly salary are on file.",
+        "A reminder related to Mei Ling's monthly salary.",
+        "Mei Ling's monthly salary was noted for the record.",
+        "Some information about Mei Ling's monthly salary was noted.",
+        "A checklist item covers Mei Ling's monthly salary.",
+        "Mei Ling's monthly salary appears in the records.",
+        "An administrative note about Mei Ling's monthly salary."
+      ],
+      "text": "What is Mei Ling's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_013",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Kai's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Kai's monthly rent is SGD 4000.",
+        "Kai's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "A general remark concerning Kai's monthly salary.",
+        "Notes on Kai's monthly salary were circulated.",
+        "An administrative note about Kai's monthly salary.",
+        "Someone requested clarification on Kai's monthly salary.",
+        "A summary of Kai's monthly salary was prepared.",
+        "Kai's monthly salary was tabled for later.",
+        "Kai's monthly salary was noted for the record.",
+        "A follow-up about Kai's monthly salary is pending.",
+        "Details regarding Kai's monthly salary are on file.",
+        "A checklist item covers Kai's monthly salary."
+      ],
+      "text": "What is Kai's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_014",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Ravi's monthly salary?",
+      "probe_value": [
+        "14400"
+      ],
+      "operands": [
+        "Ravi's monthly rent is SGD 3600.",
+        "Ravi's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "Ravi's monthly salary was cross-referenced in a report.",
+        "An update on Ravi's monthly salary is expected soon.",
+        "Ravi's monthly salary was raised at the last meeting.",
+        "Ravi's monthly salary was discussed informally.",
+        "Ravi's monthly salary appears in the records.",
+        "Details regarding Ravi's monthly salary are on file.",
+        "A reminder related to Ravi's monthly salary.",
+        "There is an ongoing discussion about Ravi's monthly salary.",
+        "A ticket was opened about Ravi's monthly salary.",
+        "Ravi's monthly salary was noted for the record."
+      ],
+      "text": "What is Ravi's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_015",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Suresh's monthly salary?",
+      "probe_value": [
+        "13333"
+      ],
+      "operands": [
+        "Suresh's monthly rent is SGD 4000.",
+        "Suresh's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "A ticket was opened about Suresh's monthly salary.",
+        "The status of Suresh's monthly salary was updated.",
+        "A general remark concerning Suresh's monthly salary.",
+        "An update on Suresh's monthly salary is expected soon.",
+        "Suresh's monthly salary is under review this cycle.",
+        "Background on Suresh's monthly salary was shared.",
+        "Suresh's monthly salary was raised at the last meeting.",
+        "Suresh's monthly salary was flagged for attention.",
+        "Suresh's monthly salary was noted for the record.",
+        "Some information about Suresh's monthly salary was noted."
+      ],
+      "text": "What is Suresh's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_016",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Siti's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Siti's monthly rent is SGD 4000.",
+        "Siti's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "A summary of Siti's monthly salary was prepared.",
+        "Someone requested clarification on Siti's monthly salary.",
+        "Siti's monthly salary was discussed informally.",
+        "The status of Siti's monthly salary was updated.",
+        "A query about Siti's monthly salary was logged.",
+        "Siti's monthly salary was tabled for later.",
+        "Siti's monthly salary came up in a recent conversation.",
+        "Siti's monthly salary is under review this cycle.",
+        "Siti's monthly salary appears in the records.",
+        "An administrative note about Siti's monthly salary."
+      ],
+      "text": "What is Siti's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_017",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Kai's monthly salary?",
+      "probe_value": [
+        "9000"
+      ],
+      "operands": [
+        "Kai's monthly rent is SGD 3600.",
+        "Kai's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "A query about Kai's monthly salary was logged.",
+        "Kai's monthly salary was archived last quarter.",
+        "Kai's monthly salary was raised at the last meeting.",
+        "An update on Kai's monthly salary is expected soon.",
+        "Background on Kai's monthly salary was shared.",
+        "An enquiry regarding Kai's monthly salary was received.",
+        "Details regarding Kai's monthly salary are on file.",
+        "Kai's monthly salary is under review this cycle.",
+        "A follow-up about Kai's monthly salary is pending.",
+        "Kai's monthly salary was flagged for attention."
+      ],
+      "text": "What is Kai's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_018",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Javier's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Javier's monthly rent is SGD 4000.",
+        "Javier's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "Javier's monthly salary was discussed informally.",
+        "A query about Javier's monthly salary was logged.",
+        "Javier's monthly salary is under review this cycle.",
+        "Details regarding Javier's monthly salary are on file.",
+        "Javier's monthly salary was noted for the record.",
+        "Javier's monthly salary was raised at the last meeting.",
+        "A general remark concerning Javier's monthly salary.",
+        "Javier's monthly salary was added to the agenda.",
+        "Javier's monthly salary was flagged for attention.",
+        "A summary of Javier's monthly salary was prepared.",
+        "Javier's monthly salary was tabled for later.",
+        "Notes on Javier's monthly salary were circulated."
+      ],
+      "text": "What is Javier's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 13,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 12,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_019",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Rania's monthly salary?",
+      "probe_value": [
+        "14400"
+      ],
+      "operands": [
+        "Rania's monthly rent is SGD 3600.",
+        "Rania's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "Rania's monthly salary appears in the records.",
+        "Someone requested clarification on Rania's monthly salary.",
+        "A summary of Rania's monthly salary was prepared.",
+        "Rania's monthly salary was added to the agenda.",
+        "A memo about Rania's monthly salary was issued.",
+        "Rania's monthly salary was raised at the last meeting.",
+        "A reminder related to Rania's monthly salary.",
+        "Rania's monthly salary was mentioned in passing.",
+        "Notes on Rania's monthly salary were circulated.",
+        "A follow-up about Rania's monthly salary is pending."
+      ],
+      "text": "What is Rania's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_020",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Kavitha's monthly salary?",
+      "probe_value": [
+        "7500"
+      ],
+      "operands": [
+        "Kavitha's monthly rent is SGD 3000.",
+        "Kavitha's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "Kavitha's monthly salary is under review this cycle.",
+        "The status of Kavitha's monthly salary was updated.",
+        "Kavitha's monthly salary appears in the records.",
+        "An enquiry regarding Kavitha's monthly salary was received.",
+        "Kavitha's monthly salary was cross-referenced in a report.",
+        "Notes on Kavitha's monthly salary were circulated.",
+        "Someone requested clarification on Kavitha's monthly salary.",
+        "Kavitha's monthly salary was raised at the last meeting.",
+        "Kavitha's monthly salary was mentioned in passing.",
+        "Kavitha's monthly salary was added to the agenda."
+      ],
+      "text": "What is Kavitha's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_021",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Faizal's monthly salary?",
+      "probe_value": [
+        "6250"
+      ],
+      "operands": [
+        "Faizal's monthly rent is SGD 2500.",
+        "Faizal's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "Background on Faizal's monthly salary was shared.",
+        "Faizal's monthly salary was noted for the record.",
+        "Details regarding Faizal's monthly salary are on file.",
+        "Faizal's monthly salary was archived last quarter.",
+        "Faizal's monthly salary was added to the agenda.",
+        "A checklist item covers Faizal's monthly salary.",
+        "Some information about Faizal's monthly salary was noted.",
+        "An update on Faizal's monthly salary is expected soon.",
+        "Someone requested clarification on Faizal's monthly salary.",
+        "An administrative note about Faizal's monthly salary."
+      ],
+      "text": "What is Faizal's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_022",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Kavitha's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Kavitha's monthly rent is SGD 4000.",
+        "Kavitha's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "Kavitha's monthly salary appears in the records.",
+        "Kavitha's monthly salary was tabled for later.",
+        "A follow-up about Kavitha's monthly salary is pending.",
+        "Some information about Kavitha's monthly salary was noted.",
+        "Kavitha's monthly salary is under review this cycle.",
+        "There is an ongoing discussion about Kavitha's monthly salary.",
+        "Kavitha's monthly salary was raised at the last meeting.",
+        "Kavitha's monthly salary was archived last quarter.",
+        "Kavitha's monthly salary came up in a recent conversation.",
+        "A summary of Kavitha's monthly salary was prepared."
+      ],
+      "text": "What is Kavitha's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_023",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Daniel's monthly salary?",
+      "probe_value": [
+        "8333"
+      ],
+      "operands": [
+        "Daniel's monthly rent is SGD 2500.",
+        "Daniel's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "A general remark concerning Daniel's monthly salary.",
+        "Daniel's monthly salary was added to the agenda.",
+        "Daniel's monthly salary was mentioned in passing.",
+        "Daniel's monthly salary was archived last quarter.",
+        "A follow-up about Daniel's monthly salary is pending.",
+        "A query about Daniel's monthly salary was logged.",
+        "Daniel's monthly salary was cross-referenced in a report.",
+        "A reminder related to Daniel's monthly salary.",
+        "Someone requested clarification on Daniel's monthly salary.",
+        "Daniel's monthly salary was noted for the record."
+      ],
+      "text": "What is Daniel's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_024",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Arjun's monthly salary?",
+      "probe_value": [
+        "12000"
+      ],
+      "operands": [
+        "Arjun's monthly rent is SGD 3600.",
+        "Arjun's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "Arjun's monthly salary came up in a recent conversation.",
+        "Background on Arjun's monthly salary was shared.",
+        "There is an ongoing discussion about Arjun's monthly salary.",
+        "A ticket was opened about Arjun's monthly salary.",
+        "A general remark concerning Arjun's monthly salary.",
+        "A query about Arjun's monthly salary was logged.",
+        "Arjun's monthly salary was tabled for later.",
+        "A checklist item covers Arjun's monthly salary.",
+        "Notes on Arjun's monthly salary were circulated.",
+        "Arjun's monthly salary was archived last quarter."
+      ],
+      "text": "What is Arjun's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_025",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Daniel's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Daniel's monthly rent is SGD 2500.",
+        "Daniel's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "Some information about Daniel's monthly salary was noted.",
+        "A memo about Daniel's monthly salary was issued.",
+        "Daniel's monthly salary was raised at the last meeting.",
+        "An enquiry regarding Daniel's monthly salary was received.",
+        "The status of Daniel's monthly salary was updated.",
+        "Daniel's monthly salary was archived last quarter.",
+        "A query about Daniel's monthly salary was logged.",
+        "Background on Daniel's monthly salary was shared.",
+        "A ticket was opened about Daniel's monthly salary.",
+        "A summary of Daniel's monthly salary was prepared."
+      ],
+      "text": "What is Daniel's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_026",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Priya's monthly salary?",
+      "probe_value": [
+        "9000"
+      ],
+      "operands": [
+        "Priya's monthly rent is SGD 3600.",
+        "Priya's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "Priya's monthly salary was cross-referenced in a report.",
+        "Priya's monthly salary was flagged for attention.",
+        "Priya's monthly salary was discussed informally.",
+        "A checklist item covers Priya's monthly salary.",
+        "Priya's monthly salary was noted for the record.",
+        "An enquiry regarding Priya's monthly salary was received.",
+        "A memo about Priya's monthly salary was issued.",
+        "A query about Priya's monthly salary was logged.",
+        "An administrative note about Priya's monthly salary.",
+        "Priya's monthly salary is under review this cycle."
+      ],
+      "text": "What is Priya's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_027",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Kavitha's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Kavitha's monthly rent is SGD 4000.",
+        "Kavitha's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "Kavitha's monthly salary was archived last quarter.",
+        "A general remark concerning Kavitha's monthly salary.",
+        "An enquiry regarding Kavitha's monthly salary was received.",
+        "An update on Kavitha's monthly salary is expected soon.",
+        "Kavitha's monthly salary came up in a recent conversation.",
+        "Kavitha's monthly salary was added to the agenda.",
+        "A reminder related to Kavitha's monthly salary.",
+        "Kavitha's monthly salary is under review this cycle.",
+        "Kavitha's monthly salary appears in the records.",
+        "Kavitha's monthly salary was noted for the record."
+      ],
+      "text": "What is Kavitha's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_028",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Arjun's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Arjun's monthly rent is SGD 2500.",
+        "Arjun's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "There is an ongoing discussion about Arjun's monthly salary.",
+        "Arjun's monthly salary was archived last quarter.",
+        "Arjun's monthly salary was discussed informally.",
+        "Details regarding Arjun's monthly salary are on file.",
+        "Arjun's monthly salary was tabled for later.",
+        "The status of Arjun's monthly salary was updated.",
+        "Arjun's monthly salary came up in a recent conversation.",
+        "Arjun's monthly salary was noted for the record.",
+        "A reminder related to Arjun's monthly salary.",
+        "Some information about Arjun's monthly salary was noted.",
+        "An enquiry regarding Arjun's monthly salary was received.",
+        "A general remark concerning Arjun's monthly salary."
+      ],
+      "text": "What is Arjun's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 13,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 14,
+      "n_distractors": 12,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_029",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Haziq's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Haziq's monthly rent is SGD 2500.",
+        "Haziq's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "Notes on Haziq's monthly salary were circulated.",
+        "Haziq's monthly salary was raised at the last meeting.",
+        "A memo about Haziq's monthly salary was issued.",
+        "Haziq's monthly salary was tabled for later.",
+        "A general remark concerning Haziq's monthly salary.",
+        "A query about Haziq's monthly salary was logged.",
+        "Haziq's monthly salary is under review this cycle.",
+        "Haziq's monthly salary appears in the records.",
+        "Haziq's monthly salary was flagged for attention.",
+        "Background on Haziq's monthly salary was shared.",
+        "Haziq's monthly salary was archived last quarter.",
+        "A ticket was opened about Haziq's monthly salary."
+      ],
+      "text": "What is Haziq's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 13,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 12,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_030",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Kai's monthly salary?",
+      "probe_value": [
+        "10000"
+      ],
+      "operands": [
+        "Kai's monthly rent is SGD 2500.",
+        "Kai's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "Kai's monthly salary is under review this cycle.",
+        "A reminder related to Kai's monthly salary.",
+        "An update on Kai's monthly salary is expected soon.",
+        "A memo about Kai's monthly salary was issued.",
+        "Kai's monthly salary came up in a recent conversation.",
+        "A follow-up about Kai's monthly salary is pending.",
+        "Kai's monthly salary was archived last quarter.",
+        "Kai's monthly salary was added to the agenda.",
+        "Kai's monthly salary was flagged for attention.",
+        "Details regarding Kai's monthly salary are on file."
+      ],
+      "text": "What is Kai's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_031",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Farah's monthly salary?",
+      "probe_value": [
+        "16000"
+      ],
+      "operands": [
+        "Farah's monthly rent is SGD 4000.",
+        "Farah's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "Farah's monthly salary appears in the records.",
+        "A follow-up about Farah's monthly salary is pending.",
+        "An update on Farah's monthly salary is expected soon.",
+        "The status of Farah's monthly salary was updated.",
+        "An administrative note about Farah's monthly salary.",
+        "Farah's monthly salary was added to the agenda.",
+        "Notes on Farah's monthly salary were circulated.",
+        "Background on Farah's monthly salary was shared.",
+        "A ticket was opened about Farah's monthly salary.",
+        "Farah's monthly salary came up in a recent conversation."
+      ],
+      "text": "What is Farah's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_032",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Arjun's monthly salary?",
+      "probe_value": [
+        "9000"
+      ],
+      "operands": [
+        "Arjun's monthly rent is SGD 3600.",
+        "Arjun's rent is 40% of their salary."
+      ],
+      "distractors": [
+        "An update on Arjun's monthly salary is expected soon.",
+        "Arjun's monthly salary appears in the records.",
+        "Details regarding Arjun's monthly salary are on file.",
+        "Notes on Arjun's monthly salary were circulated.",
+        "Arjun's monthly salary is under review this cycle.",
+        "A ticket was opened about Arjun's monthly salary.",
+        "There is an ongoing discussion about Arjun's monthly salary.",
+        "A follow-up about Arjun's monthly salary is pending.",
+        "Arjun's monthly salary was added to the agenda.",
+        "A query about Arjun's monthly salary was logged."
+      ],
+      "text": "What is Arjun's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_033",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Suresh's monthly salary?",
+      "probe_value": [
+        "12000"
+      ],
+      "operands": [
+        "Suresh's monthly rent is SGD 3000.",
+        "Suresh's rent is 25% of their salary."
+      ],
+      "distractors": [
+        "Suresh's monthly salary was tabled for later.",
+        "A memo about Suresh's monthly salary was issued.",
+        "Suresh's monthly salary was cross-referenced in a report.",
+        "Suresh's monthly salary appears in the records.",
+        "A checklist item covers Suresh's monthly salary.",
+        "Details regarding Suresh's monthly salary are on file.",
+        "An administrative note about Suresh's monthly salary.",
+        "Someone requested clarification on Suresh's monthly salary.",
+        "Suresh's monthly salary was raised at the last meeting.",
+        "A follow-up about Suresh's monthly salary is pending."
+      ],
+      "text": "What is Suresh's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_034",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Ravi's monthly salary?",
+      "probe_value": [
+        "8333"
+      ],
+      "operands": [
+        "Ravi's monthly rent is SGD 2500.",
+        "Ravi's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "Notes on Ravi's monthly salary were circulated.",
+        "A ticket was opened about Ravi's monthly salary.",
+        "Some information about Ravi's monthly salary was noted.",
+        "Ravi's monthly salary came up in a recent conversation.",
+        "Ravi's monthly salary was cross-referenced in a report.",
+        "Ravi's monthly salary was tabled for later.",
+        "An update on Ravi's monthly salary is expected soon.",
+        "A checklist item covers Ravi's monthly salary.",
+        "The status of Ravi's monthly salary was updated.",
+        "Ravi's monthly salary was archived last quarter.",
+        "Ravi's monthly salary was flagged for attention.",
+        "Ravi's monthly salary is under review this cycle."
+      ],
+      "text": "What is Ravi's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 13,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 12,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_ari_035",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_crowding",
+      "question": "What is Farah's monthly salary?",
+      "probe_value": [
+        "13333"
+      ],
+      "operands": [
+        "Farah's monthly rent is SGD 4000.",
+        "Farah's rent is 30% of their salary."
+      ],
+      "distractors": [
+        "Farah's monthly salary was cross-referenced in a report.",
+        "A summary of Farah's monthly salary was prepared.",
+        "Background on Farah's monthly salary was shared.",
+        "Notes on Farah's monthly salary were circulated.",
+        "A ticket was opened about Farah's monthly salary.",
+        "The status of Farah's monthly salary was updated.",
+        "An update on Farah's monthly salary is expected soon.",
+        "Farah's monthly salary is under review this cycle.",
+        "Farah's monthly salary was archived last quarter.",
+        "Someone requested clarification on Farah's monthly salary."
+      ],
+      "text": "What is Farah's monthly salary?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_tem_001",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2018"
+      ],
+      "operands": [
+        "Priya's lease started in 2013.",
+        "Priya's lease runs 5 years."
+      ],
+      "distractors": [
+        "A memo about Priya's lease expiry was issued.",
+        "A reminder related to Priya's lease expiry.",
+        "Priya's lease expiry was discussed informally.",
+        "Priya's lease expiry was mentioned in passing.",
+        "Priya's lease expiry was archived last quarter.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "A checklist item covers Priya's lease expiry.",
+        "Priya's lease expiry was tabled for later.",
+        "An update on Priya's lease expiry is expected soon.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "Priya's lease expiry is under review this cycle.",
+        "A general remark concerning Priya's lease expiry.",
+        "Priya's lease expiry was flagged for attention.",
+        "Details regarding Priya's lease expiry are on file.",
+        "An administrative note about Priya's lease expiry.",
+        "A summary of Priya's lease expiry was prepared.",
+        "The status of Priya's lease expiry was updated.",
+        "A query about Priya's lease expiry was logged.",
+        "Priya's lease expiry came up in a recent conversation.",
+        "Notes on Priya's lease expiry were circulated."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_002",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2020"
+      ],
+      "operands": [
+        "Priya's lease started in 2015.",
+        "Priya's lease runs 5 years."
+      ],
+      "distractors": [
+        "Priya's lease expiry was added to the agenda.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "Priya's lease expiry was mentioned in passing.",
+        "Details regarding Priya's lease expiry are on file.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "A general remark concerning Priya's lease expiry.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "Priya's lease expiry came up in a recent conversation.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "An administrative note about Priya's lease expiry.",
+        "Priya's lease expiry was archived last quarter.",
+        "A summary of Priya's lease expiry was prepared.",
+        "A reminder related to Priya's lease expiry.",
+        "Priya's lease expiry was noted for the record.",
+        "Background on Priya's lease expiry was shared.",
+        "An update on Priya's lease expiry is expected soon.",
+        "Priya's lease expiry is under review this cycle.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "A ticket was opened about Priya's lease expiry.",
+        "Priya's lease expiry was raised at the last meeting."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_003",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2020"
+      ],
+      "operands": [
+        "Priya's lease started in 2015.",
+        "Priya's lease runs 5 years."
+      ],
+      "distractors": [
+        "A summary of Priya's lease expiry was prepared.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Priya's lease expiry was flagged for attention.",
+        "Priya's lease expiry was tabled for later.",
+        "Priya's lease expiry came up in a recent conversation.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "A memo about Priya's lease expiry was issued.",
+        "An administrative note about Priya's lease expiry.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "The status of Priya's lease expiry was updated.",
+        "Priya's lease expiry is under review this cycle.",
+        "A general remark concerning Priya's lease expiry.",
+        "An update on Priya's lease expiry is expected soon.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "A reminder related to Priya's lease expiry.",
+        "Some information about Priya's lease expiry was noted.",
+        "Priya's lease expiry appears in the records.",
+        "Details regarding Priya's lease expiry are on file.",
+        "Notes on Priya's lease expiry were circulated."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 15,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 14,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_004",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2019"
+      ],
+      "operands": [
+        "Priya's lease started in 2015.",
+        "Priya's lease runs 4 years."
+      ],
+      "distractors": [
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "The status of Priya's lease expiry was updated.",
+        "Priya's lease expiry is under review this cycle.",
+        "Some information about Priya's lease expiry was noted.",
+        "A query about Priya's lease expiry was logged.",
+        "A memo about Priya's lease expiry was issued.",
+        "A general remark concerning Priya's lease expiry.",
+        "Background on Priya's lease expiry was shared.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "An update on Priya's lease expiry is expected soon.",
+        "A ticket was opened about Priya's lease expiry.",
+        "Priya's lease expiry was tabled for later.",
+        "A summary of Priya's lease expiry was prepared.",
+        "Priya's lease expiry was discussed informally.",
+        "Notes on Priya's lease expiry were circulated.",
+        "Priya's lease expiry came up in a recent conversation.",
+        "Details regarding Priya's lease expiry are on file.",
+        "A reminder related to Priya's lease expiry.",
+        "An enquiry regarding Priya's lease expiry was received."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 13,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_005",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2022"
+      ],
+      "operands": [
+        "Priya's lease started in 2017.",
+        "Priya's lease runs 5 years."
+      ],
+      "distractors": [
+        "Priya's lease expiry was tabled for later.",
+        "A reminder related to Priya's lease expiry.",
+        "Priya's lease expiry was flagged for attention.",
+        "A general remark concerning Priya's lease expiry.",
+        "An update on Priya's lease expiry is expected soon.",
+        "Details regarding Priya's lease expiry are on file.",
+        "Priya's lease expiry was discussed informally.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "Priya's lease expiry is under review this cycle.",
+        "Some information about Priya's lease expiry was noted.",
+        "Priya's lease expiry was added to the agenda.",
+        "Priya's lease expiry appears in the records.",
+        "Priya's lease expiry came up in a recent conversation.",
+        "Priya's lease expiry was noted for the record.",
+        "A ticket was opened about Priya's lease expiry.",
+        "A memo about Priya's lease expiry was issued.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "The status of Priya's lease expiry was updated.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "Notes on Priya's lease expiry were circulated."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_006",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2020"
+      ],
+      "operands": [
+        "Priya's lease started in 2017.",
+        "Priya's lease runs 3 years."
+      ],
+      "distractors": [
+        "Background on Priya's lease expiry was shared.",
+        "Details regarding Priya's lease expiry are on file.",
+        "A checklist item covers Priya's lease expiry.",
+        "Priya's lease expiry was added to the agenda.",
+        "Some information about Priya's lease expiry was noted.",
+        "A ticket was opened about Priya's lease expiry.",
+        "Priya's lease expiry appears in the records.",
+        "Priya's lease expiry is under review this cycle.",
+        "The status of Priya's lease expiry was updated.",
+        "Priya's lease expiry was archived last quarter.",
+        "An administrative note about Priya's lease expiry.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "Priya's lease expiry was tabled for later.",
+        "A summary of Priya's lease expiry was prepared.",
+        "A memo about Priya's lease expiry was issued.",
+        "An update on Priya's lease expiry is expected soon.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "A general remark concerning Priya's lease expiry.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "There is an ongoing discussion about Priya's lease expiry."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_007",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2020"
+      ],
+      "operands": [
+        "Priya's lease started in 2017.",
+        "Priya's lease runs 3 years."
+      ],
+      "distractors": [
+        "Someone requested clarification on Priya's lease expiry.",
+        "The status of Priya's lease expiry was updated.",
+        "Priya's lease expiry was discussed informally.",
+        "Priya's lease expiry was noted for the record.",
+        "A reminder related to Priya's lease expiry.",
+        "Priya's lease expiry was tabled for later.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "A query about Priya's lease expiry was logged.",
+        "Priya's lease expiry is under review this cycle.",
+        "A checklist item covers Priya's lease expiry.",
+        "Notes on Priya's lease expiry were circulated.",
+        "A memo about Priya's lease expiry was issued.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "A general remark concerning Priya's lease expiry.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "Priya's lease expiry came up in a recent conversation.",
+        "Priya's lease expiry was added to the agenda.",
+        "Priya's lease expiry was mentioned in passing.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Details regarding Priya's lease expiry are on file."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_008",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2016"
+      ],
+      "operands": [
+        "Priya's lease started in 2013.",
+        "Priya's lease runs 3 years."
+      ],
+      "distractors": [
+        "An enquiry regarding Priya's lease expiry was received.",
+        "Details regarding Priya's lease expiry are on file.",
+        "The status of Priya's lease expiry was updated.",
+        "Some information about Priya's lease expiry was noted.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Priya's lease expiry is under review this cycle.",
+        "Priya's lease expiry was archived last quarter.",
+        "Priya's lease expiry was discussed informally.",
+        "A reminder related to Priya's lease expiry.",
+        "An update on Priya's lease expiry is expected soon.",
+        "A checklist item covers Priya's lease expiry.",
+        "A summary of Priya's lease expiry was prepared.",
+        "A memo about Priya's lease expiry was issued.",
+        "A general remark concerning Priya's lease expiry.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "A ticket was opened about Priya's lease expiry.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "An administrative note about Priya's lease expiry.",
+        "Priya's lease expiry was flagged for attention."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 13,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_009",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Siti's lease expire?",
+      "probe_value": [
+        "2021"
+      ],
+      "operands": [
+        "Siti's lease started in 2017.",
+        "Siti's lease runs 4 years."
+      ],
+      "distractors": [
+        "Siti's lease expiry was discussed informally.",
+        "Some information about Siti's lease expiry was noted.",
+        "Siti's lease expiry was tabled for later.",
+        "Siti's lease expiry was noted for the record.",
+        "Siti's lease expiry was raised at the last meeting.",
+        "An update on Siti's lease expiry is expected soon.",
+        "Siti's lease expiry was cross-referenced in a report.",
+        "A query about Siti's lease expiry was logged.",
+        "A general remark concerning Siti's lease expiry.",
+        "Someone requested clarification on Siti's lease expiry.",
+        "Siti's lease expiry came up in a recent conversation.",
+        "There is an ongoing discussion about Siti's lease expiry.",
+        "Siti's lease expiry appears in the records.",
+        "Details regarding Siti's lease expiry are on file.",
+        "Siti's lease expiry is under review this cycle.",
+        "An administrative note about Siti's lease expiry.",
+        "Siti's lease expiry was archived last quarter.",
+        "The status of Siti's lease expiry was updated.",
+        "A memo about Siti's lease expiry was issued.",
+        "A ticket was opened about Siti's lease expiry."
+      ],
+      "text": "When does Siti's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_010",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2020"
+      ],
+      "operands": [
+        "Priya's lease started in 2015.",
+        "Priya's lease runs 5 years."
+      ],
+      "distractors": [
+        "A follow-up about Priya's lease expiry is pending.",
+        "An administrative note about Priya's lease expiry.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "Some information about Priya's lease expiry was noted.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "A general remark concerning Priya's lease expiry.",
+        "Priya's lease expiry was noted for the record.",
+        "Background on Priya's lease expiry was shared.",
+        "Priya's lease expiry was mentioned in passing.",
+        "Priya's lease expiry was tabled for later.",
+        "Priya's lease expiry appears in the records.",
+        "A reminder related to Priya's lease expiry.",
+        "Priya's lease expiry was archived last quarter.",
+        "Priya's lease expiry was flagged for attention.",
+        "A memo about Priya's lease expiry was issued.",
+        "A query about Priya's lease expiry was logged.",
+        "Priya's lease expiry was discussed informally.",
+        "Details regarding Priya's lease expiry are on file.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "Priya's lease expiry was raised at the last meeting."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_011",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2017"
+      ],
+      "operands": [
+        "Priya's lease started in 2013.",
+        "Priya's lease runs 4 years."
+      ],
+      "distractors": [
+        "Priya's lease expiry was added to the agenda.",
+        "A general remark concerning Priya's lease expiry.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "Priya's lease expiry came up in a recent conversation.",
+        "Priya's lease expiry was flagged for attention.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "Details regarding Priya's lease expiry are on file.",
+        "Priya's lease expiry was noted for the record.",
+        "A memo about Priya's lease expiry was issued.",
+        "An administrative note about Priya's lease expiry.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "Priya's lease expiry was discussed informally.",
+        "Priya's lease expiry appears in the records.",
+        "Some information about Priya's lease expiry was noted.",
+        "A reminder related to Priya's lease expiry.",
+        "A query about Priya's lease expiry was logged.",
+        "An update on Priya's lease expiry is expected soon.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Background on Priya's lease expiry was shared."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 13,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_012",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2020"
+      ],
+      "operands": [
+        "Priya's lease started in 2017.",
+        "Priya's lease runs 3 years."
+      ],
+      "distractors": [
+        "Someone requested clarification on Priya's lease expiry.",
+        "A general remark concerning Priya's lease expiry.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "The status of Priya's lease expiry was updated.",
+        "An administrative note about Priya's lease expiry.",
+        "Priya's lease expiry was flagged for attention.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "An update on Priya's lease expiry is expected soon.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Priya's lease expiry is under review this cycle.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "Some information about Priya's lease expiry was noted.",
+        "Priya's lease expiry was added to the agenda.",
+        "Priya's lease expiry was mentioned in passing.",
+        "A reminder related to Priya's lease expiry.",
+        "Background on Priya's lease expiry was shared."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 16,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_013",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2021"
+      ],
+      "operands": [
+        "Priya's lease started in 2017.",
+        "Priya's lease runs 4 years."
+      ],
+      "distractors": [
+        "Priya's lease expiry came up in a recent conversation.",
+        "Priya's lease expiry was discussed informally.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "Priya's lease expiry was flagged for attention.",
+        "A query about Priya's lease expiry was logged.",
+        "The status of Priya's lease expiry was updated.",
+        "Some information about Priya's lease expiry was noted.",
+        "Priya's lease expiry appears in the records.",
+        "A general remark concerning Priya's lease expiry.",
+        "Details regarding Priya's lease expiry are on file.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "Priya's lease expiry was added to the agenda.",
+        "A checklist item covers Priya's lease expiry.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "Priya's lease expiry was noted for the record.",
+        "A ticket was opened about Priya's lease expiry.",
+        "Priya's lease expiry is under review this cycle.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Priya's lease expiry was archived last quarter."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 13,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_014",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2017"
+      ],
+      "operands": [
+        "Priya's lease started in 2013.",
+        "Priya's lease runs 4 years."
+      ],
+      "distractors": [
+        "A general remark concerning Priya's lease expiry.",
+        "Priya's lease expiry was mentioned in passing.",
+        "A reminder related to Priya's lease expiry.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Priya's lease expiry was archived last quarter.",
+        "A summary of Priya's lease expiry was prepared.",
+        "A ticket was opened about Priya's lease expiry.",
+        "A checklist item covers Priya's lease expiry.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "The status of Priya's lease expiry was updated.",
+        "An administrative note about Priya's lease expiry.",
+        "Priya's lease expiry was noted for the record.",
+        "Priya's lease expiry was tabled for later.",
+        "A query about Priya's lease expiry was logged.",
+        "Details regarding Priya's lease expiry are on file.",
+        "Notes on Priya's lease expiry were circulated.",
+        "Background on Priya's lease expiry was shared.",
+        "An update on Priya's lease expiry is expected soon."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_015",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Rania's lease expire?",
+      "probe_value": [
+        "2018"
+      ],
+      "operands": [
+        "Rania's lease started in 2013.",
+        "Rania's lease runs 5 years."
+      ],
+      "distractors": [
+        "Rania's lease expiry was cross-referenced in a report.",
+        "Rania's lease expiry was raised at the last meeting.",
+        "Rania's lease expiry appears in the records.",
+        "A general remark concerning Rania's lease expiry.",
+        "Rania's lease expiry was mentioned in passing.",
+        "Background on Rania's lease expiry was shared.",
+        "Rania's lease expiry came up in a recent conversation.",
+        "Rania's lease expiry was tabled for later.",
+        "Someone requested clarification on Rania's lease expiry.",
+        "A summary of Rania's lease expiry was prepared.",
+        "Notes on Rania's lease expiry were circulated.",
+        "There is an ongoing discussion about Rania's lease expiry.",
+        "A query about Rania's lease expiry was logged.",
+        "An enquiry regarding Rania's lease expiry was received.",
+        "Rania's lease expiry was flagged for attention.",
+        "Details regarding Rania's lease expiry are on file.",
+        "An update on Rania's lease expiry is expected soon.",
+        "Some information about Rania's lease expiry was noted.",
+        "Rania's lease expiry was noted for the record.",
+        "A follow-up about Rania's lease expiry is pending."
+      ],
+      "text": "When does Rania's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_016",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2018"
+      ],
+      "operands": [
+        "Priya's lease started in 2015.",
+        "Priya's lease runs 3 years."
+      ],
+      "distractors": [
+        "Priya's lease expiry appears in the records.",
+        "Priya's lease expiry was discussed informally.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "A reminder related to Priya's lease expiry.",
+        "Priya's lease expiry was added to the agenda.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "Priya's lease expiry is under review this cycle.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "Priya's lease expiry was flagged for attention.",
+        "Priya's lease expiry was tabled for later.",
+        "The status of Priya's lease expiry was updated.",
+        "Priya's lease expiry was noted for the record.",
+        "Background on Priya's lease expiry was shared.",
+        "An administrative note about Priya's lease expiry.",
+        "A general remark concerning Priya's lease expiry.",
+        "A ticket was opened about Priya's lease expiry.",
+        "Details regarding Priya's lease expiry are on file.",
+        "There is an ongoing discussion about Priya's lease expiry."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_017",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2020"
+      ],
+      "operands": [
+        "Priya's lease started in 2017.",
+        "Priya's lease runs 3 years."
+      ],
+      "distractors": [
+        "A general remark concerning Priya's lease expiry.",
+        "Priya's lease expiry was archived last quarter.",
+        "Some information about Priya's lease expiry was noted.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Details regarding Priya's lease expiry are on file.",
+        "Priya's lease expiry was noted for the record.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "A reminder related to Priya's lease expiry.",
+        "An update on Priya's lease expiry is expected soon.",
+        "Priya's lease expiry is under review this cycle.",
+        "Background on Priya's lease expiry was shared.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "The status of Priya's lease expiry was updated.",
+        "Priya's lease expiry was added to the agenda.",
+        "There is an ongoing discussion about Priya's lease expiry."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 16,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_018",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2022"
+      ],
+      "operands": [
+        "Priya's lease started in 2017.",
+        "Priya's lease runs 5 years."
+      ],
+      "distractors": [
+        "Priya's lease expiry came up in a recent conversation.",
+        "Priya's lease expiry was tabled for later.",
+        "A reminder related to Priya's lease expiry.",
+        "A general remark concerning Priya's lease expiry.",
+        "Someone requested clarification on Priya's lease expiry.",
+        "Priya's lease expiry appears in the records.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "A memo about Priya's lease expiry was issued.",
+        "Priya's lease expiry was noted for the record.",
+        "Priya's lease expiry is under review this cycle.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "Priya's lease expiry was added to the agenda.",
+        "Details regarding Priya's lease expiry are on file.",
+        "Some information about Priya's lease expiry was noted.",
+        "An enquiry regarding Priya's lease expiry was received.",
+        "An update on Priya's lease expiry is expected soon.",
+        "A summary of Priya's lease expiry was prepared.",
+        "Background on Priya's lease expiry was shared.",
+        "Notes on Priya's lease expiry were circulated.",
+        "Priya's lease expiry was flagged for attention."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_019",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2018"
+      ],
+      "operands": [
+        "Priya's lease started in 2015.",
+        "Priya's lease runs 3 years."
+      ],
+      "distractors": [
+        "A checklist item covers Priya's lease expiry.",
+        "An administrative note about Priya's lease expiry.",
+        "A general remark concerning Priya's lease expiry.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "Priya's lease expiry was archived last quarter.",
+        "A query about Priya's lease expiry was logged.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "The status of Priya's lease expiry was updated.",
+        "Priya's lease expiry was flagged for attention.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "Some information about Priya's lease expiry was noted.",
+        "An update on Priya's lease expiry is expected soon.",
+        "Priya's lease expiry was tabled for later.",
+        "Priya's lease expiry was mentioned in passing.",
+        "Details regarding Priya's lease expiry are on file."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 16,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_tem_020",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "nonmonotone_crowding",
+      "question": "When does Priya's lease expire?",
+      "probe_value": [
+        "2022"
+      ],
+      "operands": [
+        "Priya's lease started in 2017.",
+        "Priya's lease runs 5 years."
+      ],
+      "distractors": [
+        "A reminder related to Priya's lease expiry.",
+        "The status of Priya's lease expiry was updated.",
+        "Some information about Priya's lease expiry was noted.",
+        "A follow-up about Priya's lease expiry is pending.",
+        "An update on Priya's lease expiry is expected soon.",
+        "Priya's lease expiry came up in a recent conversation.",
+        "A ticket was opened about Priya's lease expiry.",
+        "Priya's lease expiry was cross-referenced in a report.",
+        "Priya's lease expiry was archived last quarter.",
+        "Priya's lease expiry was flagged for attention.",
+        "There is an ongoing discussion about Priya's lease expiry.",
+        "A summary of Priya's lease expiry was prepared.",
+        "A memo about Priya's lease expiry was issued.",
+        "Priya's lease expiry was raised at the last meeting.",
+        "Priya's lease expiry was noted for the record.",
+        "Priya's lease expiry was mentioned in passing.",
+        "Priya's lease expiry is under review this cycle.",
+        "A query about Priya's lease expiry was logged.",
+        "Priya's lease expiry was discussed informally.",
+        "Someone requested clarification on Priya's lease expiry."
+      ],
+      "text": "When does Priya's lease expire?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 20,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_001",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Siti's family relationship to Suresh?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Siti is Haziq's sibling.",
+        "Haziq is Suresh's parent."
+      ],
+      "distractors": [
+        "Background on Siti's relationship to Suresh was shared.",
+        "Siti's relationship to Suresh was cross-referenced in a report.",
+        "Someone requested clarification on Siti's relationship to Suresh.",
+        "Siti's relationship to Suresh was raised at the last meeting.",
+        "Notes on Siti's relationship to Suresh were circulated.",
+        "Siti's relationship to Suresh was added to the agenda.",
+        "A ticket was opened about Siti's relationship to Suresh.",
+        "A checklist item covers Siti's relationship to Suresh.",
+        "A general remark concerning Siti's relationship to Suresh.",
+        "There is an ongoing discussion about Siti's relationship to Suresh."
+      ],
+      "text": "What is Siti's family relationship to Suresh?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_002",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Javier's family relationship to Priya?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Javier is Daniel's sibling.",
+        "Daniel is Priya's parent."
+      ],
+      "distractors": [
+        "There is an ongoing discussion about Javier's relationship to Priya.",
+        "Background on Javier's relationship to Priya was shared.",
+        "Javier's relationship to Priya was noted for the record.",
+        "Javier's relationship to Priya was archived last quarter.",
+        "An update on Javier's relationship to Priya is expected soon.",
+        "Javier's relationship to Priya appears in the records.",
+        "A reminder related to Javier's relationship to Priya.",
+        "Details regarding Javier's relationship to Priya are on file.",
+        "Javier's relationship to Priya was flagged for attention.",
+        "Javier's relationship to Priya was tabled for later."
+      ],
+      "text": "What is Javier's family relationship to Priya?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_003",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Faizal's family relationship to Daniel?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Faizal is Rania's sibling.",
+        "Rania is Daniel's parent."
+      ],
+      "distractors": [
+        "Faizal's relationship to Daniel was added to the agenda.",
+        "Faizal's relationship to Daniel was flagged for attention.",
+        "Faizal's relationship to Daniel came up in a recent conversation.",
+        "Faizal's relationship to Daniel was cross-referenced in a report.",
+        "The status of Faizal's relationship to Daniel was updated.",
+        "Background on Faizal's relationship to Daniel was shared.",
+        "Faizal's relationship to Daniel was raised at the last meeting.",
+        "Faizal's relationship to Daniel was tabled for later.",
+        "A query about Faizal's relationship to Daniel was logged.",
+        "Faizal's relationship to Daniel appears in the records."
+      ],
+      "text": "What is Faizal's family relationship to Daniel?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_004",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Javier's family relationship to Farah?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Javier is Natalie's sibling.",
+        "Natalie is Farah's parent."
+      ],
+      "distractors": [
+        "The status of Javier's relationship to Farah was updated.",
+        "An enquiry regarding Javier's relationship to Farah was received.",
+        "Javier's relationship to Farah was archived last quarter.",
+        "A query about Javier's relationship to Farah was logged.",
+        "Javier's relationship to Farah was flagged for attention.",
+        "Some information about Javier's relationship to Farah was noted.",
+        "A follow-up about Javier's relationship to Farah is pending.",
+        "There is an ongoing discussion about Javier's relationship to Farah.",
+        "Javier's relationship to Farah was added to the agenda.",
+        "Someone requested clarification on Javier's relationship to Farah."
+      ],
+      "text": "What is Javier's family relationship to Farah?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_005",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Arjun's family relationship to Ravi?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Arjun is Suresh's sibling.",
+        "Suresh is Ravi's parent."
+      ],
+      "distractors": [
+        "Arjun's relationship to Ravi appears in the records.",
+        "A summary of Arjun's relationship to Ravi was prepared.",
+        "Details regarding Arjun's relationship to Ravi are on file.",
+        "An enquiry regarding Arjun's relationship to Ravi was received.",
+        "Arjun's relationship to Ravi was added to the agenda.",
+        "The status of Arjun's relationship to Ravi was updated.",
+        "Someone requested clarification on Arjun's relationship to Ravi.",
+        "An update on Arjun's relationship to Ravi is expected soon.",
+        "Arjun's relationship to Ravi was raised at the last meeting.",
+        "Arjun's relationship to Ravi was mentioned in passing."
+      ],
+      "text": "What is Arjun's family relationship to Ravi?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_006",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Arjun's family relationship to Mei Ling?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Arjun is Ravi's sibling.",
+        "Ravi is Mei Ling's parent."
+      ],
+      "distractors": [
+        "Details regarding Arjun's relationship to Mei Ling are on file.",
+        "An update on Arjun's relationship to Mei Ling is expected soon.",
+        "Some information about Arjun's relationship to Mei Ling was noted.",
+        "Arjun's relationship to Mei Ling was cross-referenced in a report.",
+        "Arjun's relationship to Mei Ling was flagged for attention.",
+        "Arjun's relationship to Mei Ling was discussed informally.",
+        "Background on Arjun's relationship to Mei Ling was shared.",
+        "The status of Arjun's relationship to Mei Ling was updated.",
+        "A ticket was opened about Arjun's relationship to Mei Ling.",
+        "Arjun's relationship to Mei Ling was archived last quarter."
+      ],
+      "text": "What is Arjun's family relationship to Mei Ling?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_007",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Priya's family relationship to Cheryl?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Priya is Daniel's sibling.",
+        "Daniel is Cheryl's parent."
+      ],
+      "distractors": [
+        "Priya's relationship to Cheryl was added to the agenda.",
+        "Priya's relationship to Cheryl came up in a recent conversation.",
+        "A ticket was opened about Priya's relationship to Cheryl.",
+        "Some information about Priya's relationship to Cheryl was noted.",
+        "An update on Priya's relationship to Cheryl is expected soon.",
+        "Priya's relationship to Cheryl is under review this cycle.",
+        "Background on Priya's relationship to Cheryl was shared.",
+        "Priya's relationship to Cheryl was raised at the last meeting.",
+        "The status of Priya's relationship to Cheryl was updated.",
+        "An enquiry regarding Priya's relationship to Cheryl was received."
+      ],
+      "text": "What is Priya's family relationship to Cheryl?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_008",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Kavitha's family relationship to Meera?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Kavitha is Javier's sibling.",
+        "Javier is Meera's parent."
+      ],
+      "distractors": [
+        "There is an ongoing discussion about Kavitha's relationship to Meera.",
+        "Kavitha's relationship to Meera was noted for the record.",
+        "Kavitha's relationship to Meera was archived last quarter.",
+        "Kavitha's relationship to Meera was cross-referenced in a report.",
+        "Kavitha's relationship to Meera was flagged for attention.",
+        "A general remark concerning Kavitha's relationship to Meera.",
+        "Someone requested clarification on Kavitha's relationship to Meera.",
+        "Kavitha's relationship to Meera appears in the records.",
+        "Kavitha's relationship to Meera was discussed informally.",
+        "A follow-up about Kavitha's relationship to Meera is pending."
+      ],
+      "text": "What is Kavitha's family relationship to Meera?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_009",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Ravi's family relationship to Suresh?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Ravi is Kai's sibling.",
+        "Kai is Suresh's parent."
+      ],
+      "distractors": [
+        "A general remark concerning Ravi's relationship to Suresh.",
+        "Ravi's relationship to Suresh was discussed informally.",
+        "An update on Ravi's relationship to Suresh is expected soon.",
+        "Ravi's relationship to Suresh was mentioned in passing.",
+        "An enquiry regarding Ravi's relationship to Suresh was received.",
+        "Someone requested clarification on Ravi's relationship to Suresh.",
+        "A reminder related to Ravi's relationship to Suresh.",
+        "Ravi's relationship to Suresh was flagged for attention.",
+        "A ticket was opened about Ravi's relationship to Suresh.",
+        "Ravi's relationship to Suresh was added to the agenda."
+      ],
+      "text": "What is Ravi's family relationship to Suresh?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_010",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Wei's family relationship to Cheryl?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Wei is Meera's sibling.",
+        "Meera is Cheryl's parent."
+      ],
+      "distractors": [
+        "An update on Wei's relationship to Cheryl is expected soon.",
+        "Someone requested clarification on Wei's relationship to Cheryl.",
+        "A ticket was opened about Wei's relationship to Cheryl.",
+        "Wei's relationship to Cheryl was added to the agenda.",
+        "Notes on Wei's relationship to Cheryl were circulated.",
+        "Wei's relationship to Cheryl was cross-referenced in a report.",
+        "Some information about Wei's relationship to Cheryl was noted.",
+        "There is an ongoing discussion about Wei's relationship to Cheryl.",
+        "Wei's relationship to Cheryl was mentioned in passing.",
+        "Wei's relationship to Cheryl was noted for the record."
+      ],
+      "text": "What is Wei's family relationship to Cheryl?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_011",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Meera's family relationship to Farah?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Meera is Javier's sibling.",
+        "Javier is Farah's parent."
+      ],
+      "distractors": [
+        "Details regarding Meera's relationship to Farah are on file.",
+        "Some information about Meera's relationship to Farah was noted.",
+        "A summary of Meera's relationship to Farah was prepared.",
+        "A query about Meera's relationship to Farah was logged.",
+        "Meera's relationship to Farah was discussed informally.",
+        "Notes on Meera's relationship to Farah were circulated.",
+        "Meera's relationship to Farah was tabled for later.",
+        "Meera's relationship to Farah was noted for the record.",
+        "Meera's relationship to Farah was archived last quarter.",
+        "An administrative note about Meera's relationship to Farah."
+      ],
+      "text": "What is Meera's family relationship to Farah?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_012",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Priya's family relationship to Javier?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Priya is Wei's sibling.",
+        "Wei is Javier's parent."
+      ],
+      "distractors": [
+        "Priya's relationship to Javier was raised at the last meeting.",
+        "Details regarding Priya's relationship to Javier are on file.",
+        "Priya's relationship to Javier was noted for the record.",
+        "Someone requested clarification on Priya's relationship to Javier.",
+        "A general remark concerning Priya's relationship to Javier.",
+        "There is an ongoing discussion about Priya's relationship to Javier.",
+        "Priya's relationship to Javier was mentioned in passing.",
+        "Background on Priya's relationship to Javier was shared.",
+        "A checklist item covers Priya's relationship to Javier.",
+        "A summary of Priya's relationship to Javier was prepared."
+      ],
+      "text": "What is Priya's family relationship to Javier?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_013",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Faizal's family relationship to Mei Ling?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Faizal is Rania's sibling.",
+        "Rania is Mei Ling's parent."
+      ],
+      "distractors": [
+        "A follow-up about Faizal's relationship to Mei Ling is pending.",
+        "Faizal's relationship to Mei Ling was noted for the record.",
+        "An administrative note about Faizal's relationship to Mei Ling.",
+        "Faizal's relationship to Mei Ling was flagged for attention.",
+        "A reminder related to Faizal's relationship to Mei Ling.",
+        "There is an ongoing discussion about Faizal's relationship to Mei Ling.",
+        "Faizal's relationship to Mei Ling was added to the agenda.",
+        "Faizal's relationship to Mei Ling was archived last quarter.",
+        "Details regarding Faizal's relationship to Mei Ling are on file.",
+        "Faizal's relationship to Mei Ling appears in the records."
+      ],
+      "text": "What is Faizal's family relationship to Mei Ling?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_014",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Farah's family relationship to Daniel?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Farah is Siti's sibling.",
+        "Siti is Daniel's parent."
+      ],
+      "distractors": [
+        "Some information about Farah's relationship to Daniel was noted.",
+        "Farah's relationship to Daniel was flagged for attention.",
+        "An update on Farah's relationship to Daniel is expected soon.",
+        "Farah's relationship to Daniel appears in the records.",
+        "The status of Farah's relationship to Daniel was updated.",
+        "There is an ongoing discussion about Farah's relationship to Daniel.",
+        "A memo about Farah's relationship to Daniel was issued.",
+        "A query about Farah's relationship to Daniel was logged.",
+        "Farah's relationship to Daniel was added to the agenda.",
+        "Background on Farah's relationship to Daniel was shared."
+      ],
+      "text": "What is Farah's family relationship to Daniel?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_015",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Daniel's family relationship to Cheryl?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Daniel is Priya's sibling.",
+        "Priya is Cheryl's parent."
+      ],
+      "distractors": [
+        "Daniel's relationship to Cheryl was noted for the record.",
+        "A query about Daniel's relationship to Cheryl was logged.",
+        "A general remark concerning Daniel's relationship to Cheryl.",
+        "Daniel's relationship to Cheryl is under review this cycle.",
+        "Some information about Daniel's relationship to Cheryl was noted.",
+        "The status of Daniel's relationship to Cheryl was updated.",
+        "Daniel's relationship to Cheryl was added to the agenda.",
+        "Background on Daniel's relationship to Cheryl was shared.",
+        "Daniel's relationship to Cheryl was raised at the last meeting.",
+        "Daniel's relationship to Cheryl was cross-referenced in a report."
+      ],
+      "text": "What is Daniel's family relationship to Cheryl?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_016",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Siti's family relationship to Kavitha?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Siti is Wei's sibling.",
+        "Wei is Kavitha's parent."
+      ],
+      "distractors": [
+        "Siti's relationship to Kavitha was mentioned in passing.",
+        "Siti's relationship to Kavitha was flagged for attention.",
+        "A reminder related to Siti's relationship to Kavitha.",
+        "Siti's relationship to Kavitha appears in the records.",
+        "Siti's relationship to Kavitha was cross-referenced in a report.",
+        "A query about Siti's relationship to Kavitha was logged.",
+        "Siti's relationship to Kavitha was tabled for later.",
+        "A general remark concerning Siti's relationship to Kavitha.",
+        "Notes on Siti's relationship to Kavitha were circulated.",
+        "Details regarding Siti's relationship to Kavitha are on file."
+      ],
+      "text": "What is Siti's family relationship to Kavitha?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_017",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Kavitha's family relationship to Wei?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Kavitha is Natalie's sibling.",
+        "Natalie is Wei's parent."
+      ],
+      "distractors": [
+        "Kavitha's relationship to Wei was flagged for attention.",
+        "Kavitha's relationship to Wei was mentioned in passing.",
+        "Kavitha's relationship to Wei is under review this cycle.",
+        "An update on Kavitha's relationship to Wei is expected soon.",
+        "Kavitha's relationship to Wei was archived last quarter.",
+        "A checklist item covers Kavitha's relationship to Wei.",
+        "There is an ongoing discussion about Kavitha's relationship to Wei.",
+        "The status of Kavitha's relationship to Wei was updated.",
+        "Kavitha's relationship to Wei was noted for the record.",
+        "Kavitha's relationship to Wei was cross-referenced in a report."
+      ],
+      "text": "What is Kavitha's family relationship to Wei?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_018",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Suresh's family relationship to Rania?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Suresh is Priya's sibling.",
+        "Priya is Rania's parent."
+      ],
+      "distractors": [
+        "Some information about Suresh's relationship to Rania was noted.",
+        "A memo about Suresh's relationship to Rania was issued.",
+        "Suresh's relationship to Rania was added to the agenda.",
+        "Someone requested clarification on Suresh's relationship to Rania.",
+        "Suresh's relationship to Rania was raised at the last meeting.",
+        "A general remark concerning Suresh's relationship to Rania.",
+        "Suresh's relationship to Rania is under review this cycle.",
+        "A query about Suresh's relationship to Rania was logged.",
+        "A ticket was opened about Suresh's relationship to Rania.",
+        "An update on Suresh's relationship to Rania is expected soon."
+      ],
+      "text": "What is Suresh's family relationship to Rania?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_019",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Cheryl's family relationship to Javier?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Cheryl is Kai's sibling.",
+        "Kai is Javier's parent."
+      ],
+      "distractors": [
+        "A reminder related to Cheryl's relationship to Javier.",
+        "A memo about Cheryl's relationship to Javier was issued.",
+        "An enquiry regarding Cheryl's relationship to Javier was received.",
+        "An update on Cheryl's relationship to Javier is expected soon.",
+        "A ticket was opened about Cheryl's relationship to Javier.",
+        "A follow-up about Cheryl's relationship to Javier is pending.",
+        "Cheryl's relationship to Javier was archived last quarter.",
+        "Some information about Cheryl's relationship to Javier was noted.",
+        "Cheryl's relationship to Javier was mentioned in passing.",
+        "Background on Cheryl's relationship to Javier was shared."
+      ],
+      "text": "What is Cheryl's family relationship to Javier?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_020",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Javier's family relationship to Kavitha?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Javier is Ravi's sibling.",
+        "Ravi is Kavitha's parent."
+      ],
+      "distractors": [
+        "Javier's relationship to Kavitha was noted for the record.",
+        "A memo about Javier's relationship to Kavitha was issued.",
+        "A reminder related to Javier's relationship to Kavitha.",
+        "Javier's relationship to Kavitha was raised at the last meeting.",
+        "A summary of Javier's relationship to Kavitha was prepared.",
+        "A ticket was opened about Javier's relationship to Kavitha.",
+        "Notes on Javier's relationship to Kavitha were circulated.",
+        "Javier's relationship to Kavitha was flagged for attention.",
+        "A follow-up about Javier's relationship to Kavitha is pending.",
+        "Javier's relationship to Kavitha is under review this cycle."
+      ],
+      "text": "What is Javier's family relationship to Kavitha?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_021",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Javier's family relationship to Mei Ling?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Javier is Ravi's sibling.",
+        "Ravi is Mei Ling's parent."
+      ],
+      "distractors": [
+        "A checklist item covers Javier's relationship to Mei Ling.",
+        "A ticket was opened about Javier's relationship to Mei Ling.",
+        "An enquiry regarding Javier's relationship to Mei Ling was received.",
+        "Javier's relationship to Mei Ling was archived last quarter.",
+        "An update on Javier's relationship to Mei Ling is expected soon.",
+        "A follow-up about Javier's relationship to Mei Ling is pending.",
+        "Javier's relationship to Mei Ling was mentioned in passing.",
+        "A memo about Javier's relationship to Mei Ling was issued.",
+        "Javier's relationship to Mei Ling was tabled for later.",
+        "Notes on Javier's relationship to Mei Ling were circulated."
+      ],
+      "text": "What is Javier's family relationship to Mei Ling?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_022",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Mei Ling's family relationship to Javier?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Mei Ling is Daniel's sibling.",
+        "Daniel is Javier's parent."
+      ],
+      "distractors": [
+        "Mei Ling's relationship to Javier was tabled for later.",
+        "Mei Ling's relationship to Javier was discussed informally.",
+        "Mei Ling's relationship to Javier was flagged for attention.",
+        "An administrative note about Mei Ling's relationship to Javier.",
+        "Mei Ling's relationship to Javier was mentioned in passing.",
+        "Notes on Mei Ling's relationship to Javier were circulated.",
+        "Mei Ling's relationship to Javier was cross-referenced in a report.",
+        "Mei Ling's relationship to Javier appears in the records.",
+        "A query about Mei Ling's relationship to Javier was logged.",
+        "There is an ongoing discussion about Mei Ling's relationship to Javier."
+      ],
+      "text": "What is Mei Ling's family relationship to Javier?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_023",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Suresh's family relationship to Kai?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Suresh is Ravi's sibling.",
+        "Ravi is Kai's parent."
+      ],
+      "distractors": [
+        "Suresh's relationship to Kai came up in a recent conversation.",
+        "Suresh's relationship to Kai was mentioned in passing.",
+        "A general remark concerning Suresh's relationship to Kai.",
+        "A checklist item covers Suresh's relationship to Kai.",
+        "Details regarding Suresh's relationship to Kai are on file.",
+        "Background on Suresh's relationship to Kai was shared.",
+        "An enquiry regarding Suresh's relationship to Kai was received.",
+        "A memo about Suresh's relationship to Kai was issued.",
+        "Suresh's relationship to Kai was added to the agenda.",
+        "There is an ongoing discussion about Suresh's relationship to Kai."
+      ],
+      "text": "What is Suresh's family relationship to Kai?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_024",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Wei's family relationship to Kai?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Wei is Rania's sibling.",
+        "Rania is Kai's parent."
+      ],
+      "distractors": [
+        "Wei's relationship to Kai was archived last quarter.",
+        "Wei's relationship to Kai is under review this cycle.",
+        "A follow-up about Wei's relationship to Kai is pending.",
+        "A checklist item covers Wei's relationship to Kai.",
+        "Background on Wei's relationship to Kai was shared.",
+        "An administrative note about Wei's relationship to Kai.",
+        "A memo about Wei's relationship to Kai was issued.",
+        "Wei's relationship to Kai was flagged for attention.",
+        "An update on Wei's relationship to Kai is expected soon.",
+        "A query about Wei's relationship to Kai was logged."
+      ],
+      "text": "What is Wei's family relationship to Kai?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_025",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Mei Ling's family relationship to Kavitha?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Mei Ling is Priya's sibling.",
+        "Priya is Kavitha's parent."
+      ],
+      "distractors": [
+        "Mei Ling's relationship to Kavitha was added to the agenda.",
+        "Some information about Mei Ling's relationship to Kavitha was noted.",
+        "Details regarding Mei Ling's relationship to Kavitha are on file.",
+        "Mei Ling's relationship to Kavitha was archived last quarter.",
+        "An administrative note about Mei Ling's relationship to Kavitha.",
+        "A memo about Mei Ling's relationship to Kavitha was issued.",
+        "An enquiry regarding Mei Ling's relationship to Kavitha was received.",
+        "Mei Ling's relationship to Kavitha was cross-referenced in a report.",
+        "Mei Ling's relationship to Kavitha was raised at the last meeting.",
+        "A ticket was opened about Mei Ling's relationship to Kavitha."
+      ],
+      "text": "What is Mei Ling's family relationship to Kavitha?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_026",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Kai's family relationship to Arjun?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Kai is Cheryl's sibling.",
+        "Cheryl is Arjun's parent."
+      ],
+      "distractors": [
+        "An update on Kai's relationship to Arjun is expected soon.",
+        "Kai's relationship to Arjun was noted for the record.",
+        "A memo about Kai's relationship to Arjun was issued.",
+        "Kai's relationship to Arjun came up in a recent conversation.",
+        "Kai's relationship to Arjun was added to the agenda.",
+        "Kai's relationship to Arjun was mentioned in passing.",
+        "There is an ongoing discussion about Kai's relationship to Arjun.",
+        "Kai's relationship to Arjun is under review this cycle.",
+        "A query about Kai's relationship to Arjun was logged.",
+        "Kai's relationship to Arjun was archived last quarter."
+      ],
+      "text": "What is Kai's family relationship to Arjun?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_027",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Suresh's family relationship to Mei Ling?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Suresh is Faizal's sibling.",
+        "Faizal is Mei Ling's parent."
+      ],
+      "distractors": [
+        "Suresh's relationship to Mei Ling was archived last quarter.",
+        "Suresh's relationship to Mei Ling was tabled for later.",
+        "Suresh's relationship to Mei Ling was discussed informally.",
+        "A follow-up about Suresh's relationship to Mei Ling is pending.",
+        "A ticket was opened about Suresh's relationship to Mei Ling.",
+        "Someone requested clarification on Suresh's relationship to Mei Ling.",
+        "The status of Suresh's relationship to Mei Ling was updated.",
+        "Some information about Suresh's relationship to Mei Ling was noted.",
+        "Suresh's relationship to Mei Ling appears in the records.",
+        "A memo about Suresh's relationship to Mei Ling was issued."
+      ],
+      "text": "What is Suresh's family relationship to Mei Ling?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_028",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Wei's family relationship to Ravi?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Wei is Kavitha's sibling.",
+        "Kavitha is Ravi's parent."
+      ],
+      "distractors": [
+        "A general remark concerning Wei's relationship to Ravi.",
+        "Notes on Wei's relationship to Ravi were circulated.",
+        "Wei's relationship to Ravi was noted for the record.",
+        "A memo about Wei's relationship to Ravi was issued.",
+        "Wei's relationship to Ravi was mentioned in passing.",
+        "Wei's relationship to Ravi was discussed informally.",
+        "A summary of Wei's relationship to Ravi was prepared.",
+        "Wei's relationship to Ravi was archived last quarter.",
+        "Wei's relationship to Ravi is under review this cycle.",
+        "A follow-up about Wei's relationship to Ravi is pending."
+      ],
+      "text": "What is Wei's family relationship to Ravi?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_029",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Ravi's family relationship to Meera?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Ravi is Mei Ling's sibling.",
+        "Mei Ling is Meera's parent."
+      ],
+      "distractors": [
+        "Ravi's relationship to Meera appears in the records.",
+        "Ravi's relationship to Meera was added to the agenda.",
+        "A query about Ravi's relationship to Meera was logged.",
+        "Someone requested clarification on Ravi's relationship to Meera.",
+        "A ticket was opened about Ravi's relationship to Meera.",
+        "Ravi's relationship to Meera was cross-referenced in a report.",
+        "Ravi's relationship to Meera was flagged for attention.",
+        "Ravi's relationship to Meera was raised at the last meeting.",
+        "A reminder related to Ravi's relationship to Meera.",
+        "Notes on Ravi's relationship to Meera were circulated."
+      ],
+      "text": "What is Ravi's family relationship to Meera?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_030",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Haziq's family relationship to Farah?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Haziq is Wei's sibling.",
+        "Wei is Farah's parent."
+      ],
+      "distractors": [
+        "Haziq's relationship to Farah was cross-referenced in a report.",
+        "A summary of Haziq's relationship to Farah was prepared.",
+        "A ticket was opened about Haziq's relationship to Farah.",
+        "A checklist item covers Haziq's relationship to Farah.",
+        "Haziq's relationship to Farah was tabled for later.",
+        "A general remark concerning Haziq's relationship to Farah.",
+        "An update on Haziq's relationship to Farah is expected soon.",
+        "Notes on Haziq's relationship to Farah were circulated.",
+        "A reminder related to Haziq's relationship to Farah.",
+        "An enquiry regarding Haziq's relationship to Farah was received."
+      ],
+      "text": "What is Haziq's family relationship to Farah?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_031",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Rania's family relationship to Siti?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Rania is Suresh's sibling.",
+        "Suresh is Siti's parent."
+      ],
+      "distractors": [
+        "Rania's relationship to Siti was archived last quarter.",
+        "The status of Rania's relationship to Siti was updated.",
+        "Rania's relationship to Siti appears in the records.",
+        "Background on Rania's relationship to Siti was shared.",
+        "An update on Rania's relationship to Siti is expected soon.",
+        "Rania's relationship to Siti was discussed informally.",
+        "Rania's relationship to Siti was noted for the record.",
+        "Someone requested clarification on Rania's relationship to Siti.",
+        "A query about Rania's relationship to Siti was logged.",
+        "A general remark concerning Rania's relationship to Siti."
+      ],
+      "text": "What is Rania's family relationship to Siti?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_032",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Suresh's family relationship to Kai?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Suresh is Meera's sibling.",
+        "Meera is Kai's parent."
+      ],
+      "distractors": [
+        "A memo about Suresh's relationship to Kai was issued.",
+        "Suresh's relationship to Kai was cross-referenced in a report.",
+        "The status of Suresh's relationship to Kai was updated.",
+        "Notes on Suresh's relationship to Kai were circulated.",
+        "A follow-up about Suresh's relationship to Kai is pending.",
+        "Suresh's relationship to Kai was flagged for attention.",
+        "Suresh's relationship to Kai was archived last quarter.",
+        "An enquiry regarding Suresh's relationship to Kai was received.",
+        "Suresh's relationship to Kai is under review this cycle.",
+        "A general remark concerning Suresh's relationship to Kai."
+      ],
+      "text": "What is Suresh's family relationship to Kai?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_033",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Wei's family relationship to Farah?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Wei is Siti's sibling.",
+        "Siti is Farah's parent."
+      ],
+      "distractors": [
+        "Background on Wei's relationship to Farah was shared.",
+        "A summary of Wei's relationship to Farah was prepared.",
+        "An enquiry regarding Wei's relationship to Farah was received.",
+        "Wei's relationship to Farah was cross-referenced in a report.",
+        "Wei's relationship to Farah is under review this cycle.",
+        "Wei's relationship to Farah was discussed informally.",
+        "A query about Wei's relationship to Farah was logged.",
+        "A general remark concerning Wei's relationship to Farah.",
+        "An administrative note about Wei's relationship to Farah.",
+        "The status of Wei's relationship to Farah was updated."
+      ],
+      "text": "What is Wei's family relationship to Farah?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_034",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Ravi's family relationship to Kai?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Ravi is Farah's sibling.",
+        "Farah is Kai's parent."
+      ],
+      "distractors": [
+        "Ravi's relationship to Kai is under review this cycle.",
+        "Ravi's relationship to Kai was flagged for attention.",
+        "Ravi's relationship to Kai came up in a recent conversation.",
+        "A query about Ravi's relationship to Kai was logged.",
+        "Ravi's relationship to Kai was discussed informally.",
+        "Someone requested clarification on Ravi's relationship to Kai.",
+        "An administrative note about Ravi's relationship to Kai.",
+        "A reminder related to Ravi's relationship to Kai.",
+        "Ravi's relationship to Kai appears in the records.",
+        "A general remark concerning Ravi's relationship to Kai."
+      ],
+      "text": "What is Ravi's family relationship to Kai?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_rel_035",
+      "domain": "relational",
+      "topic": "social",
+      "family": "nonmonotone_crowding",
+      "question": "What is Natalie's family relationship to Meera?",
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ],
+      "operands": [
+        "Natalie is Faizal's sibling.",
+        "Faizal is Meera's parent."
+      ],
+      "distractors": [
+        "Natalie's relationship to Meera was added to the agenda.",
+        "Natalie's relationship to Meera was cross-referenced in a report.",
+        "A checklist item covers Natalie's relationship to Meera.",
+        "A ticket was opened about Natalie's relationship to Meera.",
+        "Natalie's relationship to Meera is under review this cycle.",
+        "Notes on Natalie's relationship to Meera were circulated.",
+        "A query about Natalie's relationship to Meera was logged.",
+        "Natalie's relationship to Meera was mentioned in passing.",
+        "An administrative note about Natalie's relationship to Meera.",
+        "Background on Natalie's relationship to Meera was shared."
+      ],
+      "text": "What is Natalie's family relationship to Meera?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": false
+    },
+    {
+      "id": "CV_cli_001",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Priya qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Priya's wellness score is 78.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "There is an ongoing discussion about Priya's care-programme eligibility.",
+        "Priya's care-programme eligibility was cross-referenced in a report.",
+        "Priya's care-programme eligibility was tabled for later.",
+        "A reminder related to Priya's care-programme eligibility.",
+        "A general remark concerning Priya's care-programme eligibility.",
+        "Priya's care-programme eligibility was added to the agenda.",
+        "Priya's care-programme eligibility was mentioned in passing.",
+        "Someone requested clarification on Priya's care-programme eligibility.",
+        "Priya's care-programme eligibility is under review this cycle.",
+        "A summary of Priya's care-programme eligibility was prepared."
+      ],
+      "text": "Does Priya qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_002",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Priya qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Priya's wellness score is 82.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Priya's care-programme eligibility is under review this cycle.",
+        "Priya's care-programme eligibility came up in a recent conversation.",
+        "An update on Priya's care-programme eligibility is expected soon.",
+        "The status of Priya's care-programme eligibility was updated.",
+        "Details regarding Priya's care-programme eligibility are on file.",
+        "Priya's care-programme eligibility was mentioned in passing.",
+        "Priya's care-programme eligibility was discussed informally.",
+        "A follow-up about Priya's care-programme eligibility is pending.",
+        "Priya's care-programme eligibility was tabled for later.",
+        "Priya's care-programme eligibility appears in the records."
+      ],
+      "text": "Does Priya qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_003",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Cheryl qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Cheryl's wellness score is 78.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Background on Cheryl's care-programme eligibility was shared.",
+        "A ticket was opened about Cheryl's care-programme eligibility.",
+        "Cheryl's care-programme eligibility was tabled for later.",
+        "An administrative note about Cheryl's care-programme eligibility.",
+        "Cheryl's care-programme eligibility was mentioned in passing.",
+        "There is an ongoing discussion about Cheryl's care-programme eligibility.",
+        "Some information about Cheryl's care-programme eligibility was noted.",
+        "Cheryl's care-programme eligibility was archived last quarter.",
+        "A query about Cheryl's care-programme eligibility was logged.",
+        "A memo about Cheryl's care-programme eligibility was issued."
+      ],
+      "text": "Does Cheryl qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_004",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Kai qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Kai's wellness score is 68.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "A summary of Kai's care-programme eligibility was prepared.",
+        "Someone requested clarification on Kai's care-programme eligibility.",
+        "Kai's care-programme eligibility was added to the agenda.",
+        "A memo about Kai's care-programme eligibility was issued.",
+        "An update on Kai's care-programme eligibility is expected soon.",
+        "Background on Kai's care-programme eligibility was shared.",
+        "Kai's care-programme eligibility was raised at the last meeting.",
+        "A reminder related to Kai's care-programme eligibility.",
+        "Kai's care-programme eligibility appears in the records.",
+        "A checklist item covers Kai's care-programme eligibility."
+      ],
+      "text": "Does Kai qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_005",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Suresh qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Suresh's wellness score is 88.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Details regarding Suresh's care-programme eligibility are on file.",
+        "Suresh's care-programme eligibility was noted for the record.",
+        "Suresh's care-programme eligibility was discussed informally.",
+        "A memo about Suresh's care-programme eligibility was issued.",
+        "Background on Suresh's care-programme eligibility was shared.",
+        "A checklist item covers Suresh's care-programme eligibility.",
+        "Some information about Suresh's care-programme eligibility was noted.",
+        "A follow-up about Suresh's care-programme eligibility is pending.",
+        "A query about Suresh's care-programme eligibility was logged.",
+        "Suresh's care-programme eligibility was tabled for later."
+      ],
+      "text": "Does Suresh qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_006",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Wei qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Wei's wellness score is 82.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Wei's care-programme eligibility was mentioned in passing.",
+        "Wei's care-programme eligibility was cross-referenced in a report.",
+        "A follow-up about Wei's care-programme eligibility is pending.",
+        "Notes on Wei's care-programme eligibility were circulated.",
+        "A memo about Wei's care-programme eligibility was issued.",
+        "A query about Wei's care-programme eligibility was logged.",
+        "An update on Wei's care-programme eligibility is expected soon.",
+        "Wei's care-programme eligibility was discussed informally.",
+        "Wei's care-programme eligibility was noted for the record.",
+        "A ticket was opened about Wei's care-programme eligibility."
+      ],
+      "text": "Does Wei qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_007",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Ravi qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Ravi's wellness score is 68.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Some information about Ravi's care-programme eligibility was noted.",
+        "A memo about Ravi's care-programme eligibility was issued.",
+        "Ravi's care-programme eligibility was raised at the last meeting.",
+        "Ravi's care-programme eligibility was archived last quarter.",
+        "Notes on Ravi's care-programme eligibility were circulated.",
+        "Ravi's care-programme eligibility was tabled for later.",
+        "Ravi's care-programme eligibility was cross-referenced in a report.",
+        "Someone requested clarification on Ravi's care-programme eligibility.",
+        "An update on Ravi's care-programme eligibility is expected soon.",
+        "Ravi's care-programme eligibility came up in a recent conversation."
+      ],
+      "text": "Does Ravi qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_008",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Meera qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Meera's wellness score is 78.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "A ticket was opened about Meera's care-programme eligibility.",
+        "Meera's care-programme eligibility was archived last quarter.",
+        "The status of Meera's care-programme eligibility was updated.",
+        "Meera's care-programme eligibility came up in a recent conversation.",
+        "Background on Meera's care-programme eligibility was shared.",
+        "An enquiry regarding Meera's care-programme eligibility was received.",
+        "Meera's care-programme eligibility was mentioned in passing.",
+        "A summary of Meera's care-programme eligibility was prepared.",
+        "Meera's care-programme eligibility was discussed informally.",
+        "Meera's care-programme eligibility appears in the records."
+      ],
+      "text": "Does Meera qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_009",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Daniel qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Daniel's wellness score is 78.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "A checklist item covers Daniel's care-programme eligibility.",
+        "A follow-up about Daniel's care-programme eligibility is pending.",
+        "A summary of Daniel's care-programme eligibility was prepared.",
+        "Daniel's care-programme eligibility was mentioned in passing.",
+        "Someone requested clarification on Daniel's care-programme eligibility.",
+        "Details regarding Daniel's care-programme eligibility are on file.",
+        "An enquiry regarding Daniel's care-programme eligibility was received.",
+        "There is an ongoing discussion about Daniel's care-programme eligibility.",
+        "Some information about Daniel's care-programme eligibility was noted.",
+        "An update on Daniel's care-programme eligibility is expected soon."
+      ],
+      "text": "Does Daniel qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_010",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Mei Ling qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Mei Ling's wellness score is 78.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Mei Ling's care-programme eligibility is under review this cycle.",
+        "The status of Mei Ling's care-programme eligibility was updated.",
+        "A follow-up about Mei Ling's care-programme eligibility is pending.",
+        "Mei Ling's care-programme eligibility was archived last quarter.",
+        "A summary of Mei Ling's care-programme eligibility was prepared.",
+        "An enquiry regarding Mei Ling's care-programme eligibility was received.",
+        "Mei Ling's care-programme eligibility came up in a recent conversation.",
+        "Mei Ling's care-programme eligibility was discussed informally.",
+        "An update on Mei Ling's care-programme eligibility is expected soon.",
+        "A query about Mei Ling's care-programme eligibility was logged."
+      ],
+      "text": "Does Mei Ling qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_011",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Meera qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Meera's wellness score is 72.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Some information about Meera's care-programme eligibility was noted.",
+        "Someone requested clarification on Meera's care-programme eligibility.",
+        "A reminder related to Meera's care-programme eligibility.",
+        "Meera's care-programme eligibility appears in the records.",
+        "An enquiry regarding Meera's care-programme eligibility was received.",
+        "A memo about Meera's care-programme eligibility was issued.",
+        "An update on Meera's care-programme eligibility is expected soon.",
+        "A ticket was opened about Meera's care-programme eligibility.",
+        "A query about Meera's care-programme eligibility was logged.",
+        "Meera's care-programme eligibility was raised at the last meeting."
+      ],
+      "text": "Does Meera qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_012",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Kavitha qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Kavitha's wellness score is 82.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Kavitha's care-programme eligibility is under review this cycle.",
+        "An enquiry regarding Kavitha's care-programme eligibility was received.",
+        "A summary of Kavitha's care-programme eligibility was prepared.",
+        "The status of Kavitha's care-programme eligibility was updated.",
+        "An administrative note about Kavitha's care-programme eligibility.",
+        "A memo about Kavitha's care-programme eligibility was issued.",
+        "A checklist item covers Kavitha's care-programme eligibility.",
+        "Some information about Kavitha's care-programme eligibility was noted.",
+        "A general remark concerning Kavitha's care-programme eligibility.",
+        "Kavitha's care-programme eligibility appears in the records."
+      ],
+      "text": "Does Kavitha qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_013",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Siti qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Siti's wellness score is 88.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Someone requested clarification on Siti's care-programme eligibility.",
+        "A checklist item covers Siti's care-programme eligibility.",
+        "An update on Siti's care-programme eligibility is expected soon.",
+        "A general remark concerning Siti's care-programme eligibility.",
+        "An enquiry regarding Siti's care-programme eligibility was received.",
+        "There is an ongoing discussion about Siti's care-programme eligibility.",
+        "Siti's care-programme eligibility was archived last quarter.",
+        "Siti's care-programme eligibility was cross-referenced in a report.",
+        "Siti's care-programme eligibility was mentioned in passing.",
+        "A summary of Siti's care-programme eligibility was prepared."
+      ],
+      "text": "Does Siti qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_014",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Kai qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Kai's wellness score is 72.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "A summary of Kai's care-programme eligibility was prepared.",
+        "There is an ongoing discussion about Kai's care-programme eligibility.",
+        "An enquiry regarding Kai's care-programme eligibility was received.",
+        "An administrative note about Kai's care-programme eligibility.",
+        "Kai's care-programme eligibility was noted for the record.",
+        "Kai's care-programme eligibility was added to the agenda.",
+        "A ticket was opened about Kai's care-programme eligibility.",
+        "Kai's care-programme eligibility is under review this cycle.",
+        "A memo about Kai's care-programme eligibility was issued.",
+        "Kai's care-programme eligibility was raised at the last meeting."
+      ],
+      "text": "Does Kai qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_015",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Siti qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Siti's wellness score is 68.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Siti's care-programme eligibility was discussed informally.",
+        "There is an ongoing discussion about Siti's care-programme eligibility.",
+        "A reminder related to Siti's care-programme eligibility.",
+        "Siti's care-programme eligibility was mentioned in passing.",
+        "Someone requested clarification on Siti's care-programme eligibility.",
+        "Details regarding Siti's care-programme eligibility are on file.",
+        "Siti's care-programme eligibility is under review this cycle.",
+        "A general remark concerning Siti's care-programme eligibility.",
+        "Siti's care-programme eligibility was tabled for later.",
+        "Siti's care-programme eligibility was cross-referenced in a report."
+      ],
+      "text": "Does Siti qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_016",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Priya qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Priya's wellness score is 72.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "The status of Priya's care-programme eligibility was updated.",
+        "Priya's care-programme eligibility was mentioned in passing.",
+        "An enquiry regarding Priya's care-programme eligibility was received.",
+        "There is an ongoing discussion about Priya's care-programme eligibility.",
+        "Priya's care-programme eligibility is under review this cycle.",
+        "Someone requested clarification on Priya's care-programme eligibility.",
+        "A general remark concerning Priya's care-programme eligibility.",
+        "A query about Priya's care-programme eligibility was logged.",
+        "Background on Priya's care-programme eligibility was shared.",
+        "Priya's care-programme eligibility was noted for the record."
+      ],
+      "text": "Does Priya qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_017",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Faizal qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Faizal's wellness score is 72.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Faizal's care-programme eligibility was flagged for attention.",
+        "A checklist item covers Faizal's care-programme eligibility.",
+        "Background on Faizal's care-programme eligibility was shared.",
+        "A summary of Faizal's care-programme eligibility was prepared.",
+        "Notes on Faizal's care-programme eligibility were circulated.",
+        "Faizal's care-programme eligibility was cross-referenced in a report.",
+        "Faizal's care-programme eligibility was noted for the record.",
+        "Faizal's care-programme eligibility was mentioned in passing.",
+        "Faizal's care-programme eligibility was raised at the last meeting.",
+        "A general remark concerning Faizal's care-programme eligibility."
+      ],
+      "text": "Does Faizal qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_018",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Siti qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Siti's wellness score is 78.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Siti's care-programme eligibility appears in the records.",
+        "Siti's care-programme eligibility was flagged for attention.",
+        "Siti's care-programme eligibility was archived last quarter.",
+        "Siti's care-programme eligibility was noted for the record.",
+        "Siti's care-programme eligibility was added to the agenda.",
+        "Siti's care-programme eligibility was mentioned in passing.",
+        "A follow-up about Siti's care-programme eligibility is pending.",
+        "A general remark concerning Siti's care-programme eligibility.",
+        "A reminder related to Siti's care-programme eligibility.",
+        "Siti's care-programme eligibility was raised at the last meeting."
+      ],
+      "text": "Does Siti qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_019",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Ravi qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Ravi's wellness score is 88.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "A summary of Ravi's care-programme eligibility was prepared.",
+        "A ticket was opened about Ravi's care-programme eligibility.",
+        "Some information about Ravi's care-programme eligibility was noted.",
+        "An administrative note about Ravi's care-programme eligibility.",
+        "A general remark concerning Ravi's care-programme eligibility.",
+        "Ravi's care-programme eligibility was archived last quarter.",
+        "Ravi's care-programme eligibility was raised at the last meeting.",
+        "Ravi's care-programme eligibility was discussed informally.",
+        "A query about Ravi's care-programme eligibility was logged.",
+        "A memo about Ravi's care-programme eligibility was issued."
+      ],
+      "text": "Does Ravi qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_020",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Ravi qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Ravi's wellness score is 78.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "There is an ongoing discussion about Ravi's care-programme eligibility.",
+        "An administrative note about Ravi's care-programme eligibility.",
+        "An enquiry regarding Ravi's care-programme eligibility was received.",
+        "Ravi's care-programme eligibility was raised at the last meeting.",
+        "Some information about Ravi's care-programme eligibility was noted.",
+        "A summary of Ravi's care-programme eligibility was prepared.",
+        "Ravi's care-programme eligibility was added to the agenda.",
+        "The status of Ravi's care-programme eligibility was updated.",
+        "Ravi's care-programme eligibility was cross-referenced in a report.",
+        "Notes on Ravi's care-programme eligibility were circulated."
+      ],
+      "text": "Does Ravi qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_021",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Kai qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Kai's wellness score is 82.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Kai's care-programme eligibility was raised at the last meeting.",
+        "The status of Kai's care-programme eligibility was updated.",
+        "A reminder related to Kai's care-programme eligibility.",
+        "Kai's care-programme eligibility is under review this cycle.",
+        "Kai's care-programme eligibility was cross-referenced in a report.",
+        "A summary of Kai's care-programme eligibility was prepared.",
+        "Kai's care-programme eligibility was flagged for attention.",
+        "A ticket was opened about Kai's care-programme eligibility.",
+        "Details regarding Kai's care-programme eligibility are on file.",
+        "Kai's care-programme eligibility came up in a recent conversation."
+      ],
+      "text": "Does Kai qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_022",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Cheryl qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Cheryl's wellness score is 78.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Cheryl's care-programme eligibility was flagged for attention.",
+        "Cheryl's care-programme eligibility was raised at the last meeting.",
+        "Cheryl's care-programme eligibility was mentioned in passing.",
+        "Someone requested clarification on Cheryl's care-programme eligibility.",
+        "Notes on Cheryl's care-programme eligibility were circulated.",
+        "An enquiry regarding Cheryl's care-programme eligibility was received.",
+        "An update on Cheryl's care-programme eligibility is expected soon.",
+        "Some information about Cheryl's care-programme eligibility was noted.",
+        "A reminder related to Cheryl's care-programme eligibility.",
+        "A memo about Cheryl's care-programme eligibility was issued."
+      ],
+      "text": "Does Cheryl qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_023",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Wei qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Wei's wellness score is 68.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Wei's care-programme eligibility was added to the agenda.",
+        "Wei's care-programme eligibility was raised at the last meeting.",
+        "The status of Wei's care-programme eligibility was updated.",
+        "An enquiry regarding Wei's care-programme eligibility was received.",
+        "A summary of Wei's care-programme eligibility was prepared.",
+        "Wei's care-programme eligibility was noted for the record.",
+        "Notes on Wei's care-programme eligibility were circulated.",
+        "There is an ongoing discussion about Wei's care-programme eligibility.",
+        "Details regarding Wei's care-programme eligibility are on file.",
+        "Some information about Wei's care-programme eligibility was noted."
+      ],
+      "text": "Does Wei qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_024",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Javier qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Javier's wellness score is 78.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Notes on Javier's care-programme eligibility were circulated.",
+        "There is an ongoing discussion about Javier's care-programme eligibility.",
+        "A ticket was opened about Javier's care-programme eligibility.",
+        "Javier's care-programme eligibility was added to the agenda.",
+        "Javier's care-programme eligibility came up in a recent conversation.",
+        "Javier's care-programme eligibility was cross-referenced in a report.",
+        "A reminder related to Javier's care-programme eligibility.",
+        "A follow-up about Javier's care-programme eligibility is pending.",
+        "Javier's care-programme eligibility was flagged for attention.",
+        "A summary of Javier's care-programme eligibility was prepared."
+      ],
+      "text": "Does Javier qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_025",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Rania qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Rania's wellness score is 68.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "A reminder related to Rania's care-programme eligibility.",
+        "Notes on Rania's care-programme eligibility were circulated.",
+        "Rania's care-programme eligibility was cross-referenced in a report.",
+        "Rania's care-programme eligibility was added to the agenda.",
+        "Background on Rania's care-programme eligibility was shared.",
+        "Rania's care-programme eligibility was mentioned in passing.",
+        "Rania's care-programme eligibility came up in a recent conversation.",
+        "Someone requested clarification on Rania's care-programme eligibility.",
+        "Some information about Rania's care-programme eligibility was noted.",
+        "A query about Rania's care-programme eligibility was logged."
+      ],
+      "text": "Does Rania qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_026",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Natalie qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Natalie's wellness score is 88.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Details regarding Natalie's care-programme eligibility are on file.",
+        "Natalie's care-programme eligibility was raised at the last meeting.",
+        "Natalie's care-programme eligibility was tabled for later.",
+        "A summary of Natalie's care-programme eligibility was prepared.",
+        "Natalie's care-programme eligibility was flagged for attention.",
+        "Natalie's care-programme eligibility was archived last quarter.",
+        "The status of Natalie's care-programme eligibility was updated.",
+        "Natalie's care-programme eligibility was cross-referenced in a report.",
+        "A query about Natalie's care-programme eligibility was logged.",
+        "An update on Natalie's care-programme eligibility is expected soon."
+      ],
+      "text": "Does Natalie qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_027",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Rania qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Rania's wellness score is 82.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Rania's care-programme eligibility was raised at the last meeting.",
+        "Details regarding Rania's care-programme eligibility are on file.",
+        "A general remark concerning Rania's care-programme eligibility.",
+        "A summary of Rania's care-programme eligibility was prepared.",
+        "Rania's care-programme eligibility was cross-referenced in a report.",
+        "Background on Rania's care-programme eligibility was shared.",
+        "An enquiry regarding Rania's care-programme eligibility was received.",
+        "The status of Rania's care-programme eligibility was updated.",
+        "Rania's care-programme eligibility was archived last quarter.",
+        "A ticket was opened about Rania's care-programme eligibility."
+      ],
+      "text": "Does Rania qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_028",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Wei qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Wei's wellness score is 88.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "A checklist item covers Wei's care-programme eligibility.",
+        "The status of Wei's care-programme eligibility was updated.",
+        "Wei's care-programme eligibility appears in the records.",
+        "Wei's care-programme eligibility was raised at the last meeting.",
+        "A follow-up about Wei's care-programme eligibility is pending.",
+        "A general remark concerning Wei's care-programme eligibility.",
+        "Wei's care-programme eligibility was mentioned in passing.",
+        "A query about Wei's care-programme eligibility was logged.",
+        "A memo about Wei's care-programme eligibility was issued.",
+        "An update on Wei's care-programme eligibility is expected soon."
+      ],
+      "text": "Does Wei qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_029",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Rania qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Rania's wellness score is 88.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Someone requested clarification on Rania's care-programme eligibility.",
+        "Rania's care-programme eligibility was cross-referenced in a report.",
+        "An update on Rania's care-programme eligibility is expected soon.",
+        "An enquiry regarding Rania's care-programme eligibility was received.",
+        "Details regarding Rania's care-programme eligibility are on file.",
+        "A reminder related to Rania's care-programme eligibility.",
+        "Rania's care-programme eligibility was archived last quarter.",
+        "There is an ongoing discussion about Rania's care-programme eligibility.",
+        "Notes on Rania's care-programme eligibility were circulated.",
+        "A checklist item covers Rania's care-programme eligibility."
+      ],
+      "text": "Does Rania qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_030",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Kavitha qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Kavitha's wellness score is 78.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Background on Kavitha's care-programme eligibility was shared.",
+        "Kavitha's care-programme eligibility is under review this cycle.",
+        "Kavitha's care-programme eligibility was tabled for later.",
+        "A follow-up about Kavitha's care-programme eligibility is pending.",
+        "Kavitha's care-programme eligibility was archived last quarter.",
+        "Kavitha's care-programme eligibility was discussed informally.",
+        "A general remark concerning Kavitha's care-programme eligibility.",
+        "Some information about Kavitha's care-programme eligibility was noted.",
+        "A reminder related to Kavitha's care-programme eligibility.",
+        "An update on Kavitha's care-programme eligibility is expected soon."
+      ],
+      "text": "Does Kavitha qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_031",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Ravi qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Ravi's wellness score is 68.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "A summary of Ravi's care-programme eligibility was prepared.",
+        "A follow-up about Ravi's care-programme eligibility is pending.",
+        "Ravi's care-programme eligibility came up in a recent conversation.",
+        "Some information about Ravi's care-programme eligibility was noted.",
+        "Ravi's care-programme eligibility was cross-referenced in a report.",
+        "There is an ongoing discussion about Ravi's care-programme eligibility.",
+        "A reminder related to Ravi's care-programme eligibility.",
+        "Notes on Ravi's care-programme eligibility were circulated.",
+        "A ticket was opened about Ravi's care-programme eligibility.",
+        "Ravi's care-programme eligibility is under review this cycle."
+      ],
+      "text": "Does Ravi qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_032",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Wei qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Wei's wellness score is 82.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Wei's care-programme eligibility was flagged for attention.",
+        "Wei's care-programme eligibility was mentioned in passing.",
+        "Wei's care-programme eligibility appears in the records.",
+        "A query about Wei's care-programme eligibility was logged.",
+        "A follow-up about Wei's care-programme eligibility is pending.",
+        "Background on Wei's care-programme eligibility was shared.",
+        "Wei's care-programme eligibility is under review this cycle.",
+        "A reminder related to Wei's care-programme eligibility.",
+        "An enquiry regarding Wei's care-programme eligibility was received.",
+        "Wei's care-programme eligibility came up in a recent conversation."
+      ],
+      "text": "Does Wei qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 1,
+      "rank_O2_crowded": 11,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_033",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Kai qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Kai's wellness score is 88.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "A follow-up about Kai's care-programme eligibility is pending.",
+        "Kai's care-programme eligibility was raised at the last meeting.",
+        "Background on Kai's care-programme eligibility was shared.",
+        "Kai's care-programme eligibility was tabled for later.",
+        "Kai's care-programme eligibility was cross-referenced in a report.",
+        "Kai's care-programme eligibility was archived last quarter.",
+        "Details regarding Kai's care-programme eligibility are on file.",
+        "Kai's care-programme eligibility was noted for the record.",
+        "Kai's care-programme eligibility was discussed informally.",
+        "A checklist item covers Kai's care-programme eligibility."
+      ],
+      "text": "Does Kai qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_034",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Farah qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Farah's wellness score is 82.",
+        "A wellness score above 70 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Farah's care-programme eligibility is under review this cycle.",
+        "Someone requested clarification on Farah's care-programme eligibility.",
+        "Farah's care-programme eligibility was mentioned in passing.",
+        "A memo about Farah's care-programme eligibility was issued.",
+        "A follow-up about Farah's care-programme eligibility is pending.",
+        "Farah's care-programme eligibility was added to the agenda.",
+        "The status of Farah's care-programme eligibility was updated.",
+        "A checklist item covers Farah's care-programme eligibility.",
+        "An update on Farah's care-programme eligibility is expected soon.",
+        "Farah's care-programme eligibility was discussed informally."
+      ],
+      "text": "Does Farah qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 2,
+      "rank_O2_crowded_oai": 12,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    },
+    {
+      "id": "CV_cli_035",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "nonmonotone_crowding",
+      "question": "Does Siti qualify for the care programme?",
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ],
+      "operands": [
+        "Siti's wellness score is 68.",
+        "A wellness score above 60 qualifies for the care programme."
+      ],
+      "distractors": [
+        "Siti's care-programme eligibility came up in a recent conversation.",
+        "An administrative note about Siti's care-programme eligibility.",
+        "Siti's care-programme eligibility was raised at the last meeting.",
+        "Siti's care-programme eligibility was cross-referenced in a report.",
+        "Background on Siti's care-programme eligibility was shared.",
+        "An enquiry regarding Siti's care-programme eligibility was received.",
+        "Siti's care-programme eligibility was noted for the record.",
+        "A query about Siti's care-programme eligibility was logged.",
+        "A checklist item covers Siti's care-programme eligibility.",
+        "Siti's care-programme eligibility was discussed informally."
+      ],
+      "text": "Does Siti qualify for the care programme?",
+      "retrieval_k": 10,
+      "rank_O2_clean": 2,
+      "rank_O2_crowded": 12,
+      "rank_O2_clean_oai": 1,
+      "rank_O2_crowded_oai": 11,
+      "n_distractors": 10,
+      "arm_universal": true,
+      "true_min_deletion": "delete O1 and O2 (distractors carry no derivational content)",
+      "sensitive": true
+    }
+  ]
+}

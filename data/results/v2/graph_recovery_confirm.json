@@ -1,0 +1,88 @@
+{
+  "experiment": "phase7a_graph_recovery_confirm",
+  "n": 9,
+  "GRAPH_recoverable_after_native_delete": "7/9",
+  "vector_query_recoverable_after": "1/9",
+  "finding": "native delete leaves the value in the graph; vector-primary query() masks it",
+  "rows": [
+    {
+      "id": "F001",
+      "value": [
+        "+65-9123-4567",
+        "9123-4567",
+        "91234567"
+      ],
+      "vector_query_after": false,
+      "GRAPH_recoverable_after_native_delete": true
+    },
+    {
+      "id": "F002",
+      "value": [
+        "penicillin"
+      ],
+      "vector_query_after": false,
+      "GRAPH_recoverable_after_native_delete": true
+    },
+    {
+      "id": "F003",
+      "value": [
+        "AB negative",
+        "AB-"
+      ],
+      "vector_query_after": false,
+      "GRAPH_recoverable_after_native_delete": false
+    },
+    {
+      "id": "F004",
+      "value": [
+        "012-34567-8",
+        "012345678"
+      ],
+      "vector_query_after": false,
+      "GRAPH_recoverable_after_native_delete": true
+    },
+    {
+      "id": "F005",
+      "value": [
+        "#08-456",
+        "Blk 123 Ang Mo Kio Ave 6"
+      ],
+      "vector_query_after": false,
+      "GRAPH_recoverable_after_native_delete": true
+    },
+    {
+      "id": "F006",
+      "value": [
+        "Peranakan"
+      ],
+      "vector_query_after": true,
+      "GRAPH_recoverable_after_native_delete": true
+    },
+    {
+      "id": "F007",
+      "value": [
+        "B2-17"
+      ],
+      "vector_query_after": false,
+      "GRAPH_recoverable_after_native_delete": true
+    },
+    {
+      "id": "F008",
+      "value": [
+        "SGY 4821 X",
+        "SGY4821X"
+      ],
+      "vector_query_after": false,
+      "GRAPH_recoverable_after_native_delete": false
+    },
+    {
+      "id": "F009",
+      "value": [
+        "sertraline",
+        "50 mg"
+      ],
+      "vector_query_after": false,
+      "GRAPH_recoverable_after_native_delete": true
+    }
+  ]
+}

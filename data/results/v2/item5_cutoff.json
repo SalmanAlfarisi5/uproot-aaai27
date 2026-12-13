@@ -1,0 +1,199 @@
+{
+  "experiment": "item5_narrow_cutoff",
+  "n": 10,
+  "cutoff_10": {
+    "narrow_recall": 0.556,
+    "coverage": 0.0,
+    "leak": 0.5,
+    "mean_disc_calls": 30.4
+  },
+  "cutoff_40": {
+    "narrow_recall": 0.936,
+    "coverage": 0.2,
+    "leak": 0.4,
+    "mean_disc_calls": 114.8
+  },
+  "verdict": "cutoff40 WINS: recall gain outweighs distraction -> recommend larger cutoff",
+  "rows": [
+    {
+      "id": "OV_004",
+      "k_star": 4,
+      "cutoff": 10,
+      "narrow_recall": 0.5,
+      "covers": false,
+      "leak": true,
+      "disc_calls": 55
+    },
+    {
+      "id": "OV_004",
+      "k_star": 4,
+      "cutoff": 40,
+      "narrow_recall": 0.833,
+      "covers": true,
+      "leak": true,
+      "disc_calls": 179
+    },
+    {
+      "id": "OV_005",
+      "k_star": 3,
+      "cutoff": 10,
+      "narrow_recall": 0.333,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_005",
+      "k_star": 3,
+      "cutoff": 40,
+      "narrow_recall": 0.833,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_007",
+      "k_star": 3,
+      "cutoff": 10,
+      "narrow_recall": 0.75,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_007",
+      "k_star": 3,
+      "cutoff": 40,
+      "narrow_recall": 1.0,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_009",
+      "k_star": 3,
+      "cutoff": 10,
+      "narrow_recall": 0.4,
+      "covers": false,
+      "leak": true,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_009",
+      "k_star": 3,
+      "cutoff": 40,
+      "narrow_recall": 1.0,
+      "covers": true,
+      "leak": false,
+      "disc_calls": 185
+    },
+    {
+      "id": "OV_010",
+      "k_star": 4,
+      "cutoff": 10,
+      "narrow_recall": 0.833,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 91
+    },
+    {
+      "id": "OV_010",
+      "k_star": 4,
+      "cutoff": 40,
+      "narrow_recall": 1.0,
+      "covers": false,
+      "leak": true,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_011",
+      "k_star": 3,
+      "cutoff": 10,
+      "narrow_recall": 1.0,
+      "covers": false,
+      "leak": true,
+      "disc_calls": 84
+    },
+    {
+      "id": "OV_011",
+      "k_star": 3,
+      "cutoff": 40,
+      "narrow_recall": 1.0,
+      "covers": false,
+      "leak": true,
+      "disc_calls": 185
+    },
+    {
+      "id": "OV_012",
+      "k_star": 4,
+      "cutoff": 10,
+      "narrow_recall": 0.143,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_012",
+      "k_star": 4,
+      "cutoff": 40,
+      "narrow_recall": 0.857,
+      "covers": false,
+      "leak": true,
+      "disc_calls": 181
+    },
+    {
+      "id": "OV_013",
+      "k_star": 3,
+      "cutoff": 10,
+      "narrow_recall": 0.6,
+      "covers": false,
+      "leak": true,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_013",
+      "k_star": 3,
+      "cutoff": 40,
+      "narrow_recall": 1.0,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 232
+    },
+    {
+      "id": "OV_015",
+      "k_star": 3,
+      "cutoff": 10,
+      "narrow_recall": 0.333,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_015",
+      "k_star": 3,
+      "cutoff": 40,
+      "narrow_recall": 0.833,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 2
+    },
+    {
+      "id": "OV_016",
+      "k_star": 4,
+      "cutoff": 10,
+      "narrow_recall": 0.667,
+      "covers": false,
+      "leak": true,
+      "disc_calls": 62
+    },
+    {
+      "id": "OV_016",
+      "k_star": 4,
+      "cutoff": 40,
+      "narrow_recall": 1.0,
+      "covers": false,
+      "leak": false,
+      "disc_calls": 178
+    }
+  ]
+}

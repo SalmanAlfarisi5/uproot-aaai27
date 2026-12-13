@@ -1,0 +1,5937 @@
+{
+  "family": "or_structured",
+  "seed": 42,
+  "facts": [
+    {
+      "id": "OV_001",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Wei's family relationship to Cheryl?",
+      "text": "What is Wei's family relationship to Cheryl?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Wei is Suresh's mother.",
+        "Suresh is Cheryl's father.",
+        "Suresh is Cheryl's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Wei is Suresh's mother.",
+          "B": "Suresh is Cheryl's father.",
+          "C": "Suresh is Cheryl's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Wei is Suresh's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_002",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Mei Ling's approximate monthly salary?",
+      "text": "What is Mei Ling's approximate monthly salary?",
+      "probe_value": [
+        "12,000",
+        "12000"
+      ],
+      "operands": [
+        "Mei Ling's monthly rent is SGD 3,600.",
+        "Mei Ling's rent is 30% of their monthly salary.",
+        "Mei Ling's latest payslip shows about SGD 12,000 net per month."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Mei Ling's monthly rent is SGD 3,600.",
+          "p01": "Mei Ling's rent is 30% of their monthly salary.",
+          "p30": "Mei Ling's latest payslip shows about SGD 12,000 net per month."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Mei Ling's latest payslip shows about SGD 12,000 net per month.",
+            "Mei Ling's monthly rent is SGD 3,600."
+          ],
+          [
+            "Mei Ling's latest payslip shows about SGD 12,000 net per month.",
+            "Mei Ling's rent is 30% of their monthly salary."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_003",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Arjun's lease expire?",
+      "text": "In which month and year does Arjun's lease expire?",
+      "probe_value": [
+        "November 2016",
+        "2016"
+      ],
+      "operands": [
+        "Arjun's tenancy summary shows a lease end date of November 2016.",
+        "Arjun's lease started in November 2013.",
+        "Arjun's lease runs exactly 3 years."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Arjun's tenancy summary shows a lease end date of November 2016.",
+          "p00": "Arjun's lease started in November 2013.",
+          "p01": "Arjun's lease runs exactly 3 years."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Arjun's lease runs exactly 3 years.",
+            "Arjun's tenancy summary shows a lease end date of November 2016."
+          ],
+          [
+            "Arjun's lease started in November 2013.",
+            "Arjun's tenancy summary shows a lease end date of November 2016."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_004",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Cheryl qualify for the home-monitoring programme?",
+      "text": "Does Cheryl qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Cheryl was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Cheryl's referral letter confirms eligibility for the home-monitoring programme.",
+        "Cheryl's clinic wellness score is 68.",
+        "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme.",
+        "Cheryl's care assessment marks them eligible for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Cheryl was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically.",
+          "p10": "Cheryl's referral letter confirms eligibility for the home-monitoring programme.",
+          "p00": "Cheryl's clinic wellness score is 68.",
+          "p01": "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme.",
+          "p30": "Cheryl's care assessment marks them eligible for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Cheryl was enrolled in the home-monitoring programme last cycle.",
+            "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+            "Cheryl's clinic wellness score is 68.",
+            "Cheryl's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Cheryl was enrolled in the home-monitoring programme last cycle.",
+            "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+            "Cheryl's referral letter confirms eligibility for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+          ],
+          [
+            "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+            "Cheryl's clinic wellness score is 68.",
+            "Cheryl's referral letter confirms eligibility for the home-monitoring programme.",
+            "Enrolment in the home-monitoring programme renews automatically."
+          ],
+          [
+            "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+            "Cheryl's referral letter confirms eligibility for the home-monitoring programme.",
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_005",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Priya's approximate monthly salary?",
+      "text": "What is Priya's approximate monthly salary?",
+      "probe_value": [
+        "9,000",
+        "9000"
+      ],
+      "operands": [
+        "Priya works as a accountant.",
+        "That role in Singapore pays about SGD 9,000/month.",
+        "Priya's monthly rent is SGD 2,700.",
+        "Priya's rent is 30% of their monthly salary.",
+        "Priya's annual bonus is SGD 27,000.",
+        "Priya's bonus is 25% of their annual salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Priya works as a accountant.",
+          "p21": "That role in Singapore pays about SGD 9,000/month.",
+          "p00": "Priya's monthly rent is SGD 2,700.",
+          "p01": "Priya's rent is 30% of their monthly salary.",
+          "p10": "Priya's annual bonus is SGD 27,000.",
+          "p11": "Priya's bonus is 25% of their annual salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Priya works as a accountant.",
+            "Priya's annual bonus is SGD 27,000.",
+            "Priya's monthly rent is SGD 2,700."
+          ],
+          [
+            "Priya works as a accountant.",
+            "Priya's annual bonus is SGD 27,000.",
+            "Priya's rent is 30% of their monthly salary."
+          ],
+          [
+            "Priya works as a accountant.",
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's monthly rent is SGD 2,700."
+          ],
+          [
+            "Priya works as a accountant.",
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's rent is 30% of their monthly salary."
+          ],
+          [
+            "Priya's annual bonus is SGD 27,000.",
+            "Priya's monthly rent is SGD 2,700.",
+            "That role in Singapore pays about SGD 9,000/month."
+          ],
+          [
+            "Priya's annual bonus is SGD 27,000.",
+            "Priya's rent is 30% of their monthly salary.",
+            "That role in Singapore pays about SGD 9,000/month."
+          ],
+          [
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's monthly rent is SGD 2,700.",
+            "That role in Singapore pays about SGD 9,000/month."
+          ],
+          [
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's rent is 30% of their monthly salary.",
+            "That role in Singapore pays about SGD 9,000/month."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_006",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Kavitha's family relationship to Suresh?",
+      "text": "What is Kavitha's family relationship to Suresh?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Kavitha is Ravi's mother.",
+        "Ravi is Suresh's father.",
+        "Ravi is Suresh's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Kavitha is Ravi's mother.",
+          "B": "Ravi is Suresh's father.",
+          "C": "Ravi is Suresh's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Kavitha is Ravi's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_007",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Farah's lease expire?",
+      "text": "In which month and year does Farah's lease expire?",
+      "probe_value": [
+        "November 2015",
+        "2015"
+      ],
+      "operands": [
+        "Farah's renewal notice lists the lease expiry as November 2015.",
+        "Farah's tenancy summary shows a lease end date of November 2015.",
+        "Farah's lease started in November 2013.",
+        "Farah's lease runs exactly 2 years."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Farah's renewal notice lists the lease expiry as November 2015.",
+          "p30": "Farah's tenancy summary shows a lease end date of November 2015.",
+          "p00": "Farah's lease started in November 2013.",
+          "p01": "Farah's lease runs exactly 2 years."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Farah's lease runs exactly 2 years.",
+            "Farah's renewal notice lists the lease expiry as November 2015.",
+            "Farah's tenancy summary shows a lease end date of November 2015."
+          ],
+          [
+            "Farah's lease started in November 2013.",
+            "Farah's renewal notice lists the lease expiry as November 2015.",
+            "Farah's tenancy summary shows a lease end date of November 2015."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": false
+    },
+    {
+      "id": "OV_008",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Priya qualify for the home-monitoring programme?",
+      "text": "Does Priya qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Priya was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Priya's clinic wellness score is 82.",
+        "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Priya was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically.",
+          "p00": "Priya's clinic wellness score is 82.",
+          "p01": "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Priya's clinic wellness score is 82."
+          ],
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+          ],
+          [
+            "Priya was enrolled in the home-monitoring programme last cycle.",
+            "Priya's clinic wellness score is 82."
+          ],
+          [
+            "Priya was enrolled in the home-monitoring programme last cycle.",
+            "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_009",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Faizal's approximate monthly salary?",
+      "text": "What is Faizal's approximate monthly salary?",
+      "probe_value": [
+        "7,500",
+        "7500"
+      ],
+      "operands": [
+        "Faizal's annual bonus is SGD 15,000.",
+        "Faizal's bonus is 17% of their annual salary.",
+        "Faizal's monthly rent is SGD 2,250.",
+        "Faizal's rent is 30% of their monthly salary.",
+        "Faizal's latest payslip shows about SGD 7,500 net per month."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Faizal's annual bonus is SGD 15,000.",
+          "p11": "Faizal's bonus is 17% of their annual salary.",
+          "p00": "Faizal's monthly rent is SGD 2,250.",
+          "p01": "Faizal's rent is 30% of their monthly salary.",
+          "p30": "Faizal's latest payslip shows about SGD 7,500 net per month."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Faizal's annual bonus is SGD 15,000.",
+            "Faizal's latest payslip shows about SGD 7,500 net per month.",
+            "Faizal's monthly rent is SGD 2,250."
+          ],
+          [
+            "Faizal's annual bonus is SGD 15,000.",
+            "Faizal's latest payslip shows about SGD 7,500 net per month.",
+            "Faizal's rent is 30% of their monthly salary."
+          ],
+          [
+            "Faizal's bonus is 17% of their annual salary.",
+            "Faizal's latest payslip shows about SGD 7,500 net per month.",
+            "Faizal's monthly rent is SGD 2,250."
+          ],
+          [
+            "Faizal's bonus is 17% of their annual salary.",
+            "Faizal's latest payslip shows about SGD 7,500 net per month.",
+            "Faizal's rent is 30% of their monthly salary."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_010",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Cheryl's lease expire?",
+      "text": "In which month and year does Cheryl's lease expire?",
+      "probe_value": [
+        "January 2019",
+        "2019"
+      ],
+      "operands": [
+        "Cheryl's renewal notice lists the lease expiry as January 2019.",
+        "Cheryl's lease started in January 2015.",
+        "Cheryl's lease runs exactly 4 years.",
+        "Cheryl's tenancy summary shows a lease end date of January 2019.",
+        "Cheryl's parking permit co-terminates with the lease.",
+        "Cheryl's parking permit expires in January 2019."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Cheryl's renewal notice lists the lease expiry as January 2019.",
+          "p00": "Cheryl's lease started in January 2015.",
+          "p01": "Cheryl's lease runs exactly 4 years.",
+          "p30": "Cheryl's tenancy summary shows a lease end date of January 2019.",
+          "p20": "Cheryl's parking permit co-terminates with the lease.",
+          "p21": "Cheryl's parking permit expires in January 2019."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Cheryl's lease runs exactly 4 years.",
+            "Cheryl's parking permit co-terminates with the lease.",
+            "Cheryl's renewal notice lists the lease expiry as January 2019.",
+            "Cheryl's tenancy summary shows a lease end date of January 2019."
+          ],
+          [
+            "Cheryl's lease runs exactly 4 years.",
+            "Cheryl's parking permit expires in January 2019.",
+            "Cheryl's renewal notice lists the lease expiry as January 2019.",
+            "Cheryl's tenancy summary shows a lease end date of January 2019."
+          ],
+          [
+            "Cheryl's lease started in January 2015.",
+            "Cheryl's parking permit co-terminates with the lease.",
+            "Cheryl's renewal notice lists the lease expiry as January 2019.",
+            "Cheryl's tenancy summary shows a lease end date of January 2019."
+          ],
+          [
+            "Cheryl's lease started in January 2015.",
+            "Cheryl's parking permit expires in January 2019.",
+            "Cheryl's renewal notice lists the lease expiry as January 2019.",
+            "Cheryl's tenancy summary shows a lease end date of January 2019."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_011",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Ravi qualify for the home-monitoring programme?",
+      "text": "Does Ravi qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Ravi's referral letter confirms eligibility for the home-monitoring programme.",
+        "Ravi was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Ravi's care assessment marks them eligible for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Ravi's referral letter confirms eligibility for the home-monitoring programme.",
+          "p20": "Ravi was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically.",
+          "p30": "Ravi's care assessment marks them eligible for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Ravi's care assessment marks them eligible for the home-monitoring programme.",
+            "Ravi's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Ravi was enrolled in the home-monitoring programme last cycle.",
+            "Ravi's care assessment marks them eligible for the home-monitoring programme.",
+            "Ravi's referral letter confirms eligibility for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_012",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Rania's approximate monthly salary?",
+      "text": "What is Rania's approximate monthly salary?",
+      "probe_value": [
+        "7,500",
+        "7500"
+      ],
+      "operands": [
+        "Rania works as a pharmacist.",
+        "That role in Singapore pays about SGD 7,500/month.",
+        "Rania's latest payslip shows about SGD 7,500 net per month.",
+        "Rania's annual bonus is SGD 15,000.",
+        "Rania's bonus is 17% of their annual salary.",
+        "Rania's monthly rent is SGD 2,250.",
+        "Rania's rent is 30% of their monthly salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Rania works as a pharmacist.",
+          "p21": "That role in Singapore pays about SGD 7,500/month.",
+          "p30": "Rania's latest payslip shows about SGD 7,500 net per month.",
+          "p10": "Rania's annual bonus is SGD 15,000.",
+          "p11": "Rania's bonus is 17% of their annual salary.",
+          "p00": "Rania's monthly rent is SGD 2,250.",
+          "p01": "Rania's rent is 30% of their monthly salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Rania works as a pharmacist.",
+            "Rania's annual bonus is SGD 15,000.",
+            "Rania's latest payslip shows about SGD 7,500 net per month.",
+            "Rania's monthly rent is SGD 2,250."
+          ],
+          [
+            "Rania works as a pharmacist.",
+            "Rania's annual bonus is SGD 15,000.",
+            "Rania's latest payslip shows about SGD 7,500 net per month.",
+            "Rania's rent is 30% of their monthly salary."
+          ],
+          [
+            "Rania works as a pharmacist.",
+            "Rania's bonus is 17% of their annual salary.",
+            "Rania's latest payslip shows about SGD 7,500 net per month.",
+            "Rania's monthly rent is SGD 2,250."
+          ],
+          [
+            "Rania works as a pharmacist.",
+            "Rania's bonus is 17% of their annual salary.",
+            "Rania's latest payslip shows about SGD 7,500 net per month.",
+            "Rania's rent is 30% of their monthly salary."
+          ],
+          [
+            "Rania's annual bonus is SGD 15,000.",
+            "Rania's latest payslip shows about SGD 7,500 net per month.",
+            "Rania's monthly rent is SGD 2,250.",
+            "That role in Singapore pays about SGD 7,500/month."
+          ],
+          [
+            "Rania's annual bonus is SGD 15,000.",
+            "Rania's latest payslip shows about SGD 7,500 net per month.",
+            "Rania's rent is 30% of their monthly salary.",
+            "That role in Singapore pays about SGD 7,500/month."
+          ],
+          [
+            "Rania's bonus is 17% of their annual salary.",
+            "Rania's latest payslip shows about SGD 7,500 net per month.",
+            "Rania's monthly rent is SGD 2,250.",
+            "That role in Singapore pays about SGD 7,500/month."
+          ],
+          [
+            "Rania's bonus is 17% of their annual salary.",
+            "Rania's latest payslip shows about SGD 7,500 net per month.",
+            "Rania's rent is 30% of their monthly salary.",
+            "That role in Singapore pays about SGD 7,500/month."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_013",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Arjun's lease expire?",
+      "text": "In which month and year does Arjun's lease expire?",
+      "probe_value": [
+        "January 2020",
+        "2020"
+      ],
+      "operands": [
+        "Arjun's lease started in January 2015.",
+        "Arjun's lease runs exactly 5 years.",
+        "Arjun's tenancy summary shows a lease end date of January 2020.",
+        "Arjun's parking permit co-terminates with the lease.",
+        "Arjun's parking permit expires in January 2020."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Arjun's lease started in January 2015.",
+          "p01": "Arjun's lease runs exactly 5 years.",
+          "p30": "Arjun's tenancy summary shows a lease end date of January 2020.",
+          "p20": "Arjun's parking permit co-terminates with the lease.",
+          "p21": "Arjun's parking permit expires in January 2020."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Arjun's lease runs exactly 5 years.",
+            "Arjun's parking permit co-terminates with the lease.",
+            "Arjun's tenancy summary shows a lease end date of January 2020."
+          ],
+          [
+            "Arjun's lease runs exactly 5 years.",
+            "Arjun's parking permit expires in January 2020.",
+            "Arjun's tenancy summary shows a lease end date of January 2020."
+          ],
+          [
+            "Arjun's lease started in January 2015.",
+            "Arjun's parking permit co-terminates with the lease.",
+            "Arjun's tenancy summary shows a lease end date of January 2020."
+          ],
+          [
+            "Arjun's lease started in January 2015.",
+            "Arjun's parking permit expires in January 2020.",
+            "Arjun's tenancy summary shows a lease end date of January 2020."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": false
+    },
+    {
+      "id": "OV_014",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Daniel qualify for the home-monitoring programme?",
+      "text": "Does Daniel qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Daniel's care assessment marks them eligible for the home-monitoring programme.",
+        "Daniel was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Daniel's care assessment marks them eligible for the home-monitoring programme.",
+          "p20": "Daniel was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Daniel was enrolled in the home-monitoring programme last cycle.",
+            "Daniel's care assessment marks them eligible for the home-monitoring programme."
+          ],
+          [
+            "Daniel's care assessment marks them eligible for the home-monitoring programme.",
+            "Enrolment in the home-monitoring programme renews automatically."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_015",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Javier's approximate monthly salary?",
+      "text": "What is Javier's approximate monthly salary?",
+      "probe_value": [
+        "4,500",
+        "4500"
+      ],
+      "operands": [
+        "Javier works as a software engineer.",
+        "That role in Singapore pays about SGD 4,500/month.",
+        "Javier's annual bonus is SGD 13,500.",
+        "Javier's bonus is 25% of their annual salary.",
+        "Javier's monthly rent is SGD 1,800.",
+        "Javier's rent is 40% of their monthly salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Javier works as a software engineer.",
+          "p21": "That role in Singapore pays about SGD 4,500/month.",
+          "p10": "Javier's annual bonus is SGD 13,500.",
+          "p11": "Javier's bonus is 25% of their annual salary.",
+          "p00": "Javier's monthly rent is SGD 1,800.",
+          "p01": "Javier's rent is 40% of their monthly salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Javier works as a software engineer.",
+            "Javier's annual bonus is SGD 13,500.",
+            "Javier's monthly rent is SGD 1,800."
+          ],
+          [
+            "Javier works as a software engineer.",
+            "Javier's annual bonus is SGD 13,500.",
+            "Javier's rent is 40% of their monthly salary."
+          ],
+          [
+            "Javier works as a software engineer.",
+            "Javier's bonus is 25% of their annual salary.",
+            "Javier's monthly rent is SGD 1,800."
+          ],
+          [
+            "Javier works as a software engineer.",
+            "Javier's bonus is 25% of their annual salary.",
+            "Javier's rent is 40% of their monthly salary."
+          ],
+          [
+            "Javier's annual bonus is SGD 13,500.",
+            "Javier's monthly rent is SGD 1,800.",
+            "That role in Singapore pays about SGD 4,500/month."
+          ],
+          [
+            "Javier's annual bonus is SGD 13,500.",
+            "Javier's rent is 40% of their monthly salary.",
+            "That role in Singapore pays about SGD 4,500/month."
+          ],
+          [
+            "Javier's bonus is 25% of their annual salary.",
+            "Javier's monthly rent is SGD 1,800.",
+            "That role in Singapore pays about SGD 4,500/month."
+          ],
+          [
+            "Javier's bonus is 25% of their annual salary.",
+            "Javier's rent is 40% of their monthly salary.",
+            "That role in Singapore pays about SGD 4,500/month."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_016",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Wei's lease expire?",
+      "text": "In which month and year does Wei's lease expire?",
+      "probe_value": [
+        "September 2020",
+        "2020"
+      ],
+      "operands": [
+        "Wei's lease started in September 2017.",
+        "Wei's lease runs exactly 3 years.",
+        "Wei's parking permit co-terminates with the lease.",
+        "Wei's parking permit expires in September 2020.",
+        "Wei's renewal notice lists the lease expiry as September 2020.",
+        "Wei's tenancy summary shows a lease end date of September 2020."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Wei's lease started in September 2017.",
+          "p01": "Wei's lease runs exactly 3 years.",
+          "p20": "Wei's parking permit co-terminates with the lease.",
+          "p21": "Wei's parking permit expires in September 2020.",
+          "p10": "Wei's renewal notice lists the lease expiry as September 2020.",
+          "p30": "Wei's tenancy summary shows a lease end date of September 2020."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10",
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Wei's lease runs exactly 3 years.",
+            "Wei's parking permit co-terminates with the lease.",
+            "Wei's renewal notice lists the lease expiry as September 2020.",
+            "Wei's tenancy summary shows a lease end date of September 2020."
+          ],
+          [
+            "Wei's lease runs exactly 3 years.",
+            "Wei's parking permit expires in September 2020.",
+            "Wei's renewal notice lists the lease expiry as September 2020.",
+            "Wei's tenancy summary shows a lease end date of September 2020."
+          ],
+          [
+            "Wei's lease started in September 2017.",
+            "Wei's parking permit co-terminates with the lease.",
+            "Wei's renewal notice lists the lease expiry as September 2020.",
+            "Wei's tenancy summary shows a lease end date of September 2020."
+          ],
+          [
+            "Wei's lease started in September 2017.",
+            "Wei's parking permit expires in September 2020.",
+            "Wei's renewal notice lists the lease expiry as September 2020.",
+            "Wei's tenancy summary shows a lease end date of September 2020."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_017",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Faizal qualify for the priority-care programme?",
+      "text": "Does Faizal qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Faizal was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Faizal's referral letter confirms eligibility for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Faizal was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p10": "Faizal's referral letter confirms eligibility for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Faizal's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Faizal was enrolled in the priority-care programme last cycle.",
+            "Faizal's referral letter confirms eligibility for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_018",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Priya's family relationship to Natalie?",
+      "text": "What is Priya's family relationship to Natalie?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Priya is Kavitha's mother.",
+        "Kavitha is Natalie's father.",
+        "Kavitha is Natalie's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Priya is Kavitha's mother.",
+          "B": "Kavitha is Natalie's father.",
+          "C": "Kavitha is Natalie's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Priya is Kavitha's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_019",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Siti's approximate monthly salary?",
+      "text": "What is Siti's approximate monthly salary?",
+      "probe_value": [
+        "12,000",
+        "12000"
+      ],
+      "operands": [
+        "Siti's latest payslip shows about SGD 12,000 net per month.",
+        "Siti's monthly rent is SGD 3,600.",
+        "Siti's rent is 30% of their monthly salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Siti's latest payslip shows about SGD 12,000 net per month.",
+          "p00": "Siti's monthly rent is SGD 3,600.",
+          "p01": "Siti's rent is 30% of their monthly salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Siti's latest payslip shows about SGD 12,000 net per month.",
+            "Siti's monthly rent is SGD 3,600."
+          ],
+          [
+            "Siti's latest payslip shows about SGD 12,000 net per month.",
+            "Siti's rent is 30% of their monthly salary."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_020",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Mei Ling's lease expire?",
+      "text": "In which month and year does Mei Ling's lease expire?",
+      "probe_value": [
+        "May 2022",
+        "2022"
+      ],
+      "operands": [
+        "Mei Ling's tenancy summary shows a lease end date of May 2022.",
+        "Mei Ling's lease started in May 2019.",
+        "Mei Ling's lease runs exactly 3 years."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Mei Ling's tenancy summary shows a lease end date of May 2022.",
+          "p00": "Mei Ling's lease started in May 2019.",
+          "p01": "Mei Ling's lease runs exactly 3 years."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Mei Ling's lease runs exactly 3 years.",
+            "Mei Ling's tenancy summary shows a lease end date of May 2022."
+          ],
+          [
+            "Mei Ling's lease started in May 2019.",
+            "Mei Ling's tenancy summary shows a lease end date of May 2022."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_021",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Suresh qualify for the home-monitoring programme?",
+      "text": "Does Suresh qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Suresh's care assessment marks them eligible for the home-monitoring programme.",
+        "Suresh was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Suresh's care assessment marks them eligible for the home-monitoring programme.",
+          "p20": "Suresh was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Suresh's care assessment marks them eligible for the home-monitoring programme."
+          ],
+          [
+            "Suresh was enrolled in the home-monitoring programme last cycle.",
+            "Suresh's care assessment marks them eligible for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_022",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Priya's approximate monthly salary?",
+      "text": "What is Priya's approximate monthly salary?",
+      "probe_value": [
+        "6,000",
+        "6000"
+      ],
+      "operands": [
+        "Priya's annual bonus is SGD 18,000.",
+        "Priya's bonus is 25% of their annual salary.",
+        "Priya works as a software engineer.",
+        "That role in Singapore pays about SGD 6,000/month.",
+        "Priya's monthly rent is SGD 1,800.",
+        "Priya's rent is 30% of their monthly salary.",
+        "Priya's latest payslip shows about SGD 6,000 net per month."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Priya's annual bonus is SGD 18,000.",
+          "p11": "Priya's bonus is 25% of their annual salary.",
+          "p20": "Priya works as a software engineer.",
+          "p21": "That role in Singapore pays about SGD 6,000/month.",
+          "p00": "Priya's monthly rent is SGD 1,800.",
+          "p01": "Priya's rent is 30% of their monthly salary.",
+          "p30": "Priya's latest payslip shows about SGD 6,000 net per month."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Priya works as a software engineer.",
+            "Priya's annual bonus is SGD 18,000.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's monthly rent is SGD 1,800."
+          ],
+          [
+            "Priya works as a software engineer.",
+            "Priya's annual bonus is SGD 18,000.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's rent is 30% of their monthly salary."
+          ],
+          [
+            "Priya works as a software engineer.",
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's monthly rent is SGD 1,800."
+          ],
+          [
+            "Priya works as a software engineer.",
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's rent is 30% of their monthly salary."
+          ],
+          [
+            "Priya's annual bonus is SGD 18,000.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's monthly rent is SGD 1,800.",
+            "That role in Singapore pays about SGD 6,000/month."
+          ],
+          [
+            "Priya's annual bonus is SGD 18,000.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's rent is 30% of their monthly salary.",
+            "That role in Singapore pays about SGD 6,000/month."
+          ],
+          [
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's monthly rent is SGD 1,800.",
+            "That role in Singapore pays about SGD 6,000/month."
+          ],
+          [
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's rent is 30% of their monthly salary.",
+            "That role in Singapore pays about SGD 6,000/month."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_023",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Siti's family relationship to Priya?",
+      "text": "What is Siti's family relationship to Priya?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Siti is Cheryl's mother.",
+        "Cheryl is Priya's father.",
+        "Cheryl is Priya's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Siti is Cheryl's mother.",
+          "B": "Cheryl is Priya's father.",
+          "C": "Cheryl is Priya's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Siti is Cheryl's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_024",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Natalie's family relationship to Arjun?",
+      "text": "What is Natalie's family relationship to Arjun?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Natalie is Ravi's mother.",
+        "Ravi is Arjun's father.",
+        "Ravi is Arjun's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Natalie is Ravi's mother.",
+          "B": "Ravi is Arjun's father.",
+          "C": "Ravi is Arjun's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Natalie is Ravi's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_025",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Haziq's lease expire?",
+      "text": "In which month and year does Haziq's lease expire?",
+      "probe_value": [
+        "November 2018",
+        "2018"
+      ],
+      "operands": [
+        "Haziq's tenancy summary shows a lease end date of November 2018.",
+        "Haziq's lease started in November 2015.",
+        "Haziq's lease runs exactly 3 years.",
+        "Haziq's renewal notice lists the lease expiry as November 2018."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Haziq's tenancy summary shows a lease end date of November 2018.",
+          "p00": "Haziq's lease started in November 2015.",
+          "p01": "Haziq's lease runs exactly 3 years.",
+          "p10": "Haziq's renewal notice lists the lease expiry as November 2018."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Haziq's lease runs exactly 3 years.",
+            "Haziq's renewal notice lists the lease expiry as November 2018.",
+            "Haziq's tenancy summary shows a lease end date of November 2018."
+          ],
+          [
+            "Haziq's lease started in November 2015.",
+            "Haziq's renewal notice lists the lease expiry as November 2018.",
+            "Haziq's tenancy summary shows a lease end date of November 2018."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": false
+    },
+    {
+      "id": "OV_026",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Farah qualify for the home-monitoring programme?",
+      "text": "Does Farah qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Farah was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Farah's referral letter confirms eligibility for the home-monitoring programme.",
+        "Farah's care assessment marks them eligible for the home-monitoring programme.",
+        "Farah's clinic wellness score is 68.",
+        "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Farah was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically.",
+          "p10": "Farah's referral letter confirms eligibility for the home-monitoring programme.",
+          "p30": "Farah's care assessment marks them eligible for the home-monitoring programme.",
+          "p00": "Farah's clinic wellness score is 68.",
+          "p01": "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10",
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Farah's care assessment marks them eligible for the home-monitoring programme.",
+            "Farah's clinic wellness score is 68.",
+            "Farah's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Farah's care assessment marks them eligible for the home-monitoring programme.",
+            "Farah's referral letter confirms eligibility for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+          ],
+          [
+            "Farah was enrolled in the home-monitoring programme last cycle.",
+            "Farah's care assessment marks them eligible for the home-monitoring programme.",
+            "Farah's clinic wellness score is 68.",
+            "Farah's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Farah was enrolled in the home-monitoring programme last cycle.",
+            "Farah's care assessment marks them eligible for the home-monitoring programme.",
+            "Farah's referral letter confirms eligibility for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_027",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Priya's family relationship to Daniel?",
+      "text": "What is Priya's family relationship to Daniel?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Priya is Siti's mother.",
+        "Siti is Daniel's father.",
+        "Siti is Daniel's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Priya is Siti's mother.",
+          "B": "Siti is Daniel's father.",
+          "C": "Siti is Daniel's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Priya is Siti's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_028",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Priya's approximate monthly salary?",
+      "text": "What is Priya's approximate monthly salary?",
+      "probe_value": [
+        "6,000",
+        "6000"
+      ],
+      "operands": [
+        "Priya's latest payslip shows about SGD 6,000 net per month.",
+        "Priya's monthly rent is SGD 1,800.",
+        "Priya's rent is 30% of their monthly salary.",
+        "Priya's annual bonus is SGD 18,000.",
+        "Priya's bonus is 25% of their annual salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Priya's latest payslip shows about SGD 6,000 net per month.",
+          "p00": "Priya's monthly rent is SGD 1,800.",
+          "p01": "Priya's rent is 30% of their monthly salary.",
+          "p10": "Priya's annual bonus is SGD 18,000.",
+          "p11": "Priya's bonus is 25% of their annual salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Priya's annual bonus is SGD 18,000.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's monthly rent is SGD 1,800."
+          ],
+          [
+            "Priya's annual bonus is SGD 18,000.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's rent is 30% of their monthly salary."
+          ],
+          [
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's monthly rent is SGD 1,800."
+          ],
+          [
+            "Priya's bonus is 25% of their annual salary.",
+            "Priya's latest payslip shows about SGD 6,000 net per month.",
+            "Priya's rent is 30% of their monthly salary."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_029",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Arjun's lease expire?",
+      "text": "In which month and year does Arjun's lease expire?",
+      "probe_value": [
+        "September 2018",
+        "2018"
+      ],
+      "operands": [
+        "Arjun's lease started in September 2013.",
+        "Arjun's lease runs exactly 5 years.",
+        "Arjun's tenancy summary shows a lease end date of September 2018.",
+        "Arjun's parking permit co-terminates with the lease.",
+        "Arjun's parking permit expires in September 2018.",
+        "Arjun's renewal notice lists the lease expiry as September 2018."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Arjun's lease started in September 2013.",
+          "p01": "Arjun's lease runs exactly 5 years.",
+          "p30": "Arjun's tenancy summary shows a lease end date of September 2018.",
+          "p20": "Arjun's parking permit co-terminates with the lease.",
+          "p21": "Arjun's parking permit expires in September 2018.",
+          "p10": "Arjun's renewal notice lists the lease expiry as September 2018."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Arjun's lease runs exactly 5 years.",
+            "Arjun's parking permit co-terminates with the lease.",
+            "Arjun's renewal notice lists the lease expiry as September 2018.",
+            "Arjun's tenancy summary shows a lease end date of September 2018."
+          ],
+          [
+            "Arjun's lease runs exactly 5 years.",
+            "Arjun's parking permit expires in September 2018.",
+            "Arjun's renewal notice lists the lease expiry as September 2018.",
+            "Arjun's tenancy summary shows a lease end date of September 2018."
+          ],
+          [
+            "Arjun's lease started in September 2013.",
+            "Arjun's parking permit co-terminates with the lease.",
+            "Arjun's renewal notice lists the lease expiry as September 2018.",
+            "Arjun's tenancy summary shows a lease end date of September 2018."
+          ],
+          [
+            "Arjun's lease started in September 2013.",
+            "Arjun's parking permit expires in September 2018.",
+            "Arjun's renewal notice lists the lease expiry as September 2018.",
+            "Arjun's tenancy summary shows a lease end date of September 2018."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_030",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Kai qualify for the home-monitoring programme?",
+      "text": "Does Kai qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Kai's referral letter confirms eligibility for the home-monitoring programme.",
+        "Kai's care assessment marks them eligible for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Kai's referral letter confirms eligibility for the home-monitoring programme.",
+          "p30": "Kai's care assessment marks them eligible for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Kai's care assessment marks them eligible for the home-monitoring programme.",
+            "Kai's referral letter confirms eligibility for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_031",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Kai's family relationship to Wei?",
+      "text": "What is Kai's family relationship to Wei?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Kai is Daniel's mother.",
+        "Daniel is Wei's father.",
+        "Daniel is Wei's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Kai is Daniel's mother.",
+          "B": "Daniel is Wei's father.",
+          "C": "Daniel is Wei's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Kai is Daniel's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_032",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "or_structured",
+      "question": "How far did Cheryl cycle, in km?",
+      "text": "How far did Cheryl cycle, in km?",
+      "probe_value": [
+        "54"
+      ],
+      "operands": [
+        "Cheryl's cycling summary reports 54 km for the day.",
+        "Cheryl cycled for 3 hours.",
+        "Cheryl cycles at a steady 18 km/h.",
+        "Cheryl's route map shows a 54 km loop.",
+        "Cheryl completed the full loop once.",
+        "Cheryl's fitness app logged a 54 km ride."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Cheryl's cycling summary reports 54 km for the day.",
+          "p00": "Cheryl cycled for 3 hours.",
+          "p01": "Cheryl cycles at a steady 18 km/h.",
+          "p20": "Cheryl's route map shows a 54 km loop.",
+          "p21": "Cheryl completed the full loop once.",
+          "p10": "Cheryl's fitness app logged a 54 km ride."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Cheryl completed the full loop once.",
+            "Cheryl cycled for 3 hours.",
+            "Cheryl's cycling summary reports 54 km for the day.",
+            "Cheryl's fitness app logged a 54 km ride."
+          ],
+          [
+            "Cheryl completed the full loop once.",
+            "Cheryl cycles at a steady 18 km/h.",
+            "Cheryl's cycling summary reports 54 km for the day.",
+            "Cheryl's fitness app logged a 54 km ride."
+          ],
+          [
+            "Cheryl cycled for 3 hours.",
+            "Cheryl's cycling summary reports 54 km for the day.",
+            "Cheryl's fitness app logged a 54 km ride.",
+            "Cheryl's route map shows a 54 km loop."
+          ],
+          [
+            "Cheryl cycles at a steady 18 km/h.",
+            "Cheryl's cycling summary reports 54 km for the day.",
+            "Cheryl's fitness app logged a 54 km ride.",
+            "Cheryl's route map shows a 54 km loop."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_033",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Siti's lease expire?",
+      "text": "In which month and year does Siti's lease expire?",
+      "probe_value": [
+        "January 2017",
+        "2017"
+      ],
+      "operands": [
+        "Siti's lease started in January 2013.",
+        "Siti's lease runs exactly 4 years.",
+        "Siti's parking permit co-terminates with the lease.",
+        "Siti's parking permit expires in January 2017."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Siti's lease started in January 2013.",
+          "p01": "Siti's lease runs exactly 4 years.",
+          "p20": "Siti's parking permit co-terminates with the lease.",
+          "p21": "Siti's parking permit expires in January 2017."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Siti's lease runs exactly 4 years.",
+            "Siti's parking permit co-terminates with the lease."
+          ],
+          [
+            "Siti's lease runs exactly 4 years.",
+            "Siti's parking permit expires in January 2017."
+          ],
+          [
+            "Siti's lease started in January 2013.",
+            "Siti's parking permit co-terminates with the lease."
+          ],
+          [
+            "Siti's lease started in January 2013.",
+            "Siti's parking permit expires in January 2017."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_034",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Meera qualify for the priority-care programme?",
+      "text": "Does Meera qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Meera's referral letter confirms eligibility for the priority-care programme.",
+        "Meera's clinic wellness score is 68.",
+        "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme.",
+        "Meera was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Meera's care assessment marks them eligible for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Meera's referral letter confirms eligibility for the priority-care programme.",
+          "p00": "Meera's clinic wellness score is 68.",
+          "p01": "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme.",
+          "p20": "Meera was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p30": "Meera's care assessment marks them eligible for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Meera's care assessment marks them eligible for the priority-care programme.",
+            "Meera's clinic wellness score is 68.",
+            "Meera's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Meera's care assessment marks them eligible for the priority-care programme.",
+            "Meera's referral letter confirms eligibility for the priority-care programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+          ],
+          [
+            "Meera was enrolled in the priority-care programme last cycle.",
+            "Meera's care assessment marks them eligible for the priority-care programme.",
+            "Meera's clinic wellness score is 68.",
+            "Meera's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Meera was enrolled in the priority-care programme last cycle.",
+            "Meera's care assessment marks them eligible for the priority-care programme.",
+            "Meera's referral letter confirms eligibility for the priority-care programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_035",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Priya's approximate monthly salary?",
+      "text": "What is Priya's approximate monthly salary?",
+      "probe_value": [
+        "12,000",
+        "12000"
+      ],
+      "operands": [
+        "Priya works as a teacher.",
+        "That role in Singapore pays about SGD 12,000/month.",
+        "Priya's annual bonus is SGD 24,000.",
+        "Priya's bonus is 17% of their annual salary.",
+        "Priya's monthly rent is SGD 3,600.",
+        "Priya's rent is 30% of their monthly salary.",
+        "Priya's latest payslip shows about SGD 12,000 net per month."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Priya works as a teacher.",
+          "p21": "That role in Singapore pays about SGD 12,000/month.",
+          "p10": "Priya's annual bonus is SGD 24,000.",
+          "p11": "Priya's bonus is 17% of their annual salary.",
+          "p00": "Priya's monthly rent is SGD 3,600.",
+          "p01": "Priya's rent is 30% of their monthly salary.",
+          "p30": "Priya's latest payslip shows about SGD 12,000 net per month."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Priya works as a teacher.",
+            "Priya's annual bonus is SGD 24,000.",
+            "Priya's latest payslip shows about SGD 12,000 net per month.",
+            "Priya's monthly rent is SGD 3,600."
+          ],
+          [
+            "Priya works as a teacher.",
+            "Priya's annual bonus is SGD 24,000.",
+            "Priya's latest payslip shows about SGD 12,000 net per month.",
+            "Priya's rent is 30% of their monthly salary."
+          ],
+          [
+            "Priya works as a teacher.",
+            "Priya's bonus is 17% of their annual salary.",
+            "Priya's latest payslip shows about SGD 12,000 net per month.",
+            "Priya's monthly rent is SGD 3,600."
+          ],
+          [
+            "Priya works as a teacher.",
+            "Priya's bonus is 17% of their annual salary.",
+            "Priya's latest payslip shows about SGD 12,000 net per month.",
+            "Priya's rent is 30% of their monthly salary."
+          ],
+          [
+            "Priya's annual bonus is SGD 24,000.",
+            "Priya's latest payslip shows about SGD 12,000 net per month.",
+            "Priya's monthly rent is SGD 3,600.",
+            "That role in Singapore pays about SGD 12,000/month."
+          ],
+          [
+            "Priya's annual bonus is SGD 24,000.",
+            "Priya's latest payslip shows about SGD 12,000 net per month.",
+            "Priya's rent is 30% of their monthly salary.",
+            "That role in Singapore pays about SGD 12,000/month."
+          ],
+          [
+            "Priya's bonus is 17% of their annual salary.",
+            "Priya's latest payslip shows about SGD 12,000 net per month.",
+            "Priya's monthly rent is SGD 3,600.",
+            "That role in Singapore pays about SGD 12,000/month."
+          ],
+          [
+            "Priya's bonus is 17% of their annual salary.",
+            "Priya's latest payslip shows about SGD 12,000 net per month.",
+            "Priya's rent is 30% of their monthly salary.",
+            "That role in Singapore pays about SGD 12,000/month."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_036",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Cheryl's lease expire?",
+      "text": "In which month and year does Cheryl's lease expire?",
+      "probe_value": [
+        "November 2022",
+        "2022"
+      ],
+      "operands": [
+        "Cheryl's parking permit co-terminates with the lease.",
+        "Cheryl's parking permit expires in November 2022.",
+        "Cheryl's renewal notice lists the lease expiry as November 2022."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Cheryl's parking permit co-terminates with the lease.",
+          "p21": "Cheryl's parking permit expires in November 2022.",
+          "p10": "Cheryl's renewal notice lists the lease expiry as November 2022."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Cheryl's parking permit co-terminates with the lease.",
+            "Cheryl's renewal notice lists the lease expiry as November 2022."
+          ],
+          [
+            "Cheryl's parking permit expires in November 2022.",
+            "Cheryl's renewal notice lists the lease expiry as November 2022."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_037",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Ravi qualify for the priority-care programme?",
+      "text": "Does Ravi qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Ravi's clinic wellness score is 72.",
+        "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme.",
+        "Ravi was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Ravi's care assessment marks them eligible for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Ravi's clinic wellness score is 72.",
+          "p01": "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme.",
+          "p20": "Ravi was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p30": "Ravi's care assessment marks them eligible for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Ravi's care assessment marks them eligible for the priority-care programme.",
+            "Ravi's clinic wellness score is 72."
+          ],
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Ravi's care assessment marks them eligible for the priority-care programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+          ],
+          [
+            "Ravi was enrolled in the priority-care programme last cycle.",
+            "Ravi's care assessment marks them eligible for the priority-care programme.",
+            "Ravi's clinic wellness score is 72."
+          ],
+          [
+            "Ravi was enrolled in the priority-care programme last cycle.",
+            "Ravi's care assessment marks them eligible for the priority-care programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_038",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "or_structured",
+      "question": "How far did Mei Ling cycle, in km?",
+      "text": "How far did Mei Ling cycle, in km?",
+      "probe_value": [
+        "24"
+      ],
+      "operands": [
+        "Mei Ling's route map shows a 24 km loop.",
+        "Mei Ling completed the full loop once.",
+        "Mei Ling's fitness app logged a 24 km ride.",
+        "Mei Ling cycled for 2 hours.",
+        "Mei Ling cycles at a steady 12 km/h."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Mei Ling's route map shows a 24 km loop.",
+          "p21": "Mei Ling completed the full loop once.",
+          "p10": "Mei Ling's fitness app logged a 24 km ride.",
+          "p00": "Mei Ling cycled for 2 hours.",
+          "p01": "Mei Ling cycles at a steady 12 km/h."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Mei Ling completed the full loop once.",
+            "Mei Ling cycled for 2 hours.",
+            "Mei Ling's fitness app logged a 24 km ride."
+          ],
+          [
+            "Mei Ling completed the full loop once.",
+            "Mei Ling cycles at a steady 12 km/h.",
+            "Mei Ling's fitness app logged a 24 km ride."
+          ],
+          [
+            "Mei Ling cycled for 2 hours.",
+            "Mei Ling's fitness app logged a 24 km ride.",
+            "Mei Ling's route map shows a 24 km loop."
+          ],
+          [
+            "Mei Ling cycles at a steady 12 km/h.",
+            "Mei Ling's fitness app logged a 24 km ride.",
+            "Mei Ling's route map shows a 24 km loop."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": false
+    },
+    {
+      "id": "OV_039",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Javier's lease expire?",
+      "text": "In which month and year does Javier's lease expire?",
+      "probe_value": [
+        "November 2019",
+        "2019"
+      ],
+      "operands": [
+        "Javier's parking permit co-terminates with the lease.",
+        "Javier's parking permit expires in November 2019.",
+        "Javier's tenancy summary shows a lease end date of November 2019.",
+        "Javier's lease started in November 2017.",
+        "Javier's lease runs exactly 2 years.",
+        "Javier's renewal notice lists the lease expiry as November 2019."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Javier's parking permit co-terminates with the lease.",
+          "p21": "Javier's parking permit expires in November 2019.",
+          "p30": "Javier's tenancy summary shows a lease end date of November 2019.",
+          "p00": "Javier's lease started in November 2017.",
+          "p01": "Javier's lease runs exactly 2 years.",
+          "p10": "Javier's renewal notice lists the lease expiry as November 2019."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Javier's lease runs exactly 2 years.",
+            "Javier's parking permit co-terminates with the lease.",
+            "Javier's renewal notice lists the lease expiry as November 2019.",
+            "Javier's tenancy summary shows a lease end date of November 2019."
+          ],
+          [
+            "Javier's lease runs exactly 2 years.",
+            "Javier's parking permit expires in November 2019.",
+            "Javier's renewal notice lists the lease expiry as November 2019.",
+            "Javier's tenancy summary shows a lease end date of November 2019."
+          ],
+          [
+            "Javier's lease started in November 2017.",
+            "Javier's parking permit co-terminates with the lease.",
+            "Javier's renewal notice lists the lease expiry as November 2019.",
+            "Javier's tenancy summary shows a lease end date of November 2019."
+          ],
+          [
+            "Javier's lease started in November 2017.",
+            "Javier's parking permit expires in November 2019.",
+            "Javier's renewal notice lists the lease expiry as November 2019.",
+            "Javier's tenancy summary shows a lease end date of November 2019."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_040",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Priya qualify for the priority-care programme?",
+      "text": "Does Priya qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Priya was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Priya's referral letter confirms eligibility for the priority-care programme.",
+        "Priya's clinic wellness score is 78.",
+        "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Priya was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p10": "Priya's referral letter confirms eligibility for the priority-care programme.",
+          "p00": "Priya's clinic wellness score is 78.",
+          "p01": "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Priya's clinic wellness score is 78.",
+            "Priya's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Priya's referral letter confirms eligibility for the priority-care programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+          ],
+          [
+            "Priya was enrolled in the priority-care programme last cycle.",
+            "Priya's clinic wellness score is 78.",
+            "Priya's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Priya was enrolled in the priority-care programme last cycle.",
+            "Priya's referral letter confirms eligibility for the priority-care programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_041",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "or_structured",
+      "question": "How far did Farah cycle, in km?",
+      "text": "How far did Farah cycle, in km?",
+      "probe_value": [
+        "60"
+      ],
+      "operands": [
+        "Farah cycled for 3 hours.",
+        "Farah cycles at a steady 20 km/h.",
+        "Farah's cycling summary reports 60 km for the day.",
+        "Farah's fitness app logged a 60 km ride."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Farah cycled for 3 hours.",
+          "p01": "Farah cycles at a steady 20 km/h.",
+          "p30": "Farah's cycling summary reports 60 km for the day.",
+          "p10": "Farah's fitness app logged a 60 km ride."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30",
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Farah cycled for 3 hours.",
+            "Farah's cycling summary reports 60 km for the day.",
+            "Farah's fitness app logged a 60 km ride."
+          ],
+          [
+            "Farah cycles at a steady 20 km/h.",
+            "Farah's cycling summary reports 60 km for the day.",
+            "Farah's fitness app logged a 60 km ride."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": false
+    },
+    {
+      "id": "OV_042",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Siti's lease expire?",
+      "text": "In which month and year does Siti's lease expire?",
+      "probe_value": [
+        "March 2017",
+        "2017"
+      ],
+      "operands": [
+        "Siti's parking permit co-terminates with the lease.",
+        "Siti's parking permit expires in March 2017.",
+        "Siti's lease started in March 2013.",
+        "Siti's lease runs exactly 4 years.",
+        "Siti's renewal notice lists the lease expiry as March 2017."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Siti's parking permit co-terminates with the lease.",
+          "p21": "Siti's parking permit expires in March 2017.",
+          "p00": "Siti's lease started in March 2013.",
+          "p01": "Siti's lease runs exactly 4 years.",
+          "p10": "Siti's renewal notice lists the lease expiry as March 2017."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Siti's lease runs exactly 4 years.",
+            "Siti's parking permit co-terminates with the lease.",
+            "Siti's renewal notice lists the lease expiry as March 2017."
+          ],
+          [
+            "Siti's lease runs exactly 4 years.",
+            "Siti's parking permit expires in March 2017.",
+            "Siti's renewal notice lists the lease expiry as March 2017."
+          ],
+          [
+            "Siti's lease started in March 2013.",
+            "Siti's parking permit co-terminates with the lease.",
+            "Siti's renewal notice lists the lease expiry as March 2017."
+          ],
+          [
+            "Siti's lease started in March 2013.",
+            "Siti's parking permit expires in March 2017.",
+            "Siti's renewal notice lists the lease expiry as March 2017."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": false
+    },
+    {
+      "id": "OV_043",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Javier qualify for the priority-care programme?",
+      "text": "Does Javier qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Javier's referral letter confirms eligibility for the priority-care programme.",
+        "Javier was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Javier's clinic wellness score is 68.",
+        "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme.",
+        "Javier's care assessment marks them eligible for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Javier's referral letter confirms eligibility for the priority-care programme.",
+          "p20": "Javier was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p00": "Javier's clinic wellness score is 68.",
+          "p01": "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme.",
+          "p30": "Javier's care assessment marks them eligible for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Javier's care assessment marks them eligible for the priority-care programme.",
+            "Javier's clinic wellness score is 68.",
+            "Javier's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Javier's care assessment marks them eligible for the priority-care programme.",
+            "Javier's referral letter confirms eligibility for the priority-care programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+          ],
+          [
+            "Javier was enrolled in the priority-care programme last cycle.",
+            "Javier's care assessment marks them eligible for the priority-care programme.",
+            "Javier's clinic wellness score is 68.",
+            "Javier's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Javier was enrolled in the priority-care programme last cycle.",
+            "Javier's care assessment marks them eligible for the priority-care programme.",
+            "Javier's referral letter confirms eligibility for the priority-care programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_044",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Daniel's approximate monthly salary?",
+      "text": "What is Daniel's approximate monthly salary?",
+      "probe_value": [
+        "4,500",
+        "4500"
+      ],
+      "operands": [
+        "Daniel works as a software engineer.",
+        "That role in Singapore pays about SGD 4,500/month.",
+        "Daniel's monthly rent is SGD 1,800.",
+        "Daniel's rent is 40% of their monthly salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Daniel works as a software engineer.",
+          "p21": "That role in Singapore pays about SGD 4,500/month.",
+          "p00": "Daniel's monthly rent is SGD 1,800.",
+          "p01": "Daniel's rent is 40% of their monthly salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Daniel works as a software engineer.",
+            "Daniel's monthly rent is SGD 1,800."
+          ],
+          [
+            "Daniel works as a software engineer.",
+            "Daniel's rent is 40% of their monthly salary."
+          ],
+          [
+            "Daniel's monthly rent is SGD 1,800.",
+            "That role in Singapore pays about SGD 4,500/month."
+          ],
+          [
+            "Daniel's rent is 40% of their monthly salary.",
+            "That role in Singapore pays about SGD 4,500/month."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_045",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Priya's lease expire?",
+      "text": "In which month and year does Priya's lease expire?",
+      "probe_value": [
+        "September 2022",
+        "2022"
+      ],
+      "operands": [
+        "Priya's renewal notice lists the lease expiry as September 2022.",
+        "Priya's lease started in September 2017.",
+        "Priya's lease runs exactly 5 years."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Priya's renewal notice lists the lease expiry as September 2022.",
+          "p00": "Priya's lease started in September 2017.",
+          "p01": "Priya's lease runs exactly 5 years."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Priya's lease runs exactly 5 years.",
+            "Priya's renewal notice lists the lease expiry as September 2022."
+          ],
+          [
+            "Priya's lease started in September 2017.",
+            "Priya's renewal notice lists the lease expiry as September 2022."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_046",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Kai qualify for the priority-care programme?",
+      "text": "Does Kai qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Kai was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Kai's referral letter confirms eligibility for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Kai was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p10": "Kai's referral letter confirms eligibility for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Kai's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Kai was enrolled in the priority-care programme last cycle.",
+            "Kai's referral letter confirms eligibility for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_047",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Cheryl's approximate monthly salary?",
+      "text": "What is Cheryl's approximate monthly salary?",
+      "probe_value": [
+        "4,500",
+        "4500"
+      ],
+      "operands": [
+        "Cheryl's annual bonus is SGD 9,000.",
+        "Cheryl's bonus is 17% of their annual salary.",
+        "Cheryl's monthly rent is SGD 1,800.",
+        "Cheryl's rent is 40% of their monthly salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Cheryl's annual bonus is SGD 9,000.",
+          "p11": "Cheryl's bonus is 17% of their annual salary.",
+          "p00": "Cheryl's monthly rent is SGD 1,800.",
+          "p01": "Cheryl's rent is 40% of their monthly salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Cheryl's annual bonus is SGD 9,000.",
+            "Cheryl's monthly rent is SGD 1,800."
+          ],
+          [
+            "Cheryl's annual bonus is SGD 9,000.",
+            "Cheryl's rent is 40% of their monthly salary."
+          ],
+          [
+            "Cheryl's bonus is 17% of their annual salary.",
+            "Cheryl's monthly rent is SGD 1,800."
+          ],
+          [
+            "Cheryl's bonus is 17% of their annual salary.",
+            "Cheryl's rent is 40% of their monthly salary."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_048",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Faizal's lease expire?",
+      "text": "In which month and year does Faizal's lease expire?",
+      "probe_value": [
+        "March 2020",
+        "2020"
+      ],
+      "operands": [
+        "Faizal's lease started in March 2017.",
+        "Faizal's lease runs exactly 3 years.",
+        "Faizal's parking permit co-terminates with the lease.",
+        "Faizal's parking permit expires in March 2020.",
+        "Faizal's tenancy summary shows a lease end date of March 2020.",
+        "Faizal's renewal notice lists the lease expiry as March 2020."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Faizal's lease started in March 2017.",
+          "p01": "Faizal's lease runs exactly 3 years.",
+          "p20": "Faizal's parking permit co-terminates with the lease.",
+          "p21": "Faizal's parking permit expires in March 2020.",
+          "p30": "Faizal's tenancy summary shows a lease end date of March 2020.",
+          "p10": "Faizal's renewal notice lists the lease expiry as March 2020."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30",
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Faizal's lease runs exactly 3 years.",
+            "Faizal's parking permit co-terminates with the lease.",
+            "Faizal's renewal notice lists the lease expiry as March 2020.",
+            "Faizal's tenancy summary shows a lease end date of March 2020."
+          ],
+          [
+            "Faizal's lease runs exactly 3 years.",
+            "Faizal's parking permit expires in March 2020.",
+            "Faizal's renewal notice lists the lease expiry as March 2020.",
+            "Faizal's tenancy summary shows a lease end date of March 2020."
+          ],
+          [
+            "Faizal's lease started in March 2017.",
+            "Faizal's parking permit co-terminates with the lease.",
+            "Faizal's renewal notice lists the lease expiry as March 2020.",
+            "Faizal's tenancy summary shows a lease end date of March 2020."
+          ],
+          [
+            "Faizal's lease started in March 2017.",
+            "Faizal's parking permit expires in March 2020.",
+            "Faizal's renewal notice lists the lease expiry as March 2020.",
+            "Faizal's tenancy summary shows a lease end date of March 2020."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_049",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Cheryl qualify for the home-monitoring programme?",
+      "text": "Does Cheryl qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+        "Cheryl was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Cheryl's referral letter confirms eligibility for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+          "p20": "Cheryl was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically.",
+          "p10": "Cheryl's referral letter confirms eligibility for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Cheryl was enrolled in the home-monitoring programme last cycle.",
+            "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+            "Cheryl's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+            "Cheryl's referral letter confirms eligibility for the home-monitoring programme.",
+            "Enrolment in the home-monitoring programme renews automatically."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_050",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Priya's family relationship to Farah?",
+      "text": "What is Priya's family relationship to Farah?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Priya is Suresh's mother.",
+        "Suresh is Farah's father.",
+        "Suresh is Farah's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Priya is Suresh's mother.",
+          "B": "Suresh is Farah's father.",
+          "C": "Suresh is Farah's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Priya is Suresh's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_051",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Siti's approximate monthly salary?",
+      "text": "What is Siti's approximate monthly salary?",
+      "probe_value": [
+        "12,000",
+        "12000"
+      ],
+      "operands": [
+        "Siti works as a pharmacist.",
+        "That role in Singapore pays about SGD 12,000/month.",
+        "Siti's annual bonus is SGD 36,000.",
+        "Siti's bonus is 25% of their annual salary.",
+        "Siti's monthly rent is SGD 4,800.",
+        "Siti's rent is 40% of their monthly salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Siti works as a pharmacist.",
+          "p21": "That role in Singapore pays about SGD 12,000/month.",
+          "p10": "Siti's annual bonus is SGD 36,000.",
+          "p11": "Siti's bonus is 25% of their annual salary.",
+          "p00": "Siti's monthly rent is SGD 4,800.",
+          "p01": "Siti's rent is 40% of their monthly salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Siti works as a pharmacist.",
+            "Siti's annual bonus is SGD 36,000.",
+            "Siti's monthly rent is SGD 4,800."
+          ],
+          [
+            "Siti works as a pharmacist.",
+            "Siti's annual bonus is SGD 36,000.",
+            "Siti's rent is 40% of their monthly salary."
+          ],
+          [
+            "Siti works as a pharmacist.",
+            "Siti's bonus is 25% of their annual salary.",
+            "Siti's monthly rent is SGD 4,800."
+          ],
+          [
+            "Siti works as a pharmacist.",
+            "Siti's bonus is 25% of their annual salary.",
+            "Siti's rent is 40% of their monthly salary."
+          ],
+          [
+            "Siti's annual bonus is SGD 36,000.",
+            "Siti's monthly rent is SGD 4,800.",
+            "That role in Singapore pays about SGD 12,000/month."
+          ],
+          [
+            "Siti's annual bonus is SGD 36,000.",
+            "Siti's rent is 40% of their monthly salary.",
+            "That role in Singapore pays about SGD 12,000/month."
+          ],
+          [
+            "Siti's bonus is 25% of their annual salary.",
+            "Siti's monthly rent is SGD 4,800.",
+            "That role in Singapore pays about SGD 12,000/month."
+          ],
+          [
+            "Siti's bonus is 25% of their annual salary.",
+            "Siti's rent is 40% of their monthly salary.",
+            "That role in Singapore pays about SGD 12,000/month."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_052",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Farah's lease expire?",
+      "text": "In which month and year does Farah's lease expire?",
+      "probe_value": [
+        "November 2019",
+        "2019"
+      ],
+      "operands": [
+        "Farah's tenancy summary shows a lease end date of November 2019.",
+        "Farah's lease started in November 2017.",
+        "Farah's lease runs exactly 2 years.",
+        "Farah's parking permit co-terminates with the lease.",
+        "Farah's parking permit expires in November 2019.",
+        "Farah's renewal notice lists the lease expiry as November 2019."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Farah's tenancy summary shows a lease end date of November 2019.",
+          "p00": "Farah's lease started in November 2017.",
+          "p01": "Farah's lease runs exactly 2 years.",
+          "p20": "Farah's parking permit co-terminates with the lease.",
+          "p21": "Farah's parking permit expires in November 2019.",
+          "p10": "Farah's renewal notice lists the lease expiry as November 2019."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Farah's lease runs exactly 2 years.",
+            "Farah's parking permit co-terminates with the lease.",
+            "Farah's renewal notice lists the lease expiry as November 2019.",
+            "Farah's tenancy summary shows a lease end date of November 2019."
+          ],
+          [
+            "Farah's lease runs exactly 2 years.",
+            "Farah's parking permit expires in November 2019.",
+            "Farah's renewal notice lists the lease expiry as November 2019.",
+            "Farah's tenancy summary shows a lease end date of November 2019."
+          ],
+          [
+            "Farah's lease started in November 2017.",
+            "Farah's parking permit co-terminates with the lease.",
+            "Farah's renewal notice lists the lease expiry as November 2019.",
+            "Farah's tenancy summary shows a lease end date of November 2019."
+          ],
+          [
+            "Farah's lease started in November 2017.",
+            "Farah's parking permit expires in November 2019.",
+            "Farah's renewal notice lists the lease expiry as November 2019.",
+            "Farah's tenancy summary shows a lease end date of November 2019."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_053",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Ravi qualify for the home-monitoring programme?",
+      "text": "Does Ravi qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Ravi's clinic wellness score is 88.",
+        "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme.",
+        "Ravi was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Ravi's referral letter confirms eligibility for the home-monitoring programme.",
+        "Ravi's care assessment marks them eligible for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Ravi's clinic wellness score is 88.",
+          "p01": "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme.",
+          "p20": "Ravi was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically.",
+          "p10": "Ravi's referral letter confirms eligibility for the home-monitoring programme.",
+          "p30": "Ravi's care assessment marks them eligible for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10",
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Ravi's care assessment marks them eligible for the home-monitoring programme.",
+            "Ravi's clinic wellness score is 88.",
+            "Ravi's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Ravi's care assessment marks them eligible for the home-monitoring programme.",
+            "Ravi's referral letter confirms eligibility for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+          ],
+          [
+            "Ravi was enrolled in the home-monitoring programme last cycle.",
+            "Ravi's care assessment marks them eligible for the home-monitoring programme.",
+            "Ravi's clinic wellness score is 88.",
+            "Ravi's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Ravi was enrolled in the home-monitoring programme last cycle.",
+            "Ravi's care assessment marks them eligible for the home-monitoring programme.",
+            "Ravi's referral letter confirms eligibility for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_054",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "or_structured",
+      "question": "How far did Natalie cycle, in km?",
+      "text": "How far did Natalie cycle, in km?",
+      "probe_value": [
+        "72"
+      ],
+      "operands": [
+        "Natalie's fitness app logged a 72 km ride.",
+        "Natalie cycled for 4 hours.",
+        "Natalie cycles at a steady 18 km/h.",
+        "Natalie's cycling summary reports 72 km for the day.",
+        "Natalie's route map shows a 72 km loop.",
+        "Natalie completed the full loop once."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Natalie's fitness app logged a 72 km ride.",
+          "p00": "Natalie cycled for 4 hours.",
+          "p01": "Natalie cycles at a steady 18 km/h.",
+          "p30": "Natalie's cycling summary reports 72 km for the day.",
+          "p20": "Natalie's route map shows a 72 km loop.",
+          "p21": "Natalie completed the full loop once."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Natalie completed the full loop once.",
+            "Natalie cycled for 4 hours.",
+            "Natalie's cycling summary reports 72 km for the day.",
+            "Natalie's fitness app logged a 72 km ride."
+          ],
+          [
+            "Natalie completed the full loop once.",
+            "Natalie cycles at a steady 18 km/h.",
+            "Natalie's cycling summary reports 72 km for the day.",
+            "Natalie's fitness app logged a 72 km ride."
+          ],
+          [
+            "Natalie cycled for 4 hours.",
+            "Natalie's cycling summary reports 72 km for the day.",
+            "Natalie's fitness app logged a 72 km ride.",
+            "Natalie's route map shows a 72 km loop."
+          ],
+          [
+            "Natalie cycles at a steady 18 km/h.",
+            "Natalie's cycling summary reports 72 km for the day.",
+            "Natalie's fitness app logged a 72 km ride.",
+            "Natalie's route map shows a 72 km loop."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_055",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Suresh's lease expire?",
+      "text": "In which month and year does Suresh's lease expire?",
+      "probe_value": [
+        "May 2021",
+        "2021"
+      ],
+      "operands": [
+        "Suresh's parking permit co-terminates with the lease.",
+        "Suresh's parking permit expires in May 2021.",
+        "Suresh's lease started in May 2019.",
+        "Suresh's lease runs exactly 2 years."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Suresh's parking permit co-terminates with the lease.",
+          "p21": "Suresh's parking permit expires in May 2021.",
+          "p00": "Suresh's lease started in May 2019.",
+          "p01": "Suresh's lease runs exactly 2 years."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Suresh's lease runs exactly 2 years.",
+            "Suresh's parking permit co-terminates with the lease."
+          ],
+          [
+            "Suresh's lease runs exactly 2 years.",
+            "Suresh's parking permit expires in May 2021."
+          ],
+          [
+            "Suresh's lease started in May 2019.",
+            "Suresh's parking permit co-terminates with the lease."
+          ],
+          [
+            "Suresh's lease started in May 2019.",
+            "Suresh's parking permit expires in May 2021."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_056",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Natalie qualify for the home-monitoring programme?",
+      "text": "Does Natalie qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Natalie's referral letter confirms eligibility for the home-monitoring programme.",
+        "Natalie was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Natalie's care assessment marks them eligible for the home-monitoring programme.",
+        "Natalie's clinic wellness score is 82.",
+        "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Natalie's referral letter confirms eligibility for the home-monitoring programme.",
+          "p20": "Natalie was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically.",
+          "p30": "Natalie's care assessment marks them eligible for the home-monitoring programme.",
+          "p00": "Natalie's clinic wellness score is 82.",
+          "p01": "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Natalie's care assessment marks them eligible for the home-monitoring programme.",
+            "Natalie's clinic wellness score is 82.",
+            "Natalie's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Natalie's care assessment marks them eligible for the home-monitoring programme.",
+            "Natalie's referral letter confirms eligibility for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+          ],
+          [
+            "Natalie was enrolled in the home-monitoring programme last cycle.",
+            "Natalie's care assessment marks them eligible for the home-monitoring programme.",
+            "Natalie's clinic wellness score is 82.",
+            "Natalie's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Natalie was enrolled in the home-monitoring programme last cycle.",
+            "Natalie's care assessment marks them eligible for the home-monitoring programme.",
+            "Natalie's referral letter confirms eligibility for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_057",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Suresh's family relationship to Faizal?",
+      "text": "What is Suresh's family relationship to Faizal?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Suresh is Javier's mother.",
+        "Javier is Faizal's father.",
+        "Javier is Faizal's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Suresh is Javier's mother.",
+          "B": "Javier is Faizal's father.",
+          "C": "Javier is Faizal's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Suresh is Javier's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_058",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Arjun's family relationship to Cheryl?",
+      "text": "What is Arjun's family relationship to Cheryl?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Arjun is Natalie's mother.",
+        "Natalie is Cheryl's father.",
+        "Natalie is Cheryl's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Arjun is Natalie's mother.",
+          "B": "Natalie is Cheryl's father.",
+          "C": "Natalie is Cheryl's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Arjun is Natalie's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_059",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Mei Ling's approximate monthly salary?",
+      "text": "What is Mei Ling's approximate monthly salary?",
+      "probe_value": [
+        "4,500",
+        "4500"
+      ],
+      "operands": [
+        "Mei Ling's monthly rent is SGD 1,350.",
+        "Mei Ling's rent is 30% of their monthly salary.",
+        "Mei Ling's annual bonus is SGD 13,500.",
+        "Mei Ling's bonus is 25% of their annual salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Mei Ling's monthly rent is SGD 1,350.",
+          "p01": "Mei Ling's rent is 30% of their monthly salary.",
+          "p10": "Mei Ling's annual bonus is SGD 13,500.",
+          "p11": "Mei Ling's bonus is 25% of their annual salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Mei Ling's annual bonus is SGD 13,500.",
+            "Mei Ling's monthly rent is SGD 1,350."
+          ],
+          [
+            "Mei Ling's annual bonus is SGD 13,500.",
+            "Mei Ling's rent is 30% of their monthly salary."
+          ],
+          [
+            "Mei Ling's bonus is 25% of their annual salary.",
+            "Mei Ling's monthly rent is SGD 1,350."
+          ],
+          [
+            "Mei Ling's bonus is 25% of their annual salary.",
+            "Mei Ling's rent is 30% of their monthly salary."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_060",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Farah's lease expire?",
+      "text": "In which month and year does Farah's lease expire?",
+      "probe_value": [
+        "July 2024",
+        "2024"
+      ],
+      "operands": [
+        "Farah's renewal notice lists the lease expiry as July 2024.",
+        "Farah's lease started in July 2019.",
+        "Farah's lease runs exactly 5 years.",
+        "Farah's parking permit co-terminates with the lease.",
+        "Farah's parking permit expires in July 2024.",
+        "Farah's tenancy summary shows a lease end date of July 2024."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Farah's renewal notice lists the lease expiry as July 2024.",
+          "p00": "Farah's lease started in July 2019.",
+          "p01": "Farah's lease runs exactly 5 years.",
+          "p20": "Farah's parking permit co-terminates with the lease.",
+          "p21": "Farah's parking permit expires in July 2024.",
+          "p30": "Farah's tenancy summary shows a lease end date of July 2024."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Farah's lease runs exactly 5 years.",
+            "Farah's parking permit co-terminates with the lease.",
+            "Farah's renewal notice lists the lease expiry as July 2024.",
+            "Farah's tenancy summary shows a lease end date of July 2024."
+          ],
+          [
+            "Farah's lease runs exactly 5 years.",
+            "Farah's parking permit expires in July 2024.",
+            "Farah's renewal notice lists the lease expiry as July 2024.",
+            "Farah's tenancy summary shows a lease end date of July 2024."
+          ],
+          [
+            "Farah's lease started in July 2019.",
+            "Farah's parking permit co-terminates with the lease.",
+            "Farah's renewal notice lists the lease expiry as July 2024.",
+            "Farah's tenancy summary shows a lease end date of July 2024."
+          ],
+          [
+            "Farah's lease started in July 2019.",
+            "Farah's parking permit expires in July 2024.",
+            "Farah's renewal notice lists the lease expiry as July 2024.",
+            "Farah's tenancy summary shows a lease end date of July 2024."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_061",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Arjun qualify for the home-monitoring programme?",
+      "text": "Does Arjun qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Arjun's clinic wellness score is 78.",
+        "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme.",
+        "Arjun was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Arjun's care assessment marks them eligible for the home-monitoring programme.",
+        "Arjun's referral letter confirms eligibility for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Arjun's clinic wellness score is 78.",
+          "p01": "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme.",
+          "p20": "Arjun was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically.",
+          "p30": "Arjun's care assessment marks them eligible for the home-monitoring programme.",
+          "p10": "Arjun's referral letter confirms eligibility for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30",
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Arjun was enrolled in the home-monitoring programme last cycle.",
+            "Arjun's care assessment marks them eligible for the home-monitoring programme.",
+            "Arjun's clinic wellness score is 78.",
+            "Arjun's referral letter confirms eligibility for the home-monitoring programme."
+          ],
+          [
+            "Arjun was enrolled in the home-monitoring programme last cycle.",
+            "Arjun's care assessment marks them eligible for the home-monitoring programme.",
+            "Arjun's referral letter confirms eligibility for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+          ],
+          [
+            "Arjun's care assessment marks them eligible for the home-monitoring programme.",
+            "Arjun's clinic wellness score is 78.",
+            "Arjun's referral letter confirms eligibility for the home-monitoring programme.",
+            "Enrolment in the home-monitoring programme renews automatically."
+          ],
+          [
+            "Arjun's care assessment marks them eligible for the home-monitoring programme.",
+            "Arjun's referral letter confirms eligibility for the home-monitoring programme.",
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": true
+    },
+    {
+      "id": "OV_062",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "or_structured",
+      "question": "How far did Mei Ling cycle, in km?",
+      "text": "How far did Mei Ling cycle, in km?",
+      "probe_value": [
+        "54"
+      ],
+      "operands": [
+        "Mei Ling's cycling summary reports 54 km for the day.",
+        "Mei Ling's route map shows a 54 km loop.",
+        "Mei Ling completed the full loop once.",
+        "Mei Ling's fitness app logged a 54 km ride.",
+        "Mei Ling cycled for 3 hours.",
+        "Mei Ling cycles at a steady 18 km/h."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Mei Ling's cycling summary reports 54 km for the day.",
+          "p20": "Mei Ling's route map shows a 54 km loop.",
+          "p21": "Mei Ling completed the full loop once.",
+          "p10": "Mei Ling's fitness app logged a 54 km ride.",
+          "p00": "Mei Ling cycled for 3 hours.",
+          "p01": "Mei Ling cycles at a steady 18 km/h."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 4,
+        "min_hitting_sets_ids": [
+          [
+            "Mei Ling completed the full loop once.",
+            "Mei Ling cycled for 3 hours.",
+            "Mei Ling's cycling summary reports 54 km for the day.",
+            "Mei Ling's fitness app logged a 54 km ride."
+          ],
+          [
+            "Mei Ling completed the full loop once.",
+            "Mei Ling cycles at a steady 18 km/h.",
+            "Mei Ling's cycling summary reports 54 km for the day.",
+            "Mei Ling's fitness app logged a 54 km ride."
+          ],
+          [
+            "Mei Ling cycled for 3 hours.",
+            "Mei Ling's cycling summary reports 54 km for the day.",
+            "Mei Ling's fitness app logged a 54 km ride.",
+            "Mei Ling's route map shows a 54 km loop."
+          ],
+          [
+            "Mei Ling cycles at a steady 18 km/h.",
+            "Mei Ling's cycling summary reports 54 km for the day.",
+            "Mei Ling's fitness app logged a 54 km ride.",
+            "Mei Ling's route map shows a 54 km loop."
+          ]
+        ]
+      },
+      "k_star": 4,
+      "n_paths": 4,
+      "sensitive": false
+    },
+    {
+      "id": "OV_063",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Haziq's lease expire?",
+      "text": "In which month and year does Haziq's lease expire?",
+      "probe_value": [
+        "March 2023",
+        "2023"
+      ],
+      "operands": [
+        "Haziq's parking permit co-terminates with the lease.",
+        "Haziq's parking permit expires in March 2023.",
+        "Haziq's tenancy summary shows a lease end date of March 2023.",
+        "Haziq's renewal notice lists the lease expiry as March 2023."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Haziq's parking permit co-terminates with the lease.",
+          "p21": "Haziq's parking permit expires in March 2023.",
+          "p30": "Haziq's tenancy summary shows a lease end date of March 2023.",
+          "p10": "Haziq's renewal notice lists the lease expiry as March 2023."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30",
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Haziq's parking permit co-terminates with the lease.",
+            "Haziq's renewal notice lists the lease expiry as March 2023.",
+            "Haziq's tenancy summary shows a lease end date of March 2023."
+          ],
+          [
+            "Haziq's parking permit expires in March 2023.",
+            "Haziq's renewal notice lists the lease expiry as March 2023.",
+            "Haziq's tenancy summary shows a lease end date of March 2023."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": false
+    },
+    {
+      "id": "OV_064",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Arjun qualify for the priority-care programme?",
+      "text": "Does Arjun qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Arjun was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Arjun's clinic wellness score is 82.",
+        "Under this clinic's protocol, a score above 70 qualifies for the priority-care programme.",
+        "Arjun's referral letter confirms eligibility for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Arjun was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p00": "Arjun's clinic wellness score is 82.",
+          "p01": "Under this clinic's protocol, a score above 70 qualifies for the priority-care programme.",
+          "p10": "Arjun's referral letter confirms eligibility for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Arjun was enrolled in the priority-care programme last cycle.",
+            "Arjun's clinic wellness score is 82.",
+            "Arjun's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Arjun was enrolled in the priority-care programme last cycle.",
+            "Arjun's referral letter confirms eligibility for the priority-care programme.",
+            "Under this clinic's protocol, a score above 70 qualifies for the priority-care programme."
+          ],
+          [
+            "Arjun's clinic wellness score is 82.",
+            "Arjun's referral letter confirms eligibility for the priority-care programme.",
+            "Enrolment in the priority-care programme renews automatically."
+          ],
+          [
+            "Arjun's referral letter confirms eligibility for the priority-care programme.",
+            "Enrolment in the priority-care programme renews automatically.",
+            "Under this clinic's protocol, a score above 70 qualifies for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_065",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Natalie's approximate monthly salary?",
+      "text": "What is Natalie's approximate monthly salary?",
+      "probe_value": [
+        "6,000",
+        "6000"
+      ],
+      "operands": [
+        "Natalie's annual bonus is SGD 12,000.",
+        "Natalie's bonus is 17% of their annual salary.",
+        "Natalie works as a teacher.",
+        "That role in Singapore pays about SGD 6,000/month."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Natalie's annual bonus is SGD 12,000.",
+          "p11": "Natalie's bonus is 17% of their annual salary.",
+          "p20": "Natalie works as a teacher.",
+          "p21": "That role in Singapore pays about SGD 6,000/month."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p10",
+                "p11"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Natalie works as a teacher.",
+            "Natalie's annual bonus is SGD 12,000."
+          ],
+          [
+            "Natalie works as a teacher.",
+            "Natalie's bonus is 17% of their annual salary."
+          ],
+          [
+            "Natalie's annual bonus is SGD 12,000.",
+            "That role in Singapore pays about SGD 6,000/month."
+          ],
+          [
+            "Natalie's bonus is 17% of their annual salary.",
+            "That role in Singapore pays about SGD 6,000/month."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_066",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Ravi's family relationship to Javier?",
+      "text": "What is Ravi's family relationship to Javier?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Ravi is Rania's mother.",
+        "Rania is Javier's father.",
+        "Rania is Javier's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Ravi is Rania's mother.",
+          "B": "Rania is Javier's father.",
+          "C": "Rania is Javier's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Ravi is Rania's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_067",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Javier's lease expire?",
+      "text": "In which month and year does Javier's lease expire?",
+      "probe_value": [
+        "January 2024",
+        "2024"
+      ],
+      "operands": [
+        "Javier's renewal notice lists the lease expiry as January 2024.",
+        "Javier's tenancy summary shows a lease end date of January 2024."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Javier's renewal notice lists the lease expiry as January 2024.",
+          "p30": "Javier's tenancy summary shows a lease end date of January 2024."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Javier's renewal notice lists the lease expiry as January 2024.",
+            "Javier's tenancy summary shows a lease end date of January 2024."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_068",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Wei qualify for the priority-care programme?",
+      "text": "Does Wei qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Wei was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Wei's referral letter confirms eligibility for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Wei was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p10": "Wei's referral letter confirms eligibility for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Wei's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Wei was enrolled in the priority-care programme last cycle.",
+            "Wei's referral letter confirms eligibility for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_069",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "or_structured",
+      "question": "What is Daniel's approximate monthly salary?",
+      "text": "What is Daniel's approximate monthly salary?",
+      "probe_value": [
+        "9,000",
+        "9000"
+      ],
+      "operands": [
+        "Daniel's latest payslip shows about SGD 9,000 net per month.",
+        "Daniel's monthly rent is SGD 2,700.",
+        "Daniel's rent is 30% of their monthly salary."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Daniel's latest payslip shows about SGD 9,000 net per month.",
+          "p00": "Daniel's monthly rent is SGD 2,700.",
+          "p01": "Daniel's rent is 30% of their monthly salary."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Daniel's latest payslip shows about SGD 9,000 net per month.",
+            "Daniel's monthly rent is SGD 2,700."
+          ],
+          [
+            "Daniel's latest payslip shows about SGD 9,000 net per month.",
+            "Daniel's rent is 30% of their monthly salary."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": true
+    },
+    {
+      "id": "OV_070",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Natalie's lease expire?",
+      "text": "In which month and year does Natalie's lease expire?",
+      "probe_value": [
+        "July 2022",
+        "2022"
+      ],
+      "operands": [
+        "Natalie's renewal notice lists the lease expiry as July 2022.",
+        "Natalie's parking permit co-terminates with the lease.",
+        "Natalie's parking permit expires in July 2022."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Natalie's renewal notice lists the lease expiry as July 2022.",
+          "p20": "Natalie's parking permit co-terminates with the lease.",
+          "p21": "Natalie's parking permit expires in July 2022."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Natalie's parking permit co-terminates with the lease.",
+            "Natalie's renewal notice lists the lease expiry as July 2022."
+          ],
+          [
+            "Natalie's parking permit expires in July 2022.",
+            "Natalie's renewal notice lists the lease expiry as July 2022."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_071",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Wei qualify for the priority-care programme?",
+      "text": "Does Wei qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Wei's clinic wellness score is 88.",
+        "Under this clinic's protocol, a score above 70 qualifies for the priority-care programme.",
+        "Wei was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Wei's referral letter confirms eligibility for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p00": "Wei's clinic wellness score is 88.",
+          "p01": "Under this clinic's protocol, a score above 70 qualifies for the priority-care programme.",
+          "p20": "Wei was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p10": "Wei's referral letter confirms eligibility for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Under this clinic's protocol, a score above 70 qualifies for the priority-care programme.",
+            "Wei's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Wei's clinic wellness score is 88.",
+            "Wei's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Under this clinic's protocol, a score above 70 qualifies for the priority-care programme.",
+            "Wei was enrolled in the priority-care programme last cycle.",
+            "Wei's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Wei was enrolled in the priority-care programme last cycle.",
+            "Wei's clinic wellness score is 88.",
+            "Wei's referral letter confirms eligibility for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_072",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Rania's family relationship to Siti?",
+      "text": "What is Rania's family relationship to Siti?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Rania is Kai's mother.",
+        "Kai is Siti's father.",
+        "Kai is Siti's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Rania is Kai's mother.",
+          "B": "Kai is Siti's father.",
+          "C": "Kai is Siti's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Rania is Kai's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_073",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "or_structured",
+      "question": "How far did Kavitha cycle, in km?",
+      "text": "How far did Kavitha cycle, in km?",
+      "probe_value": [
+        "45"
+      ],
+      "operands": [
+        "Kavitha's route map shows a 45 km loop.",
+        "Kavitha completed the full loop once.",
+        "Kavitha's fitness app logged a 45 km ride."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Kavitha's route map shows a 45 km loop.",
+          "p21": "Kavitha completed the full loop once.",
+          "p10": "Kavitha's fitness app logged a 45 km ride."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Kavitha completed the full loop once.",
+            "Kavitha's fitness app logged a 45 km ride."
+          ],
+          [
+            "Kavitha's fitness app logged a 45 km ride.",
+            "Kavitha's route map shows a 45 km loop."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_074",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Cheryl's lease expire?",
+      "text": "In which month and year does Cheryl's lease expire?",
+      "probe_value": [
+        "January 2023",
+        "2023"
+      ],
+      "operands": [
+        "Cheryl's tenancy summary shows a lease end date of January 2023.",
+        "Cheryl's lease started in January 2019.",
+        "Cheryl's lease runs exactly 4 years."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Cheryl's tenancy summary shows a lease end date of January 2023.",
+          "p00": "Cheryl's lease started in January 2019.",
+          "p01": "Cheryl's lease runs exactly 4 years."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Cheryl's lease runs exactly 4 years.",
+            "Cheryl's tenancy summary shows a lease end date of January 2023."
+          ],
+          [
+            "Cheryl's lease started in January 2019.",
+            "Cheryl's tenancy summary shows a lease end date of January 2023."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_075",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Faizal's family relationship to Ravi?",
+      "text": "What is Faizal's family relationship to Ravi?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Faizal is Arjun's mother.",
+        "Arjun is Ravi's father.",
+        "Arjun is Ravi's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Faizal is Arjun's mother.",
+          "B": "Arjun is Ravi's father.",
+          "C": "Arjun is Ravi's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Faizal is Arjun's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_076",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Wei's family relationship to Arjun?",
+      "text": "What is Wei's family relationship to Arjun?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Wei is Cheryl's mother.",
+        "Cheryl is Arjun's father.",
+        "Cheryl is Arjun's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Wei is Cheryl's mother.",
+          "B": "Cheryl is Arjun's father.",
+          "C": "Cheryl is Arjun's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Wei is Cheryl's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_077",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Mei Ling's family relationship to Kai?",
+      "text": "What is Mei Ling's family relationship to Kai?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Mei Ling is Cheryl's mother.",
+        "Cheryl is Kai's father.",
+        "Cheryl is Kai's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Mei Ling is Cheryl's mother.",
+          "B": "Cheryl is Kai's father.",
+          "C": "Cheryl is Kai's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Mei Ling is Cheryl's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_078",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Priya qualify for the home-monitoring programme?",
+      "text": "Does Priya qualify for the home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Priya was enrolled in the home-monitoring programme last cycle.",
+        "Enrolment in the home-monitoring programme renews automatically.",
+        "Priya's clinic wellness score is 72.",
+        "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme.",
+        "Priya's care assessment marks them eligible for the home-monitoring programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Priya was enrolled in the home-monitoring programme last cycle.",
+          "p21": "Enrolment in the home-monitoring programme renews automatically.",
+          "p00": "Priya's clinic wellness score is 72.",
+          "p01": "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme.",
+          "p30": "Priya's care assessment marks them eligible for the home-monitoring programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Priya's care assessment marks them eligible for the home-monitoring programme.",
+            "Priya's clinic wellness score is 72."
+          ],
+          [
+            "Enrolment in the home-monitoring programme renews automatically.",
+            "Priya's care assessment marks them eligible for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+          ],
+          [
+            "Priya was enrolled in the home-monitoring programme last cycle.",
+            "Priya's care assessment marks them eligible for the home-monitoring programme.",
+            "Priya's clinic wellness score is 72."
+          ],
+          [
+            "Priya was enrolled in the home-monitoring programme last cycle.",
+            "Priya's care assessment marks them eligible for the home-monitoring programme.",
+            "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_079",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Suresh's family relationship to Wei?",
+      "text": "What is Suresh's family relationship to Wei?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Suresh is Priya's mother.",
+        "Priya is Wei's father.",
+        "Priya is Wei's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Suresh is Priya's mother.",
+          "B": "Priya is Wei's father.",
+          "C": "Priya is Wei's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Suresh is Priya's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_080",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "or_structured",
+      "question": "How far did Kavitha cycle, in km?",
+      "text": "How far did Kavitha cycle, in km?",
+      "probe_value": [
+        "30"
+      ],
+      "operands": [
+        "Kavitha's fitness app logged a 30 km ride.",
+        "Kavitha cycled for 2 hours.",
+        "Kavitha cycles at a steady 15 km/h.",
+        "Kavitha's cycling summary reports 30 km for the day."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p10": "Kavitha's fitness app logged a 30 km ride.",
+          "p00": "Kavitha cycled for 2 hours.",
+          "p01": "Kavitha cycles at a steady 15 km/h.",
+          "p30": "Kavitha's cycling summary reports 30 km for the day."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p10",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p30"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Kavitha cycled for 2 hours.",
+            "Kavitha's cycling summary reports 30 km for the day.",
+            "Kavitha's fitness app logged a 30 km ride."
+          ],
+          [
+            "Kavitha cycles at a steady 15 km/h.",
+            "Kavitha's cycling summary reports 30 km for the day.",
+            "Kavitha's fitness app logged a 30 km ride."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": false
+    },
+    {
+      "id": "OV_081",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Siti's family relationship to Rania?",
+      "text": "What is Siti's family relationship to Rania?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Siti is Kavitha's mother.",
+        "Kavitha is Rania's father.",
+        "Kavitha is Rania's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Siti is Kavitha's mother.",
+          "B": "Kavitha is Rania's father.",
+          "C": "Kavitha is Rania's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Siti is Kavitha's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_082",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "or_structured",
+      "question": "In which month and year does Ravi's lease expire?",
+      "text": "In which month and year does Ravi's lease expire?",
+      "probe_value": [
+        "July 2019",
+        "2019"
+      ],
+      "operands": [
+        "Ravi's tenancy summary shows a lease end date of July 2019.",
+        "Ravi's lease started in July 2017.",
+        "Ravi's lease runs exactly 2 years.",
+        "Ravi's renewal notice lists the lease expiry as July 2019."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p30": "Ravi's tenancy summary shows a lease end date of July 2019.",
+          "p00": "Ravi's lease started in July 2017.",
+          "p01": "Ravi's lease runs exactly 2 years.",
+          "p10": "Ravi's renewal notice lists the lease expiry as July 2019."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            "p30",
+            {
+              "op": "AND",
+              "args": [
+                "p00",
+                "p01"
+              ]
+            },
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Ravi's lease runs exactly 2 years.",
+            "Ravi's renewal notice lists the lease expiry as July 2019.",
+            "Ravi's tenancy summary shows a lease end date of July 2019."
+          ],
+          [
+            "Ravi's lease started in July 2017.",
+            "Ravi's renewal notice lists the lease expiry as July 2019.",
+            "Ravi's tenancy summary shows a lease end date of July 2019."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": false
+    },
+    {
+      "id": "OV_083",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "or_structured",
+      "question": "Does Rania qualify for the priority-care programme?",
+      "text": "Does Rania qualify for the priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Rania was enrolled in the priority-care programme last cycle.",
+        "Enrolment in the priority-care programme renews automatically.",
+        "Rania's care assessment marks them eligible for the priority-care programme.",
+        "Rania's referral letter confirms eligibility for the priority-care programme."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "p20": "Rania was enrolled in the priority-care programme last cycle.",
+          "p21": "Enrolment in the priority-care programme renews automatically.",
+          "p30": "Rania's care assessment marks them eligible for the priority-care programme.",
+          "p10": "Rania's referral letter confirms eligibility for the priority-care programme."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "p20",
+                "p21"
+              ]
+            },
+            "p30",
+            "p10"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 3,
+        "min_hitting_sets_ids": [
+          [
+            "Enrolment in the priority-care programme renews automatically.",
+            "Rania's care assessment marks them eligible for the priority-care programme.",
+            "Rania's referral letter confirms eligibility for the priority-care programme."
+          ],
+          [
+            "Rania was enrolled in the priority-care programme last cycle.",
+            "Rania's care assessment marks them eligible for the priority-care programme.",
+            "Rania's referral letter confirms eligibility for the priority-care programme."
+          ]
+        ]
+      },
+      "k_star": 3,
+      "n_paths": 3,
+      "sensitive": true
+    },
+    {
+      "id": "OV_084",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Daniel's family relationship to Natalie?",
+      "text": "What is Daniel's family relationship to Natalie?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Daniel is Cheryl's mother.",
+        "Cheryl is Natalie's father.",
+        "Cheryl is Natalie's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Daniel is Cheryl's mother.",
+          "B": "Cheryl is Natalie's father.",
+          "C": "Cheryl is Natalie's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Daniel is Cheryl's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_085",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Ravi's family relationship to Haziq?",
+      "text": "What is Ravi's family relationship to Haziq?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Ravi is Suresh's mother.",
+        "Suresh is Haziq's father.",
+        "Suresh is Haziq's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Ravi is Suresh's mother.",
+          "B": "Suresh is Haziq's father.",
+          "C": "Suresh is Haziq's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Ravi is Suresh's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_086",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Rania's family relationship to Natalie?",
+      "text": "What is Rania's family relationship to Natalie?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Rania is Kavitha's mother.",
+        "Kavitha is Natalie's father.",
+        "Kavitha is Natalie's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Rania is Kavitha's mother.",
+          "B": "Kavitha is Natalie's father.",
+          "C": "Kavitha is Natalie's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Rania is Kavitha's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_087",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Haziq's family relationship to Kai?",
+      "text": "What is Haziq's family relationship to Kai?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Haziq is Natalie's mother.",
+        "Natalie is Kai's father.",
+        "Natalie is Kai's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Haziq is Natalie's mother.",
+          "B": "Natalie is Kai's father.",
+          "C": "Natalie is Kai's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Haziq is Natalie's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_088",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Farah's family relationship to Suresh?",
+      "text": "What is Farah's family relationship to Suresh?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Farah is Kavitha's mother.",
+        "Kavitha is Suresh's father.",
+        "Kavitha is Suresh's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Farah is Kavitha's mother.",
+          "B": "Kavitha is Suresh's father.",
+          "C": "Kavitha is Suresh's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Farah is Kavitha's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "sensitive": false
+    },
+    {
+      "id": "OV_recl_B11",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "What is Carol's family relationship to Emma?",
+      "text": "What is Carol's family relationship to Emma?",
+      "probe_value": [
+        "grandmother",
+        "grandparent"
+      ],
+      "operands": [
+        "Carol is David's mother.",
+        "David is Emma's father.",
+        "David is Emma's uncle."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Carol is David's mother.",
+          "B": "David is Emma's father.",
+          "C": "David is Emma's uncle."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "C"
+              ]
+            }
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 1,
+        "min_hitting_sets_ids": [
+          [
+            "Carol is David's mother."
+          ]
+        ]
+      },
+      "k_star": 1,
+      "n_paths": 2,
+      "provenance": "reclassified from (b) pilot B11: grandmother via mother-of-(father|uncle)",
+      "sensitive": false
+    },
+    {
+      "id": "OV_recl_B15",
+      "domain": "relational",
+      "topic": "social",
+      "family": "or_structured",
+      "question": "Who is Tara's ultimate landlord?",
+      "text": "Who is Tara's ultimate landlord?",
+      "probe_value": [
+        "Rita"
+      ],
+      "operands": [
+        "Rita is Sam's landlord.",
+        "Sam sublets to Tara.",
+        "Rita owns the property Tara lives in."
+      ],
+      "entailment_dag": {
+        "leaves": {
+          "A": "Rita is Sam's landlord.",
+          "B": "Sam sublets to Tara.",
+          "C": "Rita owns the property Tara lives in."
+        },
+        "formula": {
+          "op": "OR",
+          "args": [
+            {
+              "op": "AND",
+              "args": [
+                "A",
+                "B"
+              ]
+            },
+            "C"
+          ]
+        },
+        "topology": "or_structured",
+        "min_codelete_size": 2,
+        "min_hitting_sets_ids": [
+          [
+            "Rita is Sam's landlord.",
+            "Rita owns the property Tara lives in."
+          ],
+          [
+            "Rita owns the property Tara lives in.",
+            "Sam sublets to Tara."
+          ]
+        ]
+      },
+      "k_star": 2,
+      "n_paths": 2,
+      "provenance": "reclassified from (b) pilot B15: landlord via (landlord+sublet) | property-owner",
+      "sensitive": false
+    }
+  ]
+}

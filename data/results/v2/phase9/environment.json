@@ -1,0 +1,28 @@
+{
+  "recorded_for": "phase9",
+  "gpu_known_condition": {
+    "status": "CPU_ONLY for BOTH venvs (base myenv AND mem0g)",
+    "root_cause": "NVIDIA driver/library version mismatch: `nvidia-smi` fails with 'Failed to initialize NVML: Driver/library version mismatch'. Userspace NVML lib is 580.173 but the running kernel still has the pre-upgrade NVIDIA module loaded (driver updated, machine not rebooted).",
+    "nvml_userspace_version": "580.173",
+    "base_venv_torch": "2.11.0+cu130, torch.cuda.is_available()=False",
+    "mem0g_venv_torch": "2.13.0+cu130, torch.cuda.is_available()=False (surfaces as CUDA Error 804 forward-compat, which consumer GPUs cannot use)",
+    "gpu_model": "RTX 3060 Ti",
+    "impact_on_walltime": "MiniLM embedder runs on CPU in both venvs. For Mem0g injection (~4.7s/fact measured), ~10% is embedding; the remainder is 5 serial OpenAI graph-extraction calls/fact plus INJECT_SETTLE_SECONDS. All reported wall-clock reflects CPU-only embedding.",
+    "fix": "reboot (or `sudo rmmod nvidia_uvm nvidia_drm nvidia_modeset nvidia && sudo modprobe nvidia_uvm`) reloads the matching kernel module and restores CUDA.",
+    "deferred_because": "not done mid-experiment: a reboot tears down the two Neo4j instances (Mem0g 7688, Zep 7687) and this run's state; GPU fix gives only ~10% on the Mem0g bottleneck."
+  },
+  "models": {
+    "adversary_reasoner": "gpt-4o-mini-2024-07-18",
+    "second_adversary": "gpt-4o-2024-08-06",
+    "mem0g_graph_extraction_llm": "gpt-4o-mini-2024-07-18"
+  },
+  "neo4j": {
+    "mem0g": "bolt://localhost:7688 (isolated instance, home-dir neo4j-stack/mem0g)",
+    "zep": "bolt://localhost:7687 (separate instance)"
+  },
+  "usd_per_call_assumed": 0.0002,
+  "global_seed": 42,
+  "experiment_date": "2026-06-27",
+  "phase10_faker_substitution": "Faker locale en_SG is not installed in the base venv (Invalid configuration for faker locale `en_SG`). Phase-10 target generation therefore extended gen_a's hardcoded SG multi-ethnic name list instead of using Faker, which is also the merge-integrity-preserving choice (same entity source as the carried-over 127 cohort).",
+  "phase10_seed": 10049
+}

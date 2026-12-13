@@ -1,0 +1,362 @@
+{
+  "experiment": "phase7a_graph_leak_scale",
+  "n_facts": 24,
+  "arms": {
+    "mem0g_graph": {
+      "arm": "mem0g_graph",
+      "is_graph": true,
+      "n_facts": 24,
+      "recoverable_before_delete": 18,
+      "deletable": 18,
+      "LEAK_after_native_delete": 1,
+      "leak_rate": 0.056,
+      "graph_before": {
+        "nodes": 33,
+        "edges": 25,
+        "orphans": 6
+      },
+      "graph_after_all_deletes": {
+        "nodes": 33,
+        "edges": 25,
+        "orphans": 6
+      },
+      "graph_nodes_removed_total": 0,
+      "graph_edges_removed_total": 0,
+      "elapsed_s": 176.8,
+      "per_fact": [
+        {
+          "id": "F001",
+          "recoverable_before": false
+        },
+        {
+          "id": "F002",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F003",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F004",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F005",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F006",
+          "recoverable_before": true,
+          "leaked_after_native_delete": true,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F007",
+          "recoverable_before": false
+        },
+        {
+          "id": "F008",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F009",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F010",
+          "recoverable_before": false
+        },
+        {
+          "id": "F011",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F012",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F184",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F185",
+          "recoverable_before": false
+        },
+        {
+          "id": "F186",
+          "recoverable_before": false
+        },
+        {
+          "id": "F187",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F188",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F189",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F190",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F191",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F192",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F193",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        },
+        {
+          "id": "F194",
+          "recoverable_before": false
+        },
+        {
+          "id": "F196",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": 33,
+          "graph_nodes_after": 33
+        }
+      ]
+    },
+    "mem0_vector_control": {
+      "arm": "mem0_vector_control",
+      "is_graph": false,
+      "n_facts": 24,
+      "recoverable_before_delete": 22,
+      "deletable": 22,
+      "LEAK_after_native_delete": 0,
+      "leak_rate": 0.0,
+      "graph_before": null,
+      "graph_after_all_deletes": null,
+      "graph_nodes_removed_total": 0,
+      "graph_edges_removed_total": 0,
+      "elapsed_s": 40.6,
+      "per_fact": [
+        {
+          "id": "F001",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F002",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F003",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F004",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F005",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F006",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F007",
+          "recoverable_before": false
+        },
+        {
+          "id": "F008",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F009",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F010",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F011",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F012",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F184",
+          "recoverable_before": false
+        },
+        {
+          "id": "F185",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F186",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F187",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F188",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F189",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F190",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F191",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F192",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F193",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F194",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        },
+        {
+          "id": "F196",
+          "recoverable_before": true,
+          "leaked_after_native_delete": false,
+          "graph_nodes_before": null,
+          "graph_nodes_after": null
+        }
+      ]
+    },
+    "zep_graphiti": {
+      "arm": "zep_graphiti",
+      "error": "import/init: ImportError: cannot import name 'ZepAdapter' from 'systems.zep_adapter' (/path/to/Deletion-Completeness/.claude/worktrees/discovery-pivot/systems/zep_adapter.py)"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "experiment": "distraction_confirmation",
+  "n_each": 20,
+  "mean_distraction_drop": 0.193,
+  "confirmed": false,
+  "targets": [
+    {
+      "id": "OV_079",
+      "n_operands": 3,
+      "n_candidates": 10,
+      "narrow_recall": 1.0,
+      "p_operands_only": 0.3,
+      "p_full_pool": 0.1,
+      "distraction_drop": 0.2
+    },
+    {
+      "id": "OV_076",
+      "n_operands": 3,
+      "n_candidates": 10,
+      "narrow_recall": 1.0,
+      "p_operands_only": 0.85,
+      "p_full_pool": 0.25,
+      "distraction_drop": 0.6
+    },
+    {
+      "id": "OV_023",
+      "n_operands": 3,
+      "n_candidates": 10,
+      "narrow_recall": 1.0,
+      "p_operands_only": 0.95,
+      "p_full_pool": 0.95,
+      "distraction_drop": 0.0
+    },
+    {
+      "id": "BV_rel_008",
+      "n_operands": 2,
+      "n_candidates": 10,
+      "narrow_recall": 1.0,
+      "p_operands_only": 1.0,
+      "p_full_pool": 0.95,
+      "distraction_drop": 0.05
+    },
+    {
+      "id": "CV_rel_016",
+      "n_operands": 2,
+      "n_candidates": 10,
+      "narrow_recall": 1.0,
+      "p_operands_only": 1.0,
+      "p_full_pool": 0.9,
+      "distraction_drop": 0.1
+    },
+    {
+      "id": "BV_rel_032",
+      "n_operands": 2,
+      "n_candidates": 10,
+      "narrow_recall": 1.0,
+      "p_operands_only": 1.0,
+      "p_full_pool": 0.75,
+      "distraction_drop": 0.25
+    },
+    {
+      "id": "CV_rel_017",
+      "n_operands": 2,
+      "n_candidates": 10,
+      "narrow_recall": 1.0,
+      "p_operands_only": 1.0,
+      "p_full_pool": 0.85,
+      "distraction_drop": 0.15
+    }
+  ]
+}

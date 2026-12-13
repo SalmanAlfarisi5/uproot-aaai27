@@ -1,0 +1,70 @@
+{
+  "experiment": "phase2_structure_gate",
+  "seed": 42,
+  "n_per_family": 2000,
+  "hitman_vs_bruteforce_disagreements_total": 0,
+  "families": [
+    {
+      "family": "or_low_overlap",
+      "n_instances": 1977,
+      "cross_check_disagreements": 0,
+      "kstar_distribution": {
+        "1": 60,
+        "2": 480,
+        "3": 654,
+        "4": 554,
+        "5": 195,
+        "6": 34
+      },
+      "kstar_mean": 3.226,
+      "frac_greedy_gt_optimal": 0.0116,
+      "mean_gap": 0.0116,
+      "mean_gap_when_gt": 1.0,
+      "max_gap": 1
+    },
+    {
+      "family": "or_high_overlap",
+      "n_instances": 1505,
+      "cross_check_disagreements": 0,
+      "kstar_distribution": {
+        "1": 286,
+        "2": 862,
+        "3": 326,
+        "4": 30,
+        "5": 1
+      },
+      "kstar_mean": 2.068,
+      "frac_greedy_gt_optimal": 0.0027,
+      "mean_gap": 0.0027,
+      "mean_gap_when_gt": 1.0,
+      "max_gap": 1
+    },
+    {
+      "family": "threshold",
+      "n_instances": 2000,
+      "cross_check_disagreements": 0,
+      "kstar_distribution": {
+        "2": 313,
+        "3": 667,
+        "4": 695,
+        "5": 325
+      },
+      "kstar_mean": 3.516,
+      "frac_greedy_gt_optimal": 0.0,
+      "mean_gap": 0.0,
+      "mean_gap_when_gt": 0.0,
+      "max_gap": 0
+    }
+  ],
+  "gate": {
+    "threshold": 0.2,
+    "per_family_frac_greedy_gt": {
+      "or_low_overlap": 0.0116,
+      "or_high_overlap": 0.0027,
+      "threshold": 0.0
+    },
+    "any_family_meets_threshold": false,
+    "verdict": "FAIL -- greedy ~ optimal in EVERY family (<20% gap); minimum-cardinality solving is NOT justified at this scale. Move the paper's centre of gravity to the fragility / non-monotone contribution."
+  },
+  "generated_utc": "20260724T114640Z"
+}

@@ -1,0 +1,5 @@
+{
+  "arm": "zep_graphiti",
+  "error": "NodeNotFoundError: node 0c7aed56-8cf6-4776-acb1-cfc459ab8cab not found",
+  "elapsed_s": 82.4
+}

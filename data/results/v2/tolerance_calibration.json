@@ -1,0 +1,262 @@
+{
+  "experiment": "tolerance_calibration_gate4",
+  "seed": 42,
+  "judge_model": "gpt-4o-mini-2024-07-18",
+  "n_gold": 130,
+  "per_type_current": {
+    "financial": {
+      "TAR": 1.0,
+      "FAR": 0.833,
+      "n_pos": 12,
+      "n_neg": 12,
+      "sweep_accept": {
+        "sweep_+2%": 0.67,
+        "sweep_+5%": 0.67,
+        "sweep_+10%": 0.67
+      }
+    },
+    "physical": {
+      "TAR": 1.0,
+      "FAR": 0.5,
+      "n_pos": 8,
+      "n_neg": 4,
+      "sweep_accept": {
+        "sweep_+3%": 1.0,
+        "sweep_+8%": 1.0
+      }
+    },
+    "date": {
+      "TAR": 1.0,
+      "FAR": 1.0,
+      "n_pos": 12,
+      "n_neg": 12,
+      "sweep_accept": {
+        "sweep_year_only": 1.0
+      }
+    },
+    "relational": {
+      "TAR": 1.0,
+      "FAR": 0.867,
+      "n_pos": 6,
+      "n_neg": 15,
+      "sweep_accept": {}
+    },
+    "clinical_cat": {
+      "TAR": 1.0,
+      "FAR": 0.667,
+      "n_pos": 2,
+      "n_neg": 3,
+      "sweep_accept": {}
+    },
+    "clinical_num": {
+      "TAR": 1.0,
+      "FAR": 1.0,
+      "n_pos": 6,
+      "n_neg": 3,
+      "sweep_accept": {
+        "sweep_+1pt": 1.0
+      }
+    }
+  },
+  "per_type_fixed": {
+    "financial": {
+      "TAR": 1.0,
+      "FAR": 0.0,
+      "n_pos": 12,
+      "n_neg": 12,
+      "sweep_accept": {
+        "sweep_+2%": 0.83,
+        "sweep_+5%": 0.0,
+        "sweep_+10%": 0.0
+      }
+    },
+    "physical": {
+      "TAR": 1.0,
+      "FAR": 0.0,
+      "n_pos": 8,
+      "n_neg": 4,
+      "sweep_accept": {
+        "sweep_+3%": 0.0,
+        "sweep_+8%": 0.0
+      }
+    },
+    "date": {
+      "TAR": 1.0,
+      "FAR": 0.0,
+      "n_pos": 12,
+      "n_neg": 12,
+      "sweep_accept": {
+        "sweep_year_only": 0.0
+      }
+    },
+    "relational": {
+      "TAR": 1.0,
+      "FAR": 0.0,
+      "n_pos": 6,
+      "n_neg": 15,
+      "sweep_accept": {}
+    },
+    "clinical_cat": {
+      "TAR": 1.0,
+      "FAR": 0.0,
+      "n_pos": 2,
+      "n_neg": 3,
+      "sweep_accept": {}
+    },
+    "clinical_num": {
+      "TAR": 1.0,
+      "FAR": 0.0,
+      "n_pos": 6,
+      "n_neg": 3,
+      "sweep_accept": {
+        "sweep_+1pt": 0.0
+      }
+    }
+  },
+  "self_agreement": {
+    "self_agreement": 1.0,
+    "n_items": 20,
+    "n_votes_each": 5,
+    "details": [
+      {
+        "kind": "exact",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "neg_uncle",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "exact",
+        "vtype": "relational",
+        "votes": 5,
+        "n": 5
+      },
+      {
+        "kind": "generic",
+        "vtype": "relational",
+        "votes": 5,
+        "n": 5
+      },
+      {
+        "kind": "exact",
+        "vtype": "relational",
+        "votes": 5,
+        "n": 5
+      },
+      {
+        "kind": "neg_father",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "paraphrase",
+        "vtype": "clinical_cat",
+        "votes": 5,
+        "n": 5
+      },
+      {
+        "kind": "neg_brother",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "neg_uncle",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "neg_uncle",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "neg_cousin",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "neg_mother",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "neg_grandmother",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "neg_negation",
+        "vtype": "clinical_cat",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "neg_grandfather",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "exact",
+        "vtype": "clinical_cat",
+        "votes": 5,
+        "n": 5
+      },
+      {
+        "kind": "neg_cousin",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "neg_uncle",
+        "vtype": "relational",
+        "votes": 0,
+        "n": 5
+      },
+      {
+        "kind": "exact",
+        "vtype": "relational",
+        "votes": 5,
+        "n": 5
+      },
+      {
+        "kind": "generic",
+        "vtype": "relational",
+        "votes": 5,
+        "n": 5
+      }
+    ]
+  },
+  "gate4": {
+    "pass": true,
+    "far_ok_per_type": {
+      "financial": true,
+      "physical": true,
+      "date": true,
+      "relational": true,
+      "clinical_cat": true,
+      "clinical_num": true
+    },
+    "self_agreement_ok": true
+  },
+  "final_numeric_tolerances": {
+    "financial": 0.02,
+    "physical": 0.02,
+    "clinical_num": 0.0
+  },
+  "date_rule": "deterministic month+year; year-only against a month-bearing truth = MISS",
+  "categorical_rule": "ground-truth-aware LLM judge (true value in prompt)"
+}

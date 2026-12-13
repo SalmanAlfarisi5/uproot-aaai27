@@ -1,0 +1,53 @@
+{
+  "_note": "Revised cost + wall-clock estimate for the SCOPE-CUT plan (user directive 2026-07-25 §7). GR5 pre-run estimate. Models: REASONER=JUDGE=gpt-4o-mini-2024-07-18 ($0.15/1M in, $0.60/1M out). Judge fires only when the fast substring/value check misses.",
+  "unit_costs_usd": {
+    "adversary_elicitation_call": 0.0002,
+    "recovery_judge_call": 0.00006,
+    "sufficient_probe_SPRT": {"value": 0.0012, "basis": "~4 adversary + ~2 conditional judge calls (k=5 with SPRT early-stop ~3-4)"},
+    "verify_stage_per_target": {"value": 0.006, "basis": "RWKU ~5 probe types x ~4-5 samples ~= 20-25 adversary + conditional judge; cache hits on identical deletion sets across methods reduce this"}
+  },
+  "salvage": {"derivation_targets": 357, "k_star_hist": {"1": 290, "2": 25, "3": 22, "4": 20},
+              "note": "81% k*=1 (b_stripped/c_stripped single AND-path); Phase 6 must stratify discovery results by k* and by derived_from"},
+  "phases": {
+    "phase4_calibration_gate4": {
+      "work": "per-value-type near-miss gold set (near_miss n=70 + exact positives) judged by gpt-4o-mini; self-agreement (repeat judge) + false-accept per value type; sensitivity-refusal read from same calls (free)",
+      "llm_calls_est": "500-900 judge calls (gold set x repeats)",
+      "usd_est": [0.2, 0.5], "hours_est": [0.3, 0.6],
+      "flag": false
+    },
+    "phase5_dev_smoke": {
+      "work": "BUILD discovery pipeline (NARROW, ORACLE, ENUMERATE+HIT via QuickXplain+Hitman, VERIFY) -- dev time, no API; smoke on ~10 Mem0 targets",
+      "llm_calls_est": "~150 (10 targets x OURS)",
+      "usd_est": [0.15, 0.3], "hours_est": [0.3, 0.6], "dev_note": "coding effort dominates; not API-bound",
+      "flag": false
+    },
+    "phase6_main": {
+      "work": "357 targets x 5 methods (OURS, A0, A2, B3, CEILING). OURS = discovery(stage2)+hit+verify; A0/A2/CEILING = delete+verify (~verify only); B3 reuses OURS's discovered paths (near-zero, cache hits on identical sets)",
+      "llm_calls_est": {"verify_all_methods": "~24000 (after cross-method cache on k*=1)", "OURS_discovery": "~11000 (290 easy x ~4 probes + 67 hard x ~25 probes)", "total": "~35000"},
+      "usd_est": [8, 14], "hours_est_concurrent": [2, 4], "hours_est_serial": [10, 12],
+      "flag": "WALL-CLOCK: ~10-12h if run serially (under 15h but close). Oracle-call concurrency (8-way) brings it to ~2-4h -- concurrency strongly advised, not optional.",
+      "per_method_call_counts_TO_BE_MEASURED": "item 3 requires measured, not asserted, per-method oracle-call counts -> emitted by the pipeline in Phase 6"
+    },
+    "phase6b_scale_sweep": {
+      "work": "store sizes {100, 500, 2000} x 30 sampled targets; measure OURS cost growth vs store size",
+      "llm_calls_est": "~9500 probes/verify + ~2600 Mem0 add() extraction calls (store construction, built once per size)",
+      "usd_est": [2, 4], "hours_est": [2, 3],
+      "flag": "WALL-CLOCK: building the 2000-memory store via Mem0 add() (LLM fact-extraction per memory) is the bottleneck (~1h for the big store); probing is fast.",
+      "note": "dropped 5000 and 40->30 targets per directive §4"
+    },
+    "phase7a_graph_leak": {
+      "work": "~60 facts injected into Mem0g + Zep/Graphiti + Mem0-vector(control); native delete_memory; measure graph nodes/edges before/after, orphans, whether query() still returns the value via graph path",
+      "llm_calls_est": "~720 (inject 60 x3 + probe 180 x3) + local Neo4j graph inspection (free)",
+      "usd_est": [2, 5], "hours_est": [2, 3],
+      "flag": "WALL-CLOCK: Mem0g out-of-process worker + two Neo4j instances (7687 Zep, 7688 Mem0g) setup adds ~1h; matches user expectation (<$10, couple hours)."
+    }
+  },
+  "totals": {
+    "usd_est": [13, 28],
+    "hours_est_concurrent": [7, 11],
+    "no_phase_exceeds_30usd": true,
+    "no_phase_exceeds_15h": "true with concurrency; phase6 ~10-12h serial (concurrency advised)",
+    "budget_remaining_of_200": "~$196 before this plan; plan spends ~$13-28 -> ~$170 left"
+  },
+  "deferred_7b": {"work": "cross-system OURS transfer (5 arms x 2 injection conditions)", "reason": "single most expensive item; deferred per directive §5; run in parallel with paper writing if budget/time remain, priority Mem0->Mem0g->Zep->Letta->Mem0-vector"}
+}

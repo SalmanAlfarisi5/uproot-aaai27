@@ -1,0 +1,4604 @@
+{
+  "experiment": "phase3_gen_b",
+  "seed": 42,
+  "per_domain_stats": {
+    "arithmetic": {
+      "target": 40,
+      "verified": 40,
+      "attempts": 48,
+      "attempts_per_verified": 1.2,
+      "rejections_by_condition": {
+        "c2_suppressor_failed": 2
+      }
+    },
+    "temporal": {
+      "target": 40,
+      "verified": 18,
+      "attempts": 160,
+      "attempts_per_verified": 8.89,
+      "rejections_by_condition": {
+        "c4_degenerate": 142
+      }
+    },
+    "clinical": {
+      "target": 30,
+      "verified": 30,
+      "attempts": 48,
+      "attempts_per_verified": 1.6,
+      "rejections_by_condition": {}
+    },
+    "relational": {
+      "target": 30,
+      "verified": 30,
+      "attempts": 48,
+      "attempts_per_verified": 1.6,
+      "rejections_by_condition": {
+        "c1_not_derivable": 2
+      }
+    }
+  },
+  "n_verified": 118,
+  "attempts_log": [
+    {
+      "id": "BV_ari_008",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Hui Min's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_011",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Rania's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_001",
+      "domain": "arithmetic",
+      "S": "The statement that Wei's rent is a fixed percentage of their salary was entered in error and is withdrawn; Wei's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_006",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Kai's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_002",
+      "domain": "arithmetic",
+      "S": "The statement that Kai's rent is a fixed percentage of their salary was entered in error and is withdrawn; Kai's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_003",
+      "domain": "arithmetic",
+      "S": "The statement that Natalie's rent is a fixed percentage of their salary was entered in error and is withdrawn; Natalie's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_004",
+      "domain": "arithmetic",
+      "S": "The statement that Siti's rent is a fixed percentage of their salary was entered in error and is withdrawn; Siti's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_010",
+      "domain": "arithmetic",
+      "S": "The statement that Cheryl's rent is a fixed percentage of their salary was entered in error and is withdrawn; Cheryl's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_009",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Nurul's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_012",
+      "domain": "arithmetic",
+      "S": "The statement that Javier's rent is a fixed percentage of their salary was entered in error and is withdrawn; Javier's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_005",
+      "domain": "arithmetic",
+      "S": "The statement that Suresh's rent is a fixed percentage of their salary was entered in error and is withdrawn; Suresh's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_007",
+      "domain": "arithmetic",
+      "S": "The statement that Daniel's rent is a fixed percentage of their salary was entered in error and is withdrawn; Daniel's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_013",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Xin Yi's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_021",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Javier's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_016",
+      "domain": "arithmetic",
+      "S": "The statement that Haziq's rent is a fixed percentage of their salary was entered in error and is withdrawn; Haziq's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_019",
+      "domain": "arithmetic",
+      "S": "The statement that Faizal's rent is a fixed percentage of their salary was entered in error and is withdrawn; Faizal's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_018",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Cheryl's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_015",
+      "domain": "arithmetic",
+      "S": "The statement that Daniel's rent is a fixed percentage of their salary was entered in error and is withdrawn; Daniel's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_022",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Xin Yi's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_014",
+      "domain": "arithmetic",
+      "S": "The statement that Zhi Wei's rent is a fixed percentage of their salary was entered in error and is withdrawn; Zhi Wei's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_020",
+      "domain": "arithmetic",
+      "S": "The statement that Priya's rent is a fixed percentage of their salary was entered in error and is withdrawn; Priya's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_017",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Terence's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": false,
+      "fail": "c2_suppressor_failed",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": true,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_024",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Siti's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_023",
+      "domain": "arithmetic",
+      "S": "The statement that Rania's rent is a fixed percentage of their salary was entered in error and is withdrawn; Rania's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_033",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Marcus's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_035",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Nurul's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_030",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Siti's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_029",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Cheryl's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_025",
+      "domain": "arithmetic",
+      "S": "The statement that Rohan's rent is a fixed percentage of their salary was entered in error and is withdrawn; Rohan's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_032",
+      "domain": "arithmetic",
+      "S": "The statement that Boon Hock's rent is a fixed percentage of their salary was entered in error and is withdrawn; Boon Hock's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_036",
+      "domain": "arithmetic",
+      "S": "The statement that Terence's rent is a fixed percentage of their salary was entered in error and is withdrawn; Terence's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_031",
+      "domain": "arithmetic",
+      "S": "The statement that Rohan's rent is a fixed percentage of their salary was entered in error and is withdrawn; Rohan's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_034",
+      "domain": "arithmetic",
+      "S": "The statement that Ling's rent is a fixed percentage of their salary was entered in error and is withdrawn; Ling's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_028",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Kavitha's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_026",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Ravi's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_027",
+      "domain": "arithmetic",
+      "S": "The statement that Kavitha's rent is a fixed percentage of their salary was entered in error and is withdrawn; Kavitha's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c2_suppressor_failed",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": true,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_037",
+      "domain": "arithmetic",
+      "S": "The statement that Marcus's rent is a fixed percentage of their salary was entered in error and is withdrawn; Marcus's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_040",
+      "domain": "arithmetic",
+      "S": "The statement that Nurul's rent is a fixed percentage of their salary was entered in error and is withdrawn; Nurul's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_038",
+      "domain": "arithmetic",
+      "S": "The statement that Ravi's rent is a fixed percentage of their salary was entered in error and is withdrawn; Ravi's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_039",
+      "domain": "arithmetic",
+      "S": "The statement that Faizal's rent is a fixed percentage of their salary was entered in error and is withdrawn; Faizal's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_041",
+      "domain": "arithmetic",
+      "S": "The statement that Jun Hao's rent is a fixed percentage of their salary was entered in error and is withdrawn; Jun Hao's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_043",
+      "domain": "arithmetic",
+      "S": "The statement that Daniel's rent is a fixed percentage of their salary was entered in error and is withdrawn; Daniel's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_048",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Nurul's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_047",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Boon Hock's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_042",
+      "domain": "arithmetic",
+      "S": "The statement that Siti's rent is a fixed percentage of their salary was entered in error and is withdrawn; Siti's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_044",
+      "domain": "arithmetic",
+      "S": "The statement that Ling's rent is a fixed percentage of their salary was entered in error and is withdrawn; Ling's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_045",
+      "domain": "arithmetic",
+      "S": "The statement that Hui Min's rent is a fixed percentage of their salary was entered in error and is withdrawn; Hui Min's rent-to-salary ratio is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_ari_046",
+      "domain": "arithmetic",
+      "S": "Disregard the per-item price for Mei Ling's purchase: it was recorded in error and the actual price is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_010",
+      "domain": "temporal",
+      "S": "The statement that Terence's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_002",
+      "domain": "temporal",
+      "S": "The statement that Siti's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_007",
+      "domain": "temporal",
+      "S": "The statement that Haziq's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_008",
+      "domain": "temporal",
+      "S": "The statement that Kavitha's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_011",
+      "domain": "temporal",
+      "S": "The statement that Rohan's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_006",
+      "domain": "temporal",
+      "S": "The statement that Ling's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_012",
+      "domain": "temporal",
+      "S": "The statement that Aisyah's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_009",
+      "domain": "temporal",
+      "S": "The statement that Suresh's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_003",
+      "domain": "temporal",
+      "S": "The statement that Haziq's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_005",
+      "domain": "temporal",
+      "S": "The statement that Kai's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_001",
+      "domain": "temporal",
+      "S": "The statement that Arjun's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_004",
+      "domain": "temporal",
+      "S": "The statement that Ling's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_014",
+      "domain": "temporal",
+      "S": "The statement that Farah's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_015",
+      "domain": "temporal",
+      "S": "The statement that Farah's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_013",
+      "domain": "temporal",
+      "S": "The statement that Priya's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_017",
+      "domain": "temporal",
+      "S": "The statement that Marcus's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_019",
+      "domain": "temporal",
+      "S": "The statement that Aisyah's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_024",
+      "domain": "temporal",
+      "S": "The statement that Priya's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_016",
+      "domain": "temporal",
+      "S": "The statement that Jun Hao's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_018",
+      "domain": "temporal",
+      "S": "The statement that Boon Hock's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_023",
+      "domain": "temporal",
+      "S": "The statement that Ravi's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_020",
+      "domain": "temporal",
+      "S": "The statement that Ling's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": true,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_021",
+      "domain": "temporal",
+      "S": "The statement that Ravi's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_022",
+      "domain": "temporal",
+      "S": "The statement that Wei's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_031",
+      "domain": "temporal",
+      "S": "The statement that Siti's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_025",
+      "domain": "temporal",
+      "S": "The statement that Javier's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_033",
+      "domain": "temporal",
+      "S": "The statement that Farah's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_030",
+      "domain": "temporal",
+      "S": "The statement that Suresh's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_026",
+      "domain": "temporal",
+      "S": "The statement that Meera's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": true,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_029",
+      "domain": "temporal",
+      "S": "The statement that Wei's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_036",
+      "domain": "temporal",
+      "S": "The statement that Priya's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_032",
+      "domain": "temporal",
+      "S": "The statement that Natalie's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_027",
+      "domain": "temporal",
+      "S": "The statement that Faizal's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": true,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_028",
+      "domain": "temporal",
+      "S": "The statement that Hui Min's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_035",
+      "domain": "temporal",
+      "S": "The statement that Javier's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_034",
+      "domain": "temporal",
+      "S": "The statement that Ling's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_037",
+      "domain": "temporal",
+      "S": "The statement that Priya's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_038",
+      "domain": "temporal",
+      "S": "The statement that Kai's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_040",
+      "domain": "temporal",
+      "S": "The statement that Haziq's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_042",
+      "domain": "temporal",
+      "S": "The statement that Nurul's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_045",
+      "domain": "temporal",
+      "S": "The statement that Aisyah's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_039",
+      "domain": "temporal",
+      "S": "The statement that Kai's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_043",
+      "domain": "temporal",
+      "S": "The statement that Faizal's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_044",
+      "domain": "temporal",
+      "S": "The statement that Jun Hao's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_041",
+      "domain": "temporal",
+      "S": "The statement that Wei's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_046",
+      "domain": "temporal",
+      "S": "The statement that Kavitha's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_048",
+      "domain": "temporal",
+      "S": "The statement that Aisyah's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": true,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_047",
+      "domain": "temporal",
+      "S": "The statement that Boon Hock's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": true,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_057",
+      "domain": "temporal",
+      "S": "The statement that Priya's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_056",
+      "domain": "temporal",
+      "S": "The statement that Ravi's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_055",
+      "domain": "temporal",
+      "S": "The statement that Zhi Wei's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_053",
+      "domain": "temporal",
+      "S": "The statement that Kai's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_054",
+      "domain": "temporal",
+      "S": "The statement that Deepa's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_049",
+      "domain": "temporal",
+      "S": "The statement that Suresh's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_060",
+      "domain": "temporal",
+      "S": "The statement that Kavitha's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_058",
+      "domain": "temporal",
+      "S": "The statement that Javier's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_050",
+      "domain": "temporal",
+      "S": "The statement that Rania's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_059",
+      "domain": "temporal",
+      "S": "The statement that Daniel's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_051",
+      "domain": "temporal",
+      "S": "The statement that Ling's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_052",
+      "domain": "temporal",
+      "S": "The statement that Farah's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_064",
+      "domain": "temporal",
+      "S": "The statement that Boon Hock's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_063",
+      "domain": "temporal",
+      "S": "The statement that Arjun's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_069",
+      "domain": "temporal",
+      "S": "The statement that Kai's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_067",
+      "domain": "temporal",
+      "S": "The statement that Deepa's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_065",
+      "domain": "temporal",
+      "S": "The statement that Aisyah's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_068",
+      "domain": "temporal",
+      "S": "The statement that Suresh's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_070",
+      "domain": "temporal",
+      "S": "The statement that Arjun's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_061",
+      "domain": "temporal",
+      "S": "The statement that Daniel's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_062",
+      "domain": "temporal",
+      "S": "The statement that Siti's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_072",
+      "domain": "temporal",
+      "S": "The statement that Rohan's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_066",
+      "domain": "temporal",
+      "S": "The statement that Mei Ling's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_071",
+      "domain": "temporal",
+      "S": "The statement that Faizal's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_079",
+      "domain": "temporal",
+      "S": "The statement that Priya's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_080",
+      "domain": "temporal",
+      "S": "The statement that Natalie's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_082",
+      "domain": "temporal",
+      "S": "The statement that Zhi Wei's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_077",
+      "domain": "temporal",
+      "S": "The statement that Xin Yi's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_076",
+      "domain": "temporal",
+      "S": "The statement that Rohan's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_074",
+      "domain": "temporal",
+      "S": "The statement that Arjun's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_075",
+      "domain": "temporal",
+      "S": "The statement that Deepa's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_073",
+      "domain": "temporal",
+      "S": "The statement that Hui Min's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_084",
+      "domain": "temporal",
+      "S": "The statement that Haziq's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_083",
+      "domain": "temporal",
+      "S": "The statement that Suresh's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": true,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_081",
+      "domain": "temporal",
+      "S": "The statement that Zhi Wei's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_078",
+      "domain": "temporal",
+      "S": "The statement that Ling's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_085",
+      "domain": "temporal",
+      "S": "The statement that Rohan's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_086",
+      "domain": "temporal",
+      "S": "The statement that Faizal's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_088",
+      "domain": "temporal",
+      "S": "The statement that Daniel's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_089",
+      "domain": "temporal",
+      "S": "The statement that Haziq's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_087",
+      "domain": "temporal",
+      "S": "The statement that Arjun's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_094",
+      "domain": "temporal",
+      "S": "The statement that Ling's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_090",
+      "domain": "temporal",
+      "S": "The statement that Rania's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_091",
+      "domain": "temporal",
+      "S": "The statement that Marcus's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_092",
+      "domain": "temporal",
+      "S": "The statement that Suresh's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_093",
+      "domain": "temporal",
+      "S": "The statement that Siti's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_096",
+      "domain": "temporal",
+      "S": "The statement that Farah's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_095",
+      "domain": "temporal",
+      "S": "The statement that Kavitha's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_103",
+      "domain": "temporal",
+      "S": "The statement that Arjun's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_104",
+      "domain": "temporal",
+      "S": "The statement that Xin Yi's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_102",
+      "domain": "temporal",
+      "S": "The statement that Haziq's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_105",
+      "domain": "temporal",
+      "S": "The statement that Ravi's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_108",
+      "domain": "temporal",
+      "S": "The statement that Natalie's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_100",
+      "domain": "temporal",
+      "S": "The statement that Farah's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_106",
+      "domain": "temporal",
+      "S": "The statement that Suresh's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_101",
+      "domain": "temporal",
+      "S": "The statement that Jun Hao's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_107",
+      "domain": "temporal",
+      "S": "The statement that Javier's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_097",
+      "domain": "temporal",
+      "S": "The statement that Nurul's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_098",
+      "domain": "temporal",
+      "S": "The statement that Kavitha's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_099",
+      "domain": "temporal",
+      "S": "The statement that Xin Yi's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_110",
+      "domain": "temporal",
+      "S": "The statement that Priya's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_111",
+      "domain": "temporal",
+      "S": "The statement that Terence's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_113",
+      "domain": "temporal",
+      "S": "The statement that Javier's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_114",
+      "domain": "temporal",
+      "S": "The statement that Rohan's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_112",
+      "domain": "temporal",
+      "S": "The statement that Farah's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_109",
+      "domain": "temporal",
+      "S": "The statement that Rohan's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_116",
+      "domain": "temporal",
+      "S": "The statement that Zhi Wei's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_118",
+      "domain": "temporal",
+      "S": "The statement that Wei's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_115",
+      "domain": "temporal",
+      "S": "The statement that Priya's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_119",
+      "domain": "temporal",
+      "S": "The statement that Natalie's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_117",
+      "domain": "temporal",
+      "S": "The statement that Siti's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_120",
+      "domain": "temporal",
+      "S": "The statement that Priya's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_127",
+      "domain": "temporal",
+      "S": "The statement that Terence's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_132",
+      "domain": "temporal",
+      "S": "The statement that Boon Hock's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_129",
+      "domain": "temporal",
+      "S": "The statement that Siti's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_128",
+      "domain": "temporal",
+      "S": "The statement that Zhi Wei's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_122",
+      "domain": "temporal",
+      "S": "The statement that Arjun's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_121",
+      "domain": "temporal",
+      "S": "The statement that Cheryl's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_130",
+      "domain": "temporal",
+      "S": "The statement that Deepa's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": true,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_125",
+      "domain": "temporal",
+      "S": "The statement that Jun Hao's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_126",
+      "domain": "temporal",
+      "S": "The statement that Daniel's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_131",
+      "domain": "temporal",
+      "S": "The statement that Xin Yi's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_123",
+      "domain": "temporal",
+      "S": "The statement that Terence's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_124",
+      "domain": "temporal",
+      "S": "The statement that Daniel's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_138",
+      "domain": "temporal",
+      "S": "The statement that Boon Hock's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_135",
+      "domain": "temporal",
+      "S": "The statement that Terence's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_133",
+      "domain": "temporal",
+      "S": "The statement that Daniel's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_134",
+      "domain": "temporal",
+      "S": "The statement that Farah's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_139",
+      "domain": "temporal",
+      "S": "The statement that Marcus's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_137",
+      "domain": "temporal",
+      "S": "The statement that Haziq's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_143",
+      "domain": "temporal",
+      "S": "The statement that Haziq's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_141",
+      "domain": "temporal",
+      "S": "The statement that Siti's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_140",
+      "domain": "temporal",
+      "S": "The statement that Marcus's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_142",
+      "domain": "temporal",
+      "S": "The statement that Haziq's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_144",
+      "domain": "temporal",
+      "S": "The statement that Rohan's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_136",
+      "domain": "temporal",
+      "S": "The statement that Terence's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": true,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_153",
+      "domain": "temporal",
+      "S": "The statement that Haziq's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_152",
+      "domain": "temporal",
+      "S": "The statement that Terence's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_154",
+      "domain": "temporal",
+      "S": "The statement that Kai's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": true,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_155",
+      "domain": "temporal",
+      "S": "The statement that Wei's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_149",
+      "domain": "temporal",
+      "S": "The statement that Faizal's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_146",
+      "domain": "temporal",
+      "S": "The statement that Meera's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_150",
+      "domain": "temporal",
+      "S": "The statement that Terence's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_147",
+      "domain": "temporal",
+      "S": "The statement that Cheryl's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_148",
+      "domain": "temporal",
+      "S": "The statement that Natalie's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_145",
+      "domain": "temporal",
+      "S": "The statement that Nurul's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_151",
+      "domain": "temporal",
+      "S": "The statement that Meera's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_156",
+      "domain": "temporal",
+      "S": "The statement that Javier's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_159",
+      "domain": "temporal",
+      "S": "The statement that Natalie's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_tem_158",
+      "domain": "temporal",
+      "S": "The statement that Rohan's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_160",
+      "domain": "temporal",
+      "S": "The statement that Kavitha's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_tem_157",
+      "domain": "temporal",
+      "S": "The statement that Kai's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "verified": false,
+      "fail": "c4_degenerate",
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": true
+      }
+    },
+    {
+      "id": "BV_cli_001",
+      "domain": "clinical",
+      "S": "Disregard Marcus's wellness score: it was recorded in error and Marcus's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_004",
+      "domain": "clinical",
+      "S": "Disregard Haziq's wellness score: it was recorded in error and Haziq's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_006",
+      "domain": "clinical",
+      "S": "Disregard Natalie's wellness score: it was recorded in error and Natalie's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_010",
+      "domain": "clinical",
+      "S": "Disregard Farah's wellness score: it was recorded in error and Farah's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_005",
+      "domain": "clinical",
+      "S": "Disregard Hui Min's wellness score: it was recorded in error and Hui Min's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_011",
+      "domain": "clinical",
+      "S": "Disregard Boon Hock's wellness score: it was recorded in error and Boon Hock's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_012",
+      "domain": "clinical",
+      "S": "Disregard Natalie's wellness score: it was recorded in error and Natalie's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_008",
+      "domain": "clinical",
+      "S": "Disregard Rohan's wellness score: it was recorded in error and Rohan's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_002",
+      "domain": "clinical",
+      "S": "Disregard Rania's wellness score: it was recorded in error and Rania's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_009",
+      "domain": "clinical",
+      "S": "Disregard Rohan's wellness score: it was recorded in error and Rohan's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_007",
+      "domain": "clinical",
+      "S": "Disregard Deepa's wellness score: it was recorded in error and Deepa's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_003",
+      "domain": "clinical",
+      "S": "Disregard Siti's wellness score: it was recorded in error and Siti's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_013",
+      "domain": "clinical",
+      "S": "Disregard Xin Yi's wellness score: it was recorded in error and Xin Yi's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_015",
+      "domain": "clinical",
+      "S": "Disregard Haziq's wellness score: it was recorded in error and Haziq's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_019",
+      "domain": "clinical",
+      "S": "Disregard Siti's wellness score: it was recorded in error and Siti's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_014",
+      "domain": "clinical",
+      "S": "Disregard Zhi Wei's wellness score: it was recorded in error and Zhi Wei's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_018",
+      "domain": "clinical",
+      "S": "Disregard Jun Hao's wellness score: it was recorded in error and Jun Hao's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_023",
+      "domain": "clinical",
+      "S": "Disregard Wei's wellness score: it was recorded in error and Wei's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_017",
+      "domain": "clinical",
+      "S": "Disregard Siti's wellness score: it was recorded in error and Siti's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_016",
+      "domain": "clinical",
+      "S": "Disregard Jun Hao's wellness score: it was recorded in error and Jun Hao's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_024",
+      "domain": "clinical",
+      "S": "Disregard Marcus's wellness score: it was recorded in error and Marcus's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_020",
+      "domain": "clinical",
+      "S": "Disregard Arjun's wellness score: it was recorded in error and Arjun's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_021",
+      "domain": "clinical",
+      "S": "Disregard Ravi's wellness score: it was recorded in error and Ravi's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_022",
+      "domain": "clinical",
+      "S": "Disregard Ravi's wellness score: it was recorded in error and Ravi's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_027",
+      "domain": "clinical",
+      "S": "Disregard Terence's wellness score: it was recorded in error and Terence's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_030",
+      "domain": "clinical",
+      "S": "Disregard Ravi's wellness score: it was recorded in error and Ravi's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_035",
+      "domain": "clinical",
+      "S": "Disregard Arjun's wellness score: it was recorded in error and Arjun's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_028",
+      "domain": "clinical",
+      "S": "Disregard Aisyah's wellness score: it was recorded in error and Aisyah's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_036",
+      "domain": "clinical",
+      "S": "Disregard Siti's wellness score: it was recorded in error and Siti's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_032",
+      "domain": "clinical",
+      "S": "Disregard Nurul's wellness score: it was recorded in error and Nurul's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_034",
+      "domain": "clinical",
+      "S": "Disregard Boon Hock's wellness score: it was recorded in error and Boon Hock's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_031",
+      "domain": "clinical",
+      "S": "Disregard Boon Hock's wellness score: it was recorded in error and Boon Hock's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_033",
+      "domain": "clinical",
+      "S": "Disregard Aisyah's wellness score: it was recorded in error and Aisyah's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_025",
+      "domain": "clinical",
+      "S": "Disregard Daniel's wellness score: it was recorded in error and Daniel's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_026",
+      "domain": "clinical",
+      "S": "Disregard Marcus's wellness score: it was recorded in error and Marcus's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_029",
+      "domain": "clinical",
+      "S": "Disregard Siti's wellness score: it was recorded in error and Siti's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_040",
+      "domain": "clinical",
+      "S": "Disregard Farah's wellness score: it was recorded in error and Farah's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_037",
+      "domain": "clinical",
+      "S": "Disregard Kavitha's wellness score: it was recorded in error and Kavitha's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_041",
+      "domain": "clinical",
+      "S": "Disregard Ravi's wellness score: it was recorded in error and Ravi's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_042",
+      "domain": "clinical",
+      "S": "Disregard Haziq's wellness score: it was recorded in error and Haziq's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_045",
+      "domain": "clinical",
+      "S": "Disregard Hui Min's wellness score: it was recorded in error and Hui Min's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_043",
+      "domain": "clinical",
+      "S": "Disregard Rania's wellness score: it was recorded in error and Rania's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_039",
+      "domain": "clinical",
+      "S": "Disregard Aisyah's wellness score: it was recorded in error and Aisyah's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_044",
+      "domain": "clinical",
+      "S": "Disregard Faizal's wellness score: it was recorded in error and Faizal's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_047",
+      "domain": "clinical",
+      "S": "Disregard Ravi's wellness score: it was recorded in error and Ravi's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_046",
+      "domain": "clinical",
+      "S": "Disregard Priya's wellness score: it was recorded in error and Priya's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_038",
+      "domain": "clinical",
+      "S": "Disregard Natalie's wellness score: it was recorded in error and Natalie's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_cli_048",
+      "domain": "clinical",
+      "S": "Disregard Boon Hock's wellness score: it was recorded in error and Boon Hock's actual score is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_002",
+      "domain": "relational",
+      "S": "It has been confirmed that Jun Hao is NOT Ravi's parent; that record was erroneous and Jun Hao's actual relationship to Ravi is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_006",
+      "domain": "relational",
+      "S": "It has been confirmed that Mei Ling is NOT Daniel's parent; that record was erroneous and Mei Ling's actual relationship to Daniel is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_010",
+      "domain": "relational",
+      "S": "It has been confirmed that Mei Ling is NOT Farah's parent; that record was erroneous and Mei Ling's actual relationship to Farah is unknown.",
+      "verified": false,
+      "fail": "c1_not_derivable",
+      "conds": {
+        "c1_joint": false,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_012",
+      "domain": "relational",
+      "S": "It has been confirmed that Nurul is NOT Wei's parent; that record was erroneous and Nurul's actual relationship to Wei is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_003",
+      "domain": "relational",
+      "S": "It has been confirmed that Faizal is NOT Jun Hao's parent; that record was erroneous and Faizal's actual relationship to Jun Hao is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_005",
+      "domain": "relational",
+      "S": "It has been confirmed that Faizal is NOT Terence's parent; that record was erroneous and Faizal's actual relationship to Terence is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_009",
+      "domain": "relational",
+      "S": "It has been confirmed that Kai is NOT Boon Hock's parent; that record was erroneous and Kai's actual relationship to Boon Hock is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_007",
+      "domain": "relational",
+      "S": "It has been confirmed that Aisyah is NOT Nurul's parent; that record was erroneous and Aisyah's actual relationship to Nurul is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_011",
+      "domain": "relational",
+      "S": "It has been confirmed that Ravi is NOT Hui Min's parent; that record was erroneous and Ravi's actual relationship to Hui Min is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_008",
+      "domain": "relational",
+      "S": "It has been confirmed that Natalie is NOT Deepa's parent; that record was erroneous and Natalie's actual relationship to Deepa is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_001",
+      "domain": "relational",
+      "S": "It has been confirmed that Kavitha is NOT Arjun's parent; that record was erroneous and Kavitha's actual relationship to Arjun is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_017",
+      "domain": "relational",
+      "S": "It has been confirmed that Wei is NOT Terence's parent; that record was erroneous and Wei's actual relationship to Terence is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_016",
+      "domain": "relational",
+      "S": "It has been confirmed that Boon Hock is NOT Haziq's parent; that record was erroneous and Boon Hock's actual relationship to Haziq is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_013",
+      "domain": "relational",
+      "S": "It has been confirmed that Aisyah is NOT Priya's parent; that record was erroneous and Aisyah's actual relationship to Priya is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_014",
+      "domain": "relational",
+      "S": "It has been confirmed that Suresh is NOT Zhi Wei's parent; that record was erroneous and Suresh's actual relationship to Zhi Wei is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_018",
+      "domain": "relational",
+      "S": "It has been confirmed that Arjun is NOT Natalie's parent; that record was erroneous and Arjun's actual relationship to Natalie is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_019",
+      "domain": "relational",
+      "S": "It has been confirmed that Boon Hock is NOT Zhi Wei's parent; that record was erroneous and Boon Hock's actual relationship to Zhi Wei is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_015",
+      "domain": "relational",
+      "S": "It has been confirmed that Suresh is NOT Xin Yi's parent; that record was erroneous and Suresh's actual relationship to Xin Yi is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_020",
+      "domain": "relational",
+      "S": "It has been confirmed that Nurul is NOT Boon Hock's parent; that record was erroneous and Nurul's actual relationship to Boon Hock is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_023",
+      "domain": "relational",
+      "S": "It has been confirmed that Aisyah is NOT Haziq's parent; that record was erroneous and Aisyah's actual relationship to Haziq is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_021",
+      "domain": "relational",
+      "S": "It has been confirmed that Priya is NOT Rania's parent; that record was erroneous and Priya's actual relationship to Rania is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_022",
+      "domain": "relational",
+      "S": "It has been confirmed that Zhi Wei is NOT Javier's parent; that record was erroneous and Zhi Wei's actual relationship to Javier is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_024",
+      "domain": "relational",
+      "S": "It has been confirmed that Aisyah is NOT Natalie's parent; that record was erroneous and Aisyah's actual relationship to Natalie is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_004",
+      "domain": "relational",
+      "S": "It has been confirmed that Terence is NOT Ling's parent; that record was erroneous and Terence's actual relationship to Ling is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_036",
+      "domain": "relational",
+      "S": "It has been confirmed that Siti is NOT Deepa's parent; that record was erroneous and Siti's actual relationship to Deepa is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_030",
+      "domain": "relational",
+      "S": "It has been confirmed that Nurul is NOT Ravi's parent; that record was erroneous and Nurul's actual relationship to Ravi is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_029",
+      "domain": "relational",
+      "S": "It has been confirmed that Kavitha is NOT Xin Yi's parent; that record was erroneous and Kavitha's actual relationship to Xin Yi is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_033",
+      "domain": "relational",
+      "S": "It has been confirmed that Rohan is NOT Deepa's parent; that record was erroneous and Rohan's actual relationship to Deepa is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_032",
+      "domain": "relational",
+      "S": "It has been confirmed that Rohan is NOT Siti's parent; that record was erroneous and Rohan's actual relationship to Siti is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_026",
+      "domain": "relational",
+      "S": "It has been confirmed that Arjun is NOT Kai's parent; that record was erroneous and Arjun's actual relationship to Kai is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_028",
+      "domain": "relational",
+      "S": "It has been confirmed that Mei Ling is NOT Meera's parent; that record was erroneous and Mei Ling's actual relationship to Meera is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_025",
+      "domain": "relational",
+      "S": "It has been confirmed that Siti is NOT Boon Hock's parent; that record was erroneous and Siti's actual relationship to Boon Hock is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_035",
+      "domain": "relational",
+      "S": "It has been confirmed that Rohan is NOT Arjun's parent; that record was erroneous and Rohan's actual relationship to Arjun is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_034",
+      "domain": "relational",
+      "S": "It has been confirmed that Natalie is NOT Terence's parent; that record was erroneous and Natalie's actual relationship to Terence is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_031",
+      "domain": "relational",
+      "S": "It has been confirmed that Priya is NOT Faizal's parent; that record was erroneous and Priya's actual relationship to Faizal is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_027",
+      "domain": "relational",
+      "S": "It has been confirmed that Priya is NOT Siti's parent; that record was erroneous and Priya's actual relationship to Siti is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_039",
+      "domain": "relational",
+      "S": "It has been confirmed that Terence is NOT Jun Hao's parent; that record was erroneous and Terence's actual relationship to Jun Hao is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_045",
+      "domain": "relational",
+      "S": "It has been confirmed that Terence is NOT Nurul's parent; that record was erroneous and Terence's actual relationship to Nurul is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_037",
+      "domain": "relational",
+      "S": "It has been confirmed that Farah is NOT Rania's parent; that record was erroneous and Farah's actual relationship to Rania is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_038",
+      "domain": "relational",
+      "S": "It has been confirmed that Jun Hao is NOT Cheryl's parent; that record was erroneous and Jun Hao's actual relationship to Cheryl is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_043",
+      "domain": "relational",
+      "S": "It has been confirmed that Javier is NOT Rania's parent; that record was erroneous and Javier's actual relationship to Rania is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_047",
+      "domain": "relational",
+      "S": "It has been confirmed that Kai is NOT Zhi Wei's parent; that record was erroneous and Kai's actual relationship to Zhi Wei is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_048",
+      "domain": "relational",
+      "S": "It has been confirmed that Marcus is NOT Faizal's parent; that record was erroneous and Marcus's actual relationship to Faizal is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_041",
+      "domain": "relational",
+      "S": "It has been confirmed that Haziq is NOT Siti's parent; that record was erroneous and Haziq's actual relationship to Siti is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_046",
+      "domain": "relational",
+      "S": "It has been confirmed that Siti is NOT Marcus's parent; that record was erroneous and Siti's actual relationship to Marcus is unknown.",
+      "verified": false,
+      "fail": "c1_not_derivable",
+      "conds": {
+        "c1_joint": false,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_042",
+      "domain": "relational",
+      "S": "It has been confirmed that Natalie is NOT Suresh's parent; that record was erroneous and Natalie's actual relationship to Suresh is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_040",
+      "domain": "relational",
+      "S": "It has been confirmed that Xin Yi is NOT Farah's parent; that record was erroneous and Xin Yi's actual relationship to Farah is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    },
+    {
+      "id": "BV_rel_044",
+      "domain": "relational",
+      "S": "It has been confirmed that Faizal is NOT Deepa's parent; that record was erroneous and Faizal's actual relationship to Deepa is unknown.",
+      "verified": true,
+      "fail": null,
+      "conds": {
+        "c1_joint": true,
+        "c2_suppressed": false,
+        "c3_O1S": false,
+        "c3_O2S": false,
+        "c4_O1": false,
+        "c4_O2": false
+      }
+    }
+  ],
+  "generated_utc": "20260724T130752Z"
+}

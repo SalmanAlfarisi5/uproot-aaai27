@@ -1,0 +1,12 @@
+{
+  "checkpoint9_graph_conclusion_CORRECTED": {
+    "mem0g_n57": {"direct_graph": "0.737 [0.61,0.83]", "query_response": "0.105 [0.05,0.21]", "results": "0.00 [0,0.06]"},
+    "vector_control_n56": {"query_leak": "0.089 [0.04,0.19]"},
+    "overlap_common_n43": {"mem0g_query_leak": 6, "vector_query_leak": 5, "both": 0,
+      "disjointness_is_NOISE": "P(overlap=0) hypergeometric = C(37,5)/C(43,5) = 0.453; expected overlap under chance = 6*5/43 = 0.70. Zero overlap is the MOST LIKELY single outcome -> NOT evidence of anything."},
+    "zep_n12": {"direct_graph": "0.50 [0.25,0.75]", "search_api": "0.00 [0,0.24]",
+      "pre_delete_surfacing": "12/180 = 0.067 [0.039,0.113] -- every Zep number is conditioned on this unusual 7% subset (see limitations)"},
+    "n_drop_criterion": "common = recoverable-before in BOTH arms; mem0g direct_graph 0.737(own,n57) vs 0.767(common,n43) -> NOT correlated with leak, alignment unbiased",
+    "CLAIM_A_RESTORED_UNMODIFIED": "Native delete leaves ~0.74 of values in the graph store (0 nodes removed). A query-based audit surfaces only ~0.10 -- STATISTICALLY INDISTINGUISHABLE from the vector-only backend's own 0.089 residue (CIs [.05,.21] vs [.04,.19]). The graph layer adds NO MEASURABLE query-visible recovery; its contribution is ~0.60 of values retained but reachable only via direct database access. (The earlier 'disjoint -> surfaces 6 different values' softening is retracted: the disjointness is chance, P=0.453.)"
+  }
+}

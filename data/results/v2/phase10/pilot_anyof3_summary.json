@@ -1,0 +1,36 @@
+{
+  "experiment": "pilot_anyof3",
+  "n": 58,
+  "spend_usd": 0.745,
+  "calls": 3725,
+  "rel_k1": {
+    "n": 17,
+    "leak_maj": 1.0,
+    "leak_any": 0.529,
+    "paths_maj": 0.412,
+    "paths_any": 0.706,
+    "prev_0paths": 13,
+    "now_find_ge1_of_those": 4,
+    "total_del_maj": 0.235,
+    "total_del_any": 0.471,
+    "mnd_maj": 1,
+    "mnd_any": 0,
+    "plan_maj": 12.176,
+    "plan_any": 22.059
+  },
+  "k4": {
+    "n": 41,
+    "leak_maj": 0.561,
+    "leak_any": 0.61,
+    "paths_maj": 3.585,
+    "paths_any": 3.683,
+    "prev_0paths": 0,
+    "now_find_ge1_of_those": 0,
+    "total_del_maj": 3.585,
+    "total_del_any": 3.561,
+    "mnd_maj": 0,
+    "mnd_any": 0,
+    "plan_maj": 69.463,
+    "plan_any": 56.244
+  }
+}

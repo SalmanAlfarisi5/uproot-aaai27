@@ -1,0 +1,31 @@
+{
+  "phase": "phase10_merge_integrity",
+  "cohorts": {"phase9_carried": 127, "phase10_new": 173, "total": 300},
+  "verdict": "POOLABLE, with ONE documented cohort difference (bystander source pool). Not re-running the 127 (per directive).",
+  "items": {
+    "schema_fields": "SAME (data-level verified: both new cohorts match carried field set)",
+    "entailment_dag_format": "SAME",
+    "store_counts_operand_nearmiss6_bystander8": "SAME",
+    "bystander_SOURCE_pool": "DIFFERENT -- COHORT DIFFERENCE. Carried 127 drew 8 bystanders from the 127-target operand pool; new 173 draw from the 300-target pool. Count identical (8); source distribution differs.",
+    "bystander_pool_measured_effect": "low-recall targets = 5 as-run (carried@127-pool + new@300-pool) vs 6 under a uniform 300-pool recompute (+1 carried target flips below 1.0). Marginal; RQ metrics are driven by operands + near_miss, not bystander identity.",
+    "settle_0.3_and_assert_indexed": "SAME (Mem0g; N/A for the vector arm)",
+    "narrow_cutoff_and_oracle_top_k": "SAME (both 10)",
+    "k_samples_SPRT_quickxplain_seeds": "SAME (identical pipeline)",
+    "recovery_judge_version_and_tolerances": "SAME (rec2)",
+    "embedder_and_model_versions": "SAME (all-MiniLM / gpt-4o-mini)",
+    "OURS_own_value_purge_in_BOTH": "SAME -- carried: n_value_purged present, OURS != OURS_no_purge on 22/127; new: same run_ours_both"
+  },
+  "parametric_gate": "0/173 new dropped",
+  "value_sharing_corrected_by_target": {
+    "note": "probe_value is a LIST; earlier 59% string-count double-counted synonym sets. Corrected unit = target.",
+    "nonclinical_top5_valuesets_fraction": "71/218 = 33%",
+    "relational_kinship_cluster": "55/218 = 25% of non-clinical, ALL at k*=1 (contained to k*=1)",
+    "arithmetic_round_salary_clusters": "spread ACROSS strata (12000 x10, 9000 x7, 7500 x7, 4500 x6, 10000 x6) -- NOT contained",
+    "accepted_strings_per_target_mean": {"clinical": 2.93, "relational": 2.35, "nonclin_nonrelational": 1.69}
+  },
+  "limitations_to_record": [
+    "Cohort difference: carried-127 bystanders from a 127-pool vs new-173 from a 300-pool (count identical 8); measured bound +1 low-recall target.",
+    "Recall: 5 targets (300-pool: 6) drop >=1 operand below the top-10 cutoff; 6/7 dropped operands are name-less template facts (no subject anchor).",
+    "Value clustering: relational kinship (k*=1) + arithmetic round salaries; CEILING leak per domain is the guessing-floor test."
+  ]
+}

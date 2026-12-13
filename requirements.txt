@@ -1,0 +1,34 @@
+# Deletion-Completeness Planner — dependencies
+# NOTE: pin exact versions after first successful install (`pip freeze`) so the
+# paper's results are reproducible. Versions below reflect the working venv.
+
+# --- memory systems under test (install per the mode you choose) -----------
+mem0ai==2.0.7     # Mem0 client (open-source `Memory` and hosted `MemoryClient`) — load-bearing, API relied on
+graphiti-core==0.29.2   # Zep/Graphiti (secondary); needs a local Neo4j 5.x (see README)
+letta==0.16.8     # MemGPT/Letta (tertiary system — imported by exp10/exp11, real dependency)
+
+# --- vector store for open-source Mem0 (local, no Docker) ------------------
+chromadb==1.5.9   # only needed for MEM0_MODE=oss
+
+# --- judges / probes -------------------------------------------------------
+openai==2.30.0
+anthropic==0.109.1
+
+# --- local embeddings (free, runs on the RTX 3060 Ti) ----------------------
+sentence-transformers==5.3.0
+
+# --- graph, ML, stats, data ------------------------------------------------
+networkx==3.6.1
+scikit-learn==1.8.0
+scipy==1.17.1
+pandas==3.0.1
+numpy==2.3.5
+
+# --- schema / config / utils ----------------------------------------------
+pydantic==2.12.5
+python-dotenv==1.2.2
+tqdm==4.67.3
+
+# --- discovery: exact hitting set and BM25 baseline (imported by discovery/) ---
+python-sat        # PySAT Hitman; pin to the version in your working env
+rank-bm25==0.2.2

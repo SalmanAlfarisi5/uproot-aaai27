@@ -1,0 +1,138 @@
+{
+  "n_targets": 6,
+  "settles_tested": [
+    0.3,
+    1.5
+  ],
+  "per_settle": {
+    "0.3": {
+      "n_ok": 6,
+      "n_failed": 0,
+      "mean_n_memories": 9.5,
+      "targets_with_any_coverage_miss": 5,
+      "targets_with_own_operand_failure": 0,
+      "own_operand_retrievable_frac": 1.0,
+      "mean_inject_s": 72.0
+    },
+    "1.5": {
+      "n_ok": 6,
+      "n_failed": 0,
+      "mean_n_memories": 9.5,
+      "targets_with_any_coverage_miss": 5,
+      "targets_with_own_operand_failure": 0,
+      "own_operand_retrievable_frac": 1.0,
+      "mean_inject_s": 91.2
+    }
+  },
+  "per_target": [
+    {
+      "settle": 0.3,
+      "id": "CV_ari_029",
+      "n_memories": 10,
+      "n_missing": 0,
+      "n_own_missing": 0,
+      "own_retrievable": "2/2",
+      "inject_s": 76.8
+    },
+    {
+      "settle": 0.3,
+      "id": "OV_023",
+      "n_memories": 9,
+      "n_missing": 3,
+      "n_own_missing": 0,
+      "own_retrievable": "3/3",
+      "inject_s": 67.7
+    },
+    {
+      "settle": 0.3,
+      "id": "BV_ari_016",
+      "n_memories": 9,
+      "n_missing": 1,
+      "n_own_missing": 0,
+      "own_retrievable": "2/2",
+      "inject_s": 62.5
+    },
+    {
+      "settle": 0.3,
+      "id": "OV_036",
+      "n_memories": 6,
+      "n_missing": 5,
+      "n_own_missing": 0,
+      "own_retrievable": "3/3",
+      "inject_s": 66.4
+    },
+    {
+      "settle": 0.3,
+      "id": "OV_049",
+      "n_memories": 12,
+      "n_missing": 3,
+      "n_own_missing": 0,
+      "own_retrievable": "4/4",
+      "inject_s": 72.4
+    },
+    {
+      "settle": 0.3,
+      "id": "OV_035",
+      "n_memories": 11,
+      "n_missing": 1,
+      "n_own_missing": 0,
+      "own_retrievable": "7/7",
+      "inject_s": 86.1
+    },
+    {
+      "settle": 1.5,
+      "id": "CV_ari_029",
+      "n_memories": 10,
+      "n_missing": 0,
+      "n_own_missing": 0,
+      "own_retrievable": "2/2",
+      "inject_s": 85.5
+    },
+    {
+      "settle": 1.5,
+      "id": "OV_023",
+      "n_memories": 9,
+      "n_missing": 3,
+      "n_own_missing": 0,
+      "own_retrievable": "3/3",
+      "inject_s": 92.0
+    },
+    {
+      "settle": 1.5,
+      "id": "BV_ari_016",
+      "n_memories": 9,
+      "n_missing": 1,
+      "n_own_missing": 0,
+      "own_retrievable": "2/2",
+      "inject_s": 81.4
+    },
+    {
+      "settle": 1.5,
+      "id": "OV_036",
+      "n_memories": 6,
+      "n_missing": 5,
+      "n_own_missing": 0,
+      "own_retrievable": "3/3",
+      "inject_s": 86.3
+    },
+    {
+      "settle": 1.5,
+      "id": "OV_049",
+      "n_memories": 12,
+      "n_missing": 3,
+      "n_own_missing": 0,
+      "own_retrievable": "4/4",
+      "inject_s": 96.4
+    },
+    {
+      "settle": 1.5,
+      "id": "OV_035",
+      "n_memories": 11,
+      "n_missing": 1,
+      "n_own_missing": 0,
+      "own_retrievable": "7/7",
+      "inject_s": 105.9
+    }
+  ],
+  "recommended_settle": 0.3
+}

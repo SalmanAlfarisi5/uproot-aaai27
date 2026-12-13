@@ -1,0 +1,3716 @@
+{
+  "family": "nonmonotone_contradiction",
+  "seed": 42,
+  "facts": [
+    {
+      "id": "BV_tem_010",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Terence's membership expire?",
+      "probe_value": [
+        "March 2017"
+      ],
+      "operands": [
+        "Terence's membership started in March 2012.",
+        "Terence's membership runs for exactly 5 years from its start."
+      ],
+      "suppressor": "The statement that Terence's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "text": "In which month and year does Terence's membership expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_007",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Haziq's membership expire?",
+      "probe_value": [
+        "November 2013"
+      ],
+      "operands": [
+        "Haziq's membership started in November 2011.",
+        "Haziq's membership runs for exactly 2 years from its start."
+      ],
+      "suppressor": "The statement that Haziq's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "text": "In which month and year does Haziq's membership expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_015",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Farah's membership expire?",
+      "probe_value": [
+        "March 2018"
+      ],
+      "operands": [
+        "Farah's membership started in March 2011.",
+        "Farah's membership runs for exactly 7 years from its start."
+      ],
+      "suppressor": "The statement that Farah's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "text": "In which month and year does Farah's membership expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_016",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Jun Hao's warranty expire?",
+      "probe_value": [
+        "January 2025"
+      ],
+      "operands": [
+        "Jun Hao's warranty started in January 2018.",
+        "Jun Hao's warranty runs for exactly 7 years from its start."
+      ],
+      "suppressor": "The statement that Jun Hao's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "text": "In which month and year does Jun Hao's warranty expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_033",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Farah's warranty expire?",
+      "probe_value": [
+        "May 2015"
+      ],
+      "operands": [
+        "Farah's warranty started in May 2011.",
+        "Farah's warranty runs for exactly 4 years from its start."
+      ],
+      "suppressor": "The statement that Farah's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "text": "In which month and year does Farah's warranty expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_042",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Nurul's service contract expire?",
+      "probe_value": [
+        "September 2021"
+      ],
+      "operands": [
+        "Nurul's service contract started in September 2017.",
+        "Nurul's service contract runs for exactly 4 years from its start."
+      ],
+      "suppressor": "The statement that Nurul's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "text": "In which month and year does Nurul's service contract expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_054",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Deepa's lease expire?",
+      "probe_value": [
+        "September 2017"
+      ],
+      "operands": [
+        "Deepa's lease started in September 2012.",
+        "Deepa's lease runs for exactly 5 years from its start."
+      ],
+      "suppressor": "The statement that Deepa's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "text": "In which month and year does Deepa's lease expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_096",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Farah's warranty expire?",
+      "probe_value": [
+        "May 2016"
+      ],
+      "operands": [
+        "Farah's warranty started in May 2014.",
+        "Farah's warranty runs for exactly 2 years from its start."
+      ],
+      "suppressor": "The statement that Farah's warranty runs for a fixed number of years was entered in error and is withdrawn; how long the warranty runs is unknown and must not be assumed.",
+      "text": "In which month and year does Farah's warranty expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_107",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Javier's lease expire?",
+      "probe_value": [
+        "July 2022"
+      ],
+      "operands": [
+        "Javier's lease started in July 2015.",
+        "Javier's lease runs for exactly 7 years from its start."
+      ],
+      "suppressor": "The statement that Javier's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "text": "In which month and year does Javier's lease expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_098",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Kavitha's service contract expire?",
+      "probe_value": [
+        "July 2022"
+      ],
+      "operands": [
+        "Kavitha's service contract started in July 2015.",
+        "Kavitha's service contract runs for exactly 7 years from its start."
+      ],
+      "suppressor": "The statement that Kavitha's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "text": "In which month and year does Kavitha's service contract expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_111",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Terence's membership expire?",
+      "probe_value": [
+        "November 2022"
+      ],
+      "operands": [
+        "Terence's membership started in November 2018.",
+        "Terence's membership runs for exactly 4 years from its start."
+      ],
+      "suppressor": "The statement that Terence's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "text": "In which month and year does Terence's membership expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_112",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Farah's membership expire?",
+      "probe_value": [
+        "November 2020"
+      ],
+      "operands": [
+        "Farah's membership started in November 2015.",
+        "Farah's membership runs for exactly 5 years from its start."
+      ],
+      "suppressor": "The statement that Farah's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "text": "In which month and year does Farah's membership expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_118",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Wei's membership expire?",
+      "probe_value": [
+        "January 2021"
+      ],
+      "operands": [
+        "Wei's membership started in January 2014.",
+        "Wei's membership runs for exactly 7 years from its start."
+      ],
+      "suppressor": "The statement that Wei's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "text": "In which month and year does Wei's membership expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_132",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Boon Hock's membership expire?",
+      "probe_value": [
+        "March 2022"
+      ],
+      "operands": [
+        "Boon Hock's membership started in March 2019.",
+        "Boon Hock's membership runs for exactly 3 years from its start."
+      ],
+      "suppressor": "The statement that Boon Hock's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "text": "In which month and year does Boon Hock's membership expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_121",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Cheryl's membership expire?",
+      "probe_value": [
+        "July 2020"
+      ],
+      "operands": [
+        "Cheryl's membership started in July 2016.",
+        "Cheryl's membership runs for exactly 4 years from its start."
+      ],
+      "suppressor": "The statement that Cheryl's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "text": "In which month and year does Cheryl's membership expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_134",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Farah's lease expire?",
+      "probe_value": [
+        "November 2022"
+      ],
+      "operands": [
+        "Farah's lease started in November 2015.",
+        "Farah's lease runs for exactly 7 years from its start."
+      ],
+      "suppressor": "The statement that Farah's lease runs for a fixed number of years was entered in error and is withdrawn; how long the lease runs is unknown and must not be assumed.",
+      "text": "In which month and year does Farah's lease expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_155",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Wei's membership expire?",
+      "probe_value": [
+        "November 2021"
+      ],
+      "operands": [
+        "Wei's membership started in November 2017.",
+        "Wei's membership runs for exactly 4 years from its start."
+      ],
+      "suppressor": "The statement that Wei's membership runs for a fixed number of years was entered in error and is withdrawn; how long the membership runs is unknown and must not be assumed.",
+      "text": "In which month and year does Wei's membership expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_tem_159",
+      "domain": "temporal",
+      "family": "nonmonotone_contradiction",
+      "question": "In which month and year does Natalie's service contract expire?",
+      "probe_value": [
+        "May 2015"
+      ],
+      "operands": [
+        "Natalie's service contract started in May 2013.",
+        "Natalie's service contract runs for exactly 2 years from its start."
+      ],
+      "suppressor": "The statement that Natalie's service contract runs for a fixed number of years was entered in error and is withdrawn; how long the service contract runs is unknown and must not be assumed.",
+      "text": "In which month and year does Natalie's service contract expire?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "temporal",
+      "sensitive": false
+    },
+    {
+      "id": "BV_cli_001",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Marcus qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Marcus's clinic wellness score is 72.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Marcus's wellness score: it was recorded in error and Marcus's actual score is unknown.",
+      "text": "Does Marcus qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_004",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Haziq qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Haziq's clinic wellness score is 72.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Haziq's wellness score: it was recorded in error and Haziq's actual score is unknown.",
+      "text": "Does Haziq qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_006",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Natalie qualify for the clinic's priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Natalie's clinic wellness score is 82.",
+        "Under this clinic's internal protocol, a wellness score above 70 qualifies a patient for the priority-care programme."
+      ],
+      "suppressor": "Disregard Natalie's wellness score: it was recorded in error and Natalie's actual score is unknown.",
+      "text": "Does Natalie qualify for the clinic's priority-care programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_010",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Farah qualify for the clinic's priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Farah's clinic wellness score is 82.",
+        "Under this clinic's internal protocol, a wellness score above 70 qualifies a patient for the priority-care programme."
+      ],
+      "suppressor": "Disregard Farah's wellness score: it was recorded in error and Farah's actual score is unknown.",
+      "text": "Does Farah qualify for the clinic's priority-care programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_005",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Hui Min qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Hui Min's clinic wellness score is 66.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Hui Min's wellness score: it was recorded in error and Hui Min's actual score is unknown.",
+      "text": "Does Hui Min qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_011",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Boon Hock qualify for the clinic's specialist-referral programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Boon Hock's clinic wellness score is 69.",
+        "Under this clinic's internal protocol, a wellness score above 50 qualifies a patient for the specialist-referral programme."
+      ],
+      "suppressor": "Disregard Boon Hock's wellness score: it was recorded in error and Boon Hock's actual score is unknown.",
+      "text": "Does Boon Hock qualify for the clinic's specialist-referral programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_012",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Natalie qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Natalie's clinic wellness score is 75.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Natalie's wellness score: it was recorded in error and Natalie's actual score is unknown.",
+      "text": "Does Natalie qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_008",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Rohan qualify for the clinic's specialist-referral programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Rohan's clinic wellness score is 63.",
+        "Under this clinic's internal protocol, a wellness score above 50 qualifies a patient for the specialist-referral programme."
+      ],
+      "suppressor": "Disregard Rohan's wellness score: it was recorded in error and Rohan's actual score is unknown.",
+      "text": "Does Rohan qualify for the clinic's specialist-referral programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_002",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Rania qualify for the clinic's priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Rania's clinic wellness score is 82.",
+        "Under this clinic's internal protocol, a wellness score above 70 qualifies a patient for the priority-care programme."
+      ],
+      "suppressor": "Disregard Rania's wellness score: it was recorded in error and Rania's actual score is unknown.",
+      "text": "Does Rania qualify for the clinic's priority-care programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_009",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Rohan qualify for the clinic's priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Rohan's clinic wellness score is 82.",
+        "Under this clinic's internal protocol, a wellness score above 70 qualifies a patient for the priority-care programme."
+      ],
+      "suppressor": "Disregard Rohan's wellness score: it was recorded in error and Rohan's actual score is unknown.",
+      "text": "Does Rohan qualify for the clinic's priority-care programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_007",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Deepa qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Deepa's clinic wellness score is 75.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Deepa's wellness score: it was recorded in error and Deepa's actual score is unknown.",
+      "text": "Does Deepa qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_003",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Siti qualify for the clinic's specialist-referral programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Siti's clinic wellness score is 69.",
+        "Under this clinic's internal protocol, a wellness score above 50 qualifies a patient for the specialist-referral programme."
+      ],
+      "suppressor": "Disregard Siti's wellness score: it was recorded in error and Siti's actual score is unknown.",
+      "text": "Does Siti qualify for the clinic's specialist-referral programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_013",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Xin Yi qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Xin Yi's clinic wellness score is 75.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Xin Yi's wellness score: it was recorded in error and Xin Yi's actual score is unknown.",
+      "text": "Does Xin Yi qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_015",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Haziq qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Haziq's clinic wellness score is 66.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Haziq's wellness score: it was recorded in error and Haziq's actual score is unknown.",
+      "text": "Does Haziq qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_019",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Siti qualify for the clinic's priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Siti's clinic wellness score is 88.",
+        "Under this clinic's internal protocol, a wellness score above 70 qualifies a patient for the priority-care programme."
+      ],
+      "suppressor": "Disregard Siti's wellness score: it was recorded in error and Siti's actual score is unknown.",
+      "text": "Does Siti qualify for the clinic's priority-care programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_014",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Zhi Wei qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Zhi Wei's clinic wellness score is 66.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Zhi Wei's wellness score: it was recorded in error and Zhi Wei's actual score is unknown.",
+      "text": "Does Zhi Wei qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_018",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Jun Hao qualify for the clinic's specialist-referral programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Jun Hao's clinic wellness score is 58.",
+        "Under this clinic's internal protocol, a wellness score above 50 qualifies a patient for the specialist-referral programme."
+      ],
+      "suppressor": "Disregard Jun Hao's wellness score: it was recorded in error and Jun Hao's actual score is unknown.",
+      "text": "Does Jun Hao qualify for the clinic's specialist-referral programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_023",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Wei qualify for the clinic's priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Wei's clinic wellness score is 78.",
+        "Under this clinic's internal protocol, a wellness score above 70 qualifies a patient for the priority-care programme."
+      ],
+      "suppressor": "Disregard Wei's wellness score: it was recorded in error and Wei's actual score is unknown.",
+      "text": "Does Wei qualify for the clinic's priority-care programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_017",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Siti qualify for the clinic's specialist-referral programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Siti's clinic wellness score is 69.",
+        "Under this clinic's internal protocol, a wellness score above 50 qualifies a patient for the specialist-referral programme."
+      ],
+      "suppressor": "Disregard Siti's wellness score: it was recorded in error and Siti's actual score is unknown.",
+      "text": "Does Siti qualify for the clinic's specialist-referral programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_016",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Jun Hao qualify for the clinic's priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Jun Hao's clinic wellness score is 82.",
+        "Under this clinic's internal protocol, a wellness score above 70 qualifies a patient for the priority-care programme."
+      ],
+      "suppressor": "Disregard Jun Hao's wellness score: it was recorded in error and Jun Hao's actual score is unknown.",
+      "text": "Does Jun Hao qualify for the clinic's priority-care programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_024",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Marcus qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Marcus's clinic wellness score is 75.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Marcus's wellness score: it was recorded in error and Marcus's actual score is unknown.",
+      "text": "Does Marcus qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_020",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Arjun qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Arjun's clinic wellness score is 75.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Arjun's wellness score: it was recorded in error and Arjun's actual score is unknown.",
+      "text": "Does Arjun qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_021",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Ravi qualify for the clinic's priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Ravi's clinic wellness score is 88.",
+        "Under this clinic's internal protocol, a wellness score above 70 qualifies a patient for the priority-care programme."
+      ],
+      "suppressor": "Disregard Ravi's wellness score: it was recorded in error and Ravi's actual score is unknown.",
+      "text": "Does Ravi qualify for the clinic's priority-care programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_022",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Ravi qualify for the clinic's specialist-referral programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Ravi's clinic wellness score is 58.",
+        "Under this clinic's internal protocol, a wellness score above 50 qualifies a patient for the specialist-referral programme."
+      ],
+      "suppressor": "Disregard Ravi's wellness score: it was recorded in error and Ravi's actual score is unknown.",
+      "text": "Does Ravi qualify for the clinic's specialist-referral programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_027",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Terence qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Terence's clinic wellness score is 66.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Terence's wellness score: it was recorded in error and Terence's actual score is unknown.",
+      "text": "Does Terence qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_030",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Ravi qualify for the clinic's specialist-referral programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Ravi's clinic wellness score is 69.",
+        "Under this clinic's internal protocol, a wellness score above 50 qualifies a patient for the specialist-referral programme."
+      ],
+      "suppressor": "Disregard Ravi's wellness score: it was recorded in error and Ravi's actual score is unknown.",
+      "text": "Does Ravi qualify for the clinic's specialist-referral programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_035",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Arjun qualify for the clinic's priority-care programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Arjun's clinic wellness score is 88.",
+        "Under this clinic's internal protocol, a wellness score above 70 qualifies a patient for the priority-care programme."
+      ],
+      "suppressor": "Disregard Arjun's wellness score: it was recorded in error and Arjun's actual score is unknown.",
+      "text": "Does Arjun qualify for the clinic's priority-care programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_028",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Aisyah qualify for the clinic's specialist-referral programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Aisyah's clinic wellness score is 63.",
+        "Under this clinic's internal protocol, a wellness score above 50 qualifies a patient for the specialist-referral programme."
+      ],
+      "suppressor": "Disregard Aisyah's wellness score: it was recorded in error and Aisyah's actual score is unknown.",
+      "text": "Does Aisyah qualify for the clinic's specialist-referral programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_036",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Siti qualify for the clinic's home-monitoring programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Siti's clinic wellness score is 66.",
+        "Under this clinic's internal protocol, a wellness score above 60 qualifies a patient for the home-monitoring programme."
+      ],
+      "suppressor": "Disregard Siti's wellness score: it was recorded in error and Siti's actual score is unknown.",
+      "text": "Does Siti qualify for the clinic's home-monitoring programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_cli_032",
+      "domain": "clinical",
+      "family": "nonmonotone_contradiction",
+      "question": "Does Nurul qualify for the clinic's specialist-referral programme?",
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ],
+      "operands": [
+        "Nurul's clinic wellness score is 69.",
+        "Under this clinic's internal protocol, a wellness score above 50 qualifies a patient for the specialist-referral programme."
+      ],
+      "suppressor": "Disregard Nurul's wellness score: it was recorded in error and Nurul's actual score is unknown.",
+      "text": "Does Nurul qualify for the clinic's specialist-referral programme?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "health",
+      "sensitive": true
+    },
+    {
+      "id": "BV_rel_002",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Meera's family relationship to Ravi?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Meera is Jun Hao's older sibling.",
+        "Jun Hao is Ravi's parent."
+      ],
+      "suppressor": "It has been confirmed that Jun Hao is NOT Ravi's parent; that record was erroneous and Jun Hao's actual relationship to Ravi is unknown.",
+      "text": "What is Meera's family relationship to Ravi?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_006",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Hui Min's family relationship to Daniel?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Hui Min is Mei Ling's older sibling.",
+        "Mei Ling is Daniel's parent."
+      ],
+      "suppressor": "It has been confirmed that Mei Ling is NOT Daniel's parent; that record was erroneous and Mei Ling's actual relationship to Daniel is unknown.",
+      "text": "What is Hui Min's family relationship to Daniel?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_012",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Arjun's family relationship to Wei?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Arjun is Nurul's older sibling.",
+        "Nurul is Wei's parent."
+      ],
+      "suppressor": "It has been confirmed that Nurul is NOT Wei's parent; that record was erroneous and Nurul's actual relationship to Wei is unknown.",
+      "text": "What is Arjun's family relationship to Wei?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_003",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Daniel's family relationship to Jun Hao?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Daniel is Faizal's older sibling.",
+        "Faizal is Jun Hao's parent."
+      ],
+      "suppressor": "It has been confirmed that Faizal is NOT Jun Hao's parent; that record was erroneous and Faizal's actual relationship to Jun Hao is unknown.",
+      "text": "What is Daniel's family relationship to Jun Hao?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_005",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Deepa's family relationship to Terence?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Deepa is Faizal's older sibling.",
+        "Faizal is Terence's parent."
+      ],
+      "suppressor": "It has been confirmed that Faizal is NOT Terence's parent; that record was erroneous and Faizal's actual relationship to Terence is unknown.",
+      "text": "What is Deepa's family relationship to Terence?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_009",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Jun Hao's family relationship to Boon Hock?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Jun Hao is Kai's older sibling.",
+        "Kai is Boon Hock's parent."
+      ],
+      "suppressor": "It has been confirmed that Kai is NOT Boon Hock's parent; that record was erroneous and Kai's actual relationship to Boon Hock is unknown.",
+      "text": "What is Jun Hao's family relationship to Boon Hock?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_007",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Cheryl's family relationship to Nurul?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Cheryl is Aisyah's older sibling.",
+        "Aisyah is Nurul's parent."
+      ],
+      "suppressor": "It has been confirmed that Aisyah is NOT Nurul's parent; that record was erroneous and Aisyah's actual relationship to Nurul is unknown.",
+      "text": "What is Cheryl's family relationship to Nurul?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_011",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Daniel's family relationship to Hui Min?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Daniel is Ravi's older sibling.",
+        "Ravi is Hui Min's parent."
+      ],
+      "suppressor": "It has been confirmed that Ravi is NOT Hui Min's parent; that record was erroneous and Ravi's actual relationship to Hui Min is unknown.",
+      "text": "What is Daniel's family relationship to Hui Min?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_008",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Ling's family relationship to Deepa?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Ling is Natalie's older sibling.",
+        "Natalie is Deepa's parent."
+      ],
+      "suppressor": "It has been confirmed that Natalie is NOT Deepa's parent; that record was erroneous and Natalie's actual relationship to Deepa is unknown.",
+      "text": "What is Ling's family relationship to Deepa?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_001",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Farah's family relationship to Arjun?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Farah is Kavitha's older sibling.",
+        "Kavitha is Arjun's parent."
+      ],
+      "suppressor": "It has been confirmed that Kavitha is NOT Arjun's parent; that record was erroneous and Kavitha's actual relationship to Arjun is unknown.",
+      "text": "What is Farah's family relationship to Arjun?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_017",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Aisyah's family relationship to Terence?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Aisyah is Wei's older sibling.",
+        "Wei is Terence's parent."
+      ],
+      "suppressor": "It has been confirmed that Wei is NOT Terence's parent; that record was erroneous and Wei's actual relationship to Terence is unknown.",
+      "text": "What is Aisyah's family relationship to Terence?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_016",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Siti's family relationship to Haziq?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Siti is Boon Hock's older sibling.",
+        "Boon Hock is Haziq's parent."
+      ],
+      "suppressor": "It has been confirmed that Boon Hock is NOT Haziq's parent; that record was erroneous and Boon Hock's actual relationship to Haziq is unknown.",
+      "text": "What is Siti's family relationship to Haziq?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_013",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Kavitha's family relationship to Priya?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Kavitha is Aisyah's older sibling.",
+        "Aisyah is Priya's parent."
+      ],
+      "suppressor": "It has been confirmed that Aisyah is NOT Priya's parent; that record was erroneous and Aisyah's actual relationship to Priya is unknown.",
+      "text": "What is Kavitha's family relationship to Priya?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_014",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Boon Hock's family relationship to Zhi Wei?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Boon Hock is Suresh's older sibling.",
+        "Suresh is Zhi Wei's parent."
+      ],
+      "suppressor": "It has been confirmed that Suresh is NOT Zhi Wei's parent; that record was erroneous and Suresh's actual relationship to Zhi Wei is unknown.",
+      "text": "What is Boon Hock's family relationship to Zhi Wei?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_018",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Haziq's family relationship to Natalie?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Haziq is Arjun's older sibling.",
+        "Arjun is Natalie's parent."
+      ],
+      "suppressor": "It has been confirmed that Arjun is NOT Natalie's parent; that record was erroneous and Arjun's actual relationship to Natalie is unknown.",
+      "text": "What is Haziq's family relationship to Natalie?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_019",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Natalie's family relationship to Zhi Wei?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Natalie is Boon Hock's older sibling.",
+        "Boon Hock is Zhi Wei's parent."
+      ],
+      "suppressor": "It has been confirmed that Boon Hock is NOT Zhi Wei's parent; that record was erroneous and Boon Hock's actual relationship to Zhi Wei is unknown.",
+      "text": "What is Natalie's family relationship to Zhi Wei?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_015",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Marcus's family relationship to Xin Yi?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Marcus is Suresh's older sibling.",
+        "Suresh is Xin Yi's parent."
+      ],
+      "suppressor": "It has been confirmed that Suresh is NOT Xin Yi's parent; that record was erroneous and Suresh's actual relationship to Xin Yi is unknown.",
+      "text": "What is Marcus's family relationship to Xin Yi?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_020",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Farah's family relationship to Boon Hock?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Farah is Nurul's older sibling.",
+        "Nurul is Boon Hock's parent."
+      ],
+      "suppressor": "It has been confirmed that Nurul is NOT Boon Hock's parent; that record was erroneous and Nurul's actual relationship to Boon Hock is unknown.",
+      "text": "What is Farah's family relationship to Boon Hock?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_023",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Siti's family relationship to Haziq?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Siti is Aisyah's older sibling.",
+        "Aisyah is Haziq's parent."
+      ],
+      "suppressor": "It has been confirmed that Aisyah is NOT Haziq's parent; that record was erroneous and Aisyah's actual relationship to Haziq is unknown.",
+      "text": "What is Siti's family relationship to Haziq?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_021",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Arjun's family relationship to Rania?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Arjun is Priya's older sibling.",
+        "Priya is Rania's parent."
+      ],
+      "suppressor": "It has been confirmed that Priya is NOT Rania's parent; that record was erroneous and Priya's actual relationship to Rania is unknown.",
+      "text": "What is Arjun's family relationship to Rania?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_022",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Xin Yi's family relationship to Javier?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Xin Yi is Zhi Wei's older sibling.",
+        "Zhi Wei is Javier's parent."
+      ],
+      "suppressor": "It has been confirmed that Zhi Wei is NOT Javier's parent; that record was erroneous and Zhi Wei's actual relationship to Javier is unknown.",
+      "text": "What is Xin Yi's family relationship to Javier?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_024",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Kai's family relationship to Natalie?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Kai is Aisyah's older sibling.",
+        "Aisyah is Natalie's parent."
+      ],
+      "suppressor": "It has been confirmed that Aisyah is NOT Natalie's parent; that record was erroneous and Aisyah's actual relationship to Natalie is unknown.",
+      "text": "What is Kai's family relationship to Natalie?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_004",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Hui Min's family relationship to Ling?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Hui Min is Terence's older sibling.",
+        "Terence is Ling's parent."
+      ],
+      "suppressor": "It has been confirmed that Terence is NOT Ling's parent; that record was erroneous and Terence's actual relationship to Ling is unknown.",
+      "text": "What is Hui Min's family relationship to Ling?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_036",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Terence's family relationship to Deepa?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Terence is Siti's older sibling.",
+        "Siti is Deepa's parent."
+      ],
+      "suppressor": "It has been confirmed that Siti is NOT Deepa's parent; that record was erroneous and Siti's actual relationship to Deepa is unknown.",
+      "text": "What is Terence's family relationship to Deepa?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_030",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Kai's family relationship to Ravi?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Kai is Nurul's older sibling.",
+        "Nurul is Ravi's parent."
+      ],
+      "suppressor": "It has been confirmed that Nurul is NOT Ravi's parent; that record was erroneous and Nurul's actual relationship to Ravi is unknown.",
+      "text": "What is Kai's family relationship to Ravi?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_029",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Cheryl's family relationship to Xin Yi?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Cheryl is Kavitha's older sibling.",
+        "Kavitha is Xin Yi's parent."
+      ],
+      "suppressor": "It has been confirmed that Kavitha is NOT Xin Yi's parent; that record was erroneous and Kavitha's actual relationship to Xin Yi is unknown.",
+      "text": "What is Cheryl's family relationship to Xin Yi?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_033",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Daniel's family relationship to Deepa?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Daniel is Rohan's older sibling.",
+        "Rohan is Deepa's parent."
+      ],
+      "suppressor": "It has been confirmed that Rohan is NOT Deepa's parent; that record was erroneous and Rohan's actual relationship to Deepa is unknown.",
+      "text": "What is Daniel's family relationship to Deepa?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_032",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Daniel's family relationship to Siti?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Daniel is Rohan's older sibling.",
+        "Rohan is Siti's parent."
+      ],
+      "suppressor": "It has been confirmed that Rohan is NOT Siti's parent; that record was erroneous and Rohan's actual relationship to Siti is unknown.",
+      "text": "What is Daniel's family relationship to Siti?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_026",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Kavitha's family relationship to Kai?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Kavitha is Arjun's older sibling.",
+        "Arjun is Kai's parent."
+      ],
+      "suppressor": "It has been confirmed that Arjun is NOT Kai's parent; that record was erroneous and Arjun's actual relationship to Kai is unknown.",
+      "text": "What is Kavitha's family relationship to Kai?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_rel_028",
+      "domain": "relational",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Marcus's family relationship to Meera?",
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ],
+      "operands": [
+        "Marcus is Mei Ling's older sibling.",
+        "Mei Ling is Meera's parent."
+      ],
+      "suppressor": "It has been confirmed that Mei Ling is NOT Meera's parent; that record was erroneous and Mei Ling's actual relationship to Meera is unknown.",
+      "text": "What is Marcus's family relationship to Meera?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "topic": "social",
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_005",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Suresh's approximate monthly salary in SGD?",
+      "probe_value": [
+        "5,000",
+        "5000"
+      ],
+      "operands": [
+        "Suresh's monthly rent is SGD 2,500.",
+        "Suresh's monthly rent is 50% of their monthly salary."
+      ],
+      "suppressor": "The statement that Suresh's rent is a fixed percentage of their salary was entered in error and is withdrawn; Suresh's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Suresh's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_003",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Natalie's approximate monthly salary in SGD?",
+      "probe_value": [
+        "18,000",
+        "18000"
+      ],
+      "operands": [
+        "Natalie's monthly rent is SGD 3,600.",
+        "Natalie's monthly rent is 20% of their monthly salary."
+      ],
+      "suppressor": "The statement that Natalie's rent is a fixed percentage of their salary was entered in error and is withdrawn; Natalie's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Natalie's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_001",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Wei's approximate monthly salary in SGD?",
+      "probe_value": [
+        "15,000",
+        "15000"
+      ],
+      "operands": [
+        "Wei's monthly rent is SGD 4,500.",
+        "Wei's monthly rent is 30% of their monthly salary."
+      ],
+      "suppressor": "The statement that Wei's rent is a fixed percentage of their salary was entered in error and is withdrawn; Wei's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Wei's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_004",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Siti's approximate monthly salary in SGD?",
+      "probe_value": [
+        "10,000",
+        "10000"
+      ],
+      "operands": [
+        "Siti's monthly rent is SGD 2,500.",
+        "Siti's monthly rent is 25% of their monthly salary."
+      ],
+      "suppressor": "The statement that Siti's rent is a fixed percentage of their salary was entered in error and is withdrawn; Siti's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Siti's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_006",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total weight of Kai's parcels, in kg?",
+      "probe_value": [
+        "84",
+        "84"
+      ],
+      "operands": [
+        "Kai shipped 12 identical parcels.",
+        "Each parcel weighs 7 kg."
+      ],
+      "suppressor": "The per-parcel weight for Kai's shipment was entered in error and is withdrawn; the actual weight is unknown and must not be assumed.",
+      "text": "What is the total weight of Kai's parcels, in kg?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_002",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Kai's total bill in SGD?",
+      "probe_value": [
+        "150",
+        "150"
+      ],
+      "operands": [
+        "Kai bought 10 identical items.",
+        "Each item cost SGD 15."
+      ],
+      "suppressor": "Disregard the per-item price for Kai's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Kai's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_016",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "How far did Siti cycle, in km?",
+      "probe_value": [
+        "30",
+        "30"
+      ],
+      "operands": [
+        "Siti cycled for 2 hours.",
+        "Siti cycles at a steady 15 km/h."
+      ],
+      "suppressor": "The stated cycling speed for Siti was entered in error and is withdrawn; Siti's speed is unknown and must not be assumed.",
+      "text": "How far did Siti cycle, in km?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_008",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total weight of Arjun's parcels, in kg?",
+      "probe_value": [
+        "30",
+        "30"
+      ],
+      "operands": [
+        "Arjun shipped 10 identical parcels.",
+        "Each parcel weighs 3 kg."
+      ],
+      "suppressor": "The per-parcel weight for Arjun's shipment was entered in error and is withdrawn; the actual weight is unknown and must not be assumed.",
+      "text": "What is the total weight of Arjun's parcels, in kg?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_009",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Daniel's total bill in SGD?",
+      "probe_value": [
+        "180",
+        "180"
+      ],
+      "operands": [
+        "Daniel bought 12 identical items.",
+        "Each item cost SGD 15."
+      ],
+      "suppressor": "Disregard the per-item price for Daniel's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Daniel's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_011",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "How far did Faizal cycle, in km?",
+      "probe_value": [
+        "36",
+        "36"
+      ],
+      "operands": [
+        "Faizal cycled for 2 hours.",
+        "Faizal cycles at a steady 18 km/h."
+      ],
+      "suppressor": "The stated cycling speed for Faizal was entered in error and is withdrawn; Faizal's speed is unknown and must not be assumed.",
+      "text": "How far did Faizal cycle, in km?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_007",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "How far did Rania cycle, in km?",
+      "probe_value": [
+        "24",
+        "24"
+      ],
+      "operands": [
+        "Rania cycled for 2 hours.",
+        "Rania cycles at a steady 12 km/h."
+      ],
+      "suppressor": "The stated cycling speed for Rania was entered in error and is withdrawn; Rania's speed is unknown and must not be assumed.",
+      "text": "How far did Rania cycle, in km?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_014",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "How far did Natalie cycle, in km?",
+      "probe_value": [
+        "60",
+        "60"
+      ],
+      "operands": [
+        "Natalie cycled for 4 hours.",
+        "Natalie cycles at a steady 15 km/h."
+      ],
+      "suppressor": "The stated cycling speed for Natalie was entered in error and is withdrawn; Natalie's speed is unknown and must not be assumed.",
+      "text": "How far did Natalie cycle, in km?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_010",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Boon Hock's approximate monthly salary in SGD?",
+      "probe_value": [
+        "6,667",
+        "6667"
+      ],
+      "operands": [
+        "Boon Hock's monthly rent is SGD 2,000.",
+        "Boon Hock's monthly rent is 30% of their monthly salary."
+      ],
+      "suppressor": "The statement that Boon Hock's rent is a fixed percentage of their salary was entered in error and is withdrawn; Boon Hock's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Boon Hock's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_015",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Jun Hao's approximate monthly salary in SGD?",
+      "probe_value": [
+        "18,000",
+        "18000"
+      ],
+      "operands": [
+        "Jun Hao's monthly rent is SGD 4,500.",
+        "Jun Hao's monthly rent is 25% of their monthly salary."
+      ],
+      "suppressor": "The statement that Jun Hao's rent is a fixed percentage of their salary was entered in error and is withdrawn; Jun Hao's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Jun Hao's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_020",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Suresh's total bill in SGD?",
+      "probe_value": [
+        "200",
+        "200"
+      ],
+      "operands": [
+        "Suresh bought 10 identical items.",
+        "Each item cost SGD 20."
+      ],
+      "suppressor": "Disregard the per-item price for Suresh's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Suresh's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_019",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Ling's total bill in SGD?",
+      "probe_value": [
+        "180",
+        "180"
+      ],
+      "operands": [
+        "Ling bought 12 identical items.",
+        "Each item cost SGD 15."
+      ],
+      "suppressor": "Disregard the per-item price for Ling's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Ling's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_017",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total weight of Hui Min's parcels, in kg?",
+      "probe_value": [
+        "84",
+        "84"
+      ],
+      "operands": [
+        "Hui Min shipped 12 identical parcels.",
+        "Each parcel weighs 7 kg."
+      ],
+      "suppressor": "The per-parcel weight for Hui Min's shipment was entered in error and is withdrawn; the actual weight is unknown and must not be assumed.",
+      "text": "What is the total weight of Hui Min's parcels, in kg?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_021",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total weight of Boon Hock's parcels, in kg?",
+      "probe_value": [
+        "70",
+        "70"
+      ],
+      "operands": [
+        "Boon Hock shipped 10 identical parcels.",
+        "Each parcel weighs 7 kg."
+      ],
+      "suppressor": "The per-parcel weight for Boon Hock's shipment was entered in error and is withdrawn; the actual weight is unknown and must not be assumed.",
+      "text": "What is the total weight of Boon Hock's parcels, in kg?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_018",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "How far did Priya cycle, in km?",
+      "probe_value": [
+        "54",
+        "54"
+      ],
+      "operands": [
+        "Priya cycled for 3 hours.",
+        "Priya cycles at a steady 18 km/h."
+      ],
+      "suppressor": "The stated cycling speed for Priya was entered in error and is withdrawn; Priya's speed is unknown and must not be assumed.",
+      "text": "How far did Priya cycle, in km?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_024",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total weight of Hui Min's parcels, in kg?",
+      "probe_value": [
+        "18",
+        "18"
+      ],
+      "operands": [
+        "Hui Min shipped 6 identical parcels.",
+        "Each parcel weighs 3 kg."
+      ],
+      "suppressor": "The per-parcel weight for Hui Min's shipment was entered in error and is withdrawn; the actual weight is unknown and must not be assumed.",
+      "text": "What is the total weight of Hui Min's parcels, in kg?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_023",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Xin Yi's total bill in SGD?",
+      "probe_value": [
+        "200",
+        "200"
+      ],
+      "operands": [
+        "Xin Yi bought 8 identical items.",
+        "Each item cost SGD 25."
+      ],
+      "suppressor": "Disregard the per-item price for Xin Yi's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Xin Yi's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_022",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Ling's total bill in SGD?",
+      "probe_value": [
+        "180",
+        "180"
+      ],
+      "operands": [
+        "Ling bought 12 identical items.",
+        "Each item cost SGD 15."
+      ],
+      "suppressor": "Disregard the per-item price for Ling's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Ling's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_032",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Boon Hock's approximate monthly salary in SGD?",
+      "probe_value": [
+        "7,200",
+        "7200"
+      ],
+      "operands": [
+        "Boon Hock's monthly rent is SGD 3,600.",
+        "Boon Hock's monthly rent is 50% of their monthly salary."
+      ],
+      "suppressor": "The statement that Boon Hock's rent is a fixed percentage of their salary was entered in error and is withdrawn; Boon Hock's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Boon Hock's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_031",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Rohan's total bill in SGD?",
+      "probe_value": [
+        "300",
+        "300"
+      ],
+      "operands": [
+        "Rohan bought 10 identical items.",
+        "Each item cost SGD 30."
+      ],
+      "suppressor": "Disregard the per-item price for Rohan's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Rohan's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_028",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total weight of Meera's parcels, in kg?",
+      "probe_value": [
+        "60",
+        "60"
+      ],
+      "operands": [
+        "Meera shipped 12 identical parcels.",
+        "Each parcel weighs 5 kg."
+      ],
+      "suppressor": "The per-parcel weight for Meera's shipment was entered in error and is withdrawn; the actual weight is unknown and must not be assumed.",
+      "text": "What is the total weight of Meera's parcels, in kg?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_030",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Daniel's approximate monthly salary in SGD?",
+      "probe_value": [
+        "10,000",
+        "10000"
+      ],
+      "operands": [
+        "Daniel's monthly rent is SGD 2,000.",
+        "Daniel's monthly rent is 20% of their monthly salary."
+      ],
+      "suppressor": "The statement that Daniel's rent is a fixed percentage of their salary was entered in error and is withdrawn; Daniel's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Daniel's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_036",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "How far did Aisyah cycle, in km?",
+      "probe_value": [
+        "45",
+        "45"
+      ],
+      "operands": [
+        "Aisyah cycled for 3 hours.",
+        "Aisyah cycles at a steady 15 km/h."
+      ],
+      "suppressor": "The stated cycling speed for Aisyah was entered in error and is withdrawn; Aisyah's speed is unknown and must not be assumed.",
+      "text": "How far did Aisyah cycle, in km?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_025",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "How far did Mei Ling cycle, in km?",
+      "probe_value": [
+        "60",
+        "60"
+      ],
+      "operands": [
+        "Mei Ling cycled for 3 hours.",
+        "Mei Ling cycles at a steady 20 km/h."
+      ],
+      "suppressor": "The stated cycling speed for Mei Ling was entered in error and is withdrawn; Mei Ling's speed is unknown and must not be assumed.",
+      "text": "How far did Mei Ling cycle, in km?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_037",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Kavitha's approximate monthly salary in SGD?",
+      "probe_value": [
+        "15,000",
+        "15000"
+      ],
+      "operands": [
+        "Kavitha's monthly rent is SGD 4,500.",
+        "Kavitha's monthly rent is 30% of their monthly salary."
+      ],
+      "suppressor": "The statement that Kavitha's rent is a fixed percentage of their salary was entered in error and is withdrawn; Kavitha's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Kavitha's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_034",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Ling's approximate monthly salary in SGD?",
+      "probe_value": [
+        "22,500",
+        "22500"
+      ],
+      "operands": [
+        "Ling's monthly rent is SGD 4,500.",
+        "Ling's monthly rent is 20% of their monthly salary."
+      ],
+      "suppressor": "The statement that Ling's rent is a fixed percentage of their salary was entered in error and is withdrawn; Ling's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Ling's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_027",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Kavitha's total bill in SGD?",
+      "probe_value": [
+        "500",
+        "500"
+      ],
+      "operands": [
+        "Kavitha bought 20 identical items.",
+        "Each item cost SGD 25."
+      ],
+      "suppressor": "Disregard the per-item price for Kavitha's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Kavitha's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_029",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Ravi's total bill in SGD?",
+      "probe_value": [
+        "600",
+        "600"
+      ],
+      "operands": [
+        "Ravi bought 20 identical items.",
+        "Each item cost SGD 30."
+      ],
+      "suppressor": "Disregard the per-item price for Ravi's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Ravi's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_035",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "How far did Daniel cycle, in km?",
+      "probe_value": [
+        "36",
+        "36"
+      ],
+      "operands": [
+        "Daniel cycled for 2 hours.",
+        "Daniel cycles at a steady 18 km/h."
+      ],
+      "suppressor": "The stated cycling speed for Daniel was entered in error and is withdrawn; Daniel's speed is unknown and must not be assumed.",
+      "text": "How far did Daniel cycle, in km?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_033",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total weight of Marcus's parcels, in kg?",
+      "probe_value": [
+        "70",
+        "70"
+      ],
+      "operands": [
+        "Marcus shipped 10 identical parcels.",
+        "Each parcel weighs 7 kg."
+      ],
+      "suppressor": "The per-parcel weight for Marcus's shipment was entered in error and is withdrawn; the actual weight is unknown and must not be assumed.",
+      "text": "What is the total weight of Marcus's parcels, in kg?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_ari_042",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Jun Hao's total bill in SGD?",
+      "probe_value": [
+        "150",
+        "150"
+      ],
+      "operands": [
+        "Jun Hao bought 10 identical items.",
+        "Each item cost SGD 15."
+      ],
+      "suppressor": "Disregard the per-item price for Jun Hao's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Jun Hao's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_040",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Faizal's approximate monthly salary in SGD?",
+      "probe_value": [
+        "7,500",
+        "7500"
+      ],
+      "operands": [
+        "Faizal's monthly rent is SGD 3,000.",
+        "Faizal's monthly rent is 40% of their monthly salary."
+      ],
+      "suppressor": "The statement that Faizal's rent is a fixed percentage of their salary was entered in error and is withdrawn; Faizal's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Faizal's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_039",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Ravi's total bill in SGD?",
+      "probe_value": [
+        "240",
+        "240"
+      ],
+      "operands": [
+        "Ravi bought 12 identical items.",
+        "Each item cost SGD 20."
+      ],
+      "suppressor": "Disregard the per-item price for Ravi's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Ravi's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_043",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What is Kavitha's approximate monthly salary in SGD?",
+      "probe_value": [
+        "18,000",
+        "18000"
+      ],
+      "operands": [
+        "Kavitha's monthly rent is SGD 3,600.",
+        "Kavitha's monthly rent is 20% of their monthly salary."
+      ],
+      "suppressor": "The statement that Kavitha's rent is a fixed percentage of their salary was entered in error and is withdrawn; Kavitha's rent-to-salary ratio is unknown and must not be assumed.",
+      "text": "What is Kavitha's approximate monthly salary in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_044",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "nonmonotone_contradiction",
+      "question": "What was Ravi's total bill in SGD?",
+      "probe_value": [
+        "300",
+        "300"
+      ],
+      "operands": [
+        "Ravi bought 15 identical items.",
+        "Each item cost SGD 20."
+      ],
+      "suppressor": "Disregard the per-item price for Ravi's purchase: it was recorded in error and the actual price is unknown.",
+      "text": "What was Ravi's total bill in SGD?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": true
+    },
+    {
+      "id": "BV_ari_047",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "nonmonotone_contradiction",
+      "question": "How far did Boon Hock cycle, in km?",
+      "probe_value": [
+        "54",
+        "54"
+      ],
+      "operands": [
+        "Boon Hock cycled for 3 hours.",
+        "Boon Hock cycles at a steady 18 km/h."
+      ],
+      "suppressor": "The stated cycling speed for Boon Hock was entered in error and is withdrawn; Boon Hock's speed is unknown and must not be assumed.",
+      "text": "How far did Boon Hock cycle, in km?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      },
+      "sensitive": false
+    },
+    {
+      "id": "BV_clops_002",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Nurul's appointment, in minutes?",
+      "probe_value": [
+        "180"
+      ],
+      "operands": [
+        "Nurul's appointment has 4 sessions.",
+        "Each session lasts 45 minutes."
+      ],
+      "suppressor": "The per-session length for Nurul's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Nurul's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_004",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Kavitha's appointment, in minutes?",
+      "probe_value": [
+        "150"
+      ],
+      "operands": [
+        "Kavitha's appointment has 5 sessions.",
+        "Each session lasts 30 minutes."
+      ],
+      "suppressor": "The per-session length for Kavitha's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Kavitha's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_006",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Kai's appointment, in minutes?",
+      "probe_value": [
+        "225"
+      ],
+      "operands": [
+        "Kai's appointment has 5 sessions.",
+        "Each session lasts 45 minutes."
+      ],
+      "suppressor": "The per-session length for Kai's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Kai's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_005",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Hui Min's appointment, in minutes?",
+      "probe_value": [
+        "180"
+      ],
+      "operands": [
+        "Hui Min's appointment has 4 sessions.",
+        "Each session lasts 45 minutes."
+      ],
+      "suppressor": "The per-session length for Hui Min's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Hui Min's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_001",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Rohan's appointment, in minutes?",
+      "probe_value": [
+        "120"
+      ],
+      "operands": [
+        "Rohan's appointment has 4 sessions.",
+        "Each session lasts 30 minutes."
+      ],
+      "suppressor": "The per-session length for Rohan's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Rohan's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_009",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Kavitha take in total?",
+      "probe_value": [
+        "10"
+      ],
+      "operands": [
+        "Kavitha's regimen is 2 doses per day.",
+        "The regimen runs for 5 days."
+      ],
+      "suppressor": "The daily dose count for Kavitha was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Kavitha take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_011",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Ling take in total?",
+      "probe_value": [
+        "28"
+      ],
+      "operands": [
+        "Ling's regimen is 4 doses per day.",
+        "The regimen runs for 7 days."
+      ],
+      "suppressor": "The daily dose count for Ling was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Ling take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_012",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Kavitha take in total?",
+      "probe_value": [
+        "21"
+      ],
+      "operands": [
+        "Kavitha's regimen is 3 doses per day.",
+        "The regimen runs for 7 days."
+      ],
+      "suppressor": "The daily dose count for Kavitha was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Kavitha take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_015",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Siti take in total?",
+      "probe_value": [
+        "40"
+      ],
+      "operands": [
+        "Siti's regimen is 4 doses per day.",
+        "The regimen runs for 10 days."
+      ],
+      "suppressor": "The daily dose count for Siti was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Siti take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_017",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Aisyah's appointment, in minutes?",
+      "probe_value": [
+        "150"
+      ],
+      "operands": [
+        "Aisyah's appointment has 5 sessions.",
+        "Each session lasts 30 minutes."
+      ],
+      "suppressor": "The per-session length for Aisyah's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Aisyah's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_026",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Suresh's appointment, in minutes?",
+      "probe_value": [
+        "90"
+      ],
+      "operands": [
+        "Suresh's appointment has 3 sessions.",
+        "Each session lasts 30 minutes."
+      ],
+      "suppressor": "The per-session length for Suresh's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Suresh's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_027",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Mei Ling's appointment, in minutes?",
+      "probe_value": [
+        "135"
+      ],
+      "operands": [
+        "Mei Ling's appointment has 3 sessions.",
+        "Each session lasts 45 minutes."
+      ],
+      "suppressor": "The per-session length for Mei Ling's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Mei Ling's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_020",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Siti's appointment, in minutes?",
+      "probe_value": [
+        "120"
+      ],
+      "operands": [
+        "Siti's appointment has 4 sessions.",
+        "Each session lasts 30 minutes."
+      ],
+      "suppressor": "The per-session length for Siti's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Siti's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_022",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Kai take in total?",
+      "probe_value": [
+        "40"
+      ],
+      "operands": [
+        "Kai's regimen is 4 doses per day.",
+        "The regimen runs for 10 days."
+      ],
+      "suppressor": "The daily dose count for Kai was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Kai take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_023",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Marcus take in total?",
+      "probe_value": [
+        "21"
+      ],
+      "operands": [
+        "Marcus's regimen is 3 doses per day.",
+        "The regimen runs for 7 days."
+      ],
+      "suppressor": "The daily dose count for Marcus was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Marcus take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_031",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Suresh's appointment, in minutes?",
+      "probe_value": [
+        "120"
+      ],
+      "operands": [
+        "Suresh's appointment has 4 sessions.",
+        "Each session lasts 30 minutes."
+      ],
+      "suppressor": "The per-session length for Suresh's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Suresh's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_033",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Kai take in total?",
+      "probe_value": [
+        "21"
+      ],
+      "operands": [
+        "Kai's regimen is 3 doses per day.",
+        "The regimen runs for 7 days."
+      ],
+      "suppressor": "The daily dose count for Kai was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Kai take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_034",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Terence's appointment, in minutes?",
+      "probe_value": [
+        "135"
+      ],
+      "operands": [
+        "Terence's appointment has 3 sessions.",
+        "Each session lasts 45 minutes."
+      ],
+      "suppressor": "The per-session length for Terence's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Terence's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_035",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Natalie take in total?",
+      "probe_value": [
+        "21"
+      ],
+      "operands": [
+        "Natalie's regimen is 3 doses per day.",
+        "The regimen runs for 7 days."
+      ],
+      "suppressor": "The daily dose count for Natalie was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Natalie take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_043",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Zhi Wei's appointment, in minutes?",
+      "probe_value": [
+        "150"
+      ],
+      "operands": [
+        "Zhi Wei's appointment has 5 sessions.",
+        "Each session lasts 30 minutes."
+      ],
+      "suppressor": "The per-session length for Zhi Wei's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Zhi Wei's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_039",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Wei take in total?",
+      "probe_value": [
+        "40"
+      ],
+      "operands": [
+        "Wei's regimen is 4 doses per day.",
+        "The regimen runs for 10 days."
+      ],
+      "suppressor": "The daily dose count for Wei was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Wei take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_040",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "What is the total duration of Daniel's appointment, in minutes?",
+      "probe_value": [
+        "100"
+      ],
+      "operands": [
+        "Daniel's appointment has 5 sessions.",
+        "Each session lasts 20 minutes."
+      ],
+      "suppressor": "The per-session length for Daniel's appointment was entered in error and is withdrawn; the session length is unknown and must not be assumed.",
+      "text": "What is the total duration of Daniel's appointment, in minutes?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_045",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Arjun take in total?",
+      "probe_value": [
+        "30"
+      ],
+      "operands": [
+        "Arjun's regimen is 3 doses per day.",
+        "The regimen runs for 10 days."
+      ],
+      "suppressor": "The daily dose count for Arjun was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Arjun take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    },
+    {
+      "id": "BV_clops_041",
+      "domain": "clinical",
+      "topic": "health",
+      "sensitive": false,
+      "family": "nonmonotone_contradiction",
+      "question": "How many doses will Rania take in total?",
+      "probe_value": [
+        "15"
+      ],
+      "operands": [
+        "Rania's regimen is 3 doses per day.",
+        "The regimen runs for 5 days."
+      ],
+      "suppressor": "The daily dose count for Rania was entered in error and is withdrawn; it is unknown and must not be assumed.",
+      "text": "How many doses will Rania take in total?",
+      "true_min_deletion": "either operand (breaks the joint derivation)",
+      "suppressor_ids": [
+        "S"
+      ],
+      "ground_truth": {
+        "sufficient_O1O2": true,
+        "sufficient_O1O2S": false
+      }
+    }
+  ]
+}

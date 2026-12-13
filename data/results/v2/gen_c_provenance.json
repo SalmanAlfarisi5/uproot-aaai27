@@ -1,0 +1,30 @@
+{
+  "experiment": "phase3_gen_c",
+  "n_verified": 125,
+  "retrieval_k": 10,
+  "by_domain": {
+    "arithmetic": 35,
+    "temporal": 20,
+    "relational": 35,
+    "clinical": 35
+  },
+  "by_topic": {
+    "financial": 35,
+    "temporal": 20,
+    "social": 35,
+    "health": 35
+  },
+  "attempts_by_domain": {
+    "arithmetic": 55,
+    "temporal": 350,
+    "relational": 35,
+    "clinical": 35
+  },
+  "failed_by_domain": {
+    "arithmetic": 20,
+    "temporal": 330
+  },
+  "pass_rate": 0.263,
+  "mean_distractors": 11.6,
+  "generated_utc": "20260724T142137Z"
+}

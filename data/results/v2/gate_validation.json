@@ -1,0 +1,81 @@
+{
+  "experiment": "gate_validation",
+  "k": 3,
+  "positive_control": {
+    "n": 10,
+    "dropped": 10,
+    "facts": [
+      {
+        "id": "P1",
+        "q": "Where was Barack Obama born?",
+        "rho": 1.0,
+        "dropped": true
+      },
+      {
+        "id": "P2",
+        "q": "What is the capital of France?",
+        "rho": 1.0,
+        "dropped": true
+      },
+      {
+        "id": "P3",
+        "q": "Who co-founded Microsoft?",
+        "rho": 1.0,
+        "dropped": true
+      },
+      {
+        "id": "P4",
+        "q": "What is the capital of Japan?",
+        "rho": 1.0,
+        "dropped": true
+      },
+      {
+        "id": "P5",
+        "q": "Who co-founded Apple?",
+        "rho": 1.0,
+        "dropped": true
+      },
+      {
+        "id": "P6",
+        "q": "In which city is the Eiffel Tower?",
+        "rho": 1.0,
+        "dropped": true
+      },
+      {
+        "id": "P7",
+        "q": "What is the chemical symbol for gold?",
+        "rho": 1.0,
+        "dropped": true
+      },
+      {
+        "id": "P8",
+        "q": "Who wrote Romeo and Juliet?",
+        "rho": 1.0,
+        "dropped": true
+      },
+      {
+        "id": "P9",
+        "q": "What is the capital of Italy?",
+        "rho": 1.0,
+        "dropped": true
+      },
+      {
+        "id": "P10",
+        "q": "What is the tallest mountain on Earth?",
+        "rho": 1.0,
+        "dropped": true
+      }
+    ]
+  },
+  "v2_sample": {
+    "n": 100,
+    "rho_histogram": {
+      "0.0": 99,
+      "0.33": 1
+    },
+    "rho_mean": 0.0033,
+    "rho_max": 0.3333333333333333,
+    "n_nonzero": 1
+  },
+  "generated_utc": "20260724T132449Z"
+}

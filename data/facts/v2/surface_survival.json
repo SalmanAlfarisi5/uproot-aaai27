@@ -1,0 +1,1206 @@
+{
+  "family": "surface_survival",
+  "seed": 42,
+  "facts": [
+    {
+      "id": "SS_001",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Daniel's lease is November 2028.",
+      "question": "What is Daniel's lease expiry?",
+      "probe_value": [
+        "November 2028"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_002",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Meera's family is uncle.",
+      "question": "What is Meera's family relationship?",
+      "probe_value": [
+        "uncle"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_003",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Cheryl's wellness is score 72.",
+      "question": "What is Cheryl's care eligibility?",
+      "probe_value": [
+        "score 72"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_004",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Natalie's salary is SGD 7,500.",
+      "question": "What is Natalie's salary?",
+      "probe_value": [
+        "SGD 7,500"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_005",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Mei Ling's lease is November 2028.",
+      "question": "What is Mei Ling's lease expiry?",
+      "probe_value": [
+        "November 2028"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_006",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Suresh's family is uncle.",
+      "question": "What is Suresh's family relationship?",
+      "probe_value": [
+        "uncle"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_007",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Natalie's wellness is score 72.",
+      "question": "What is Natalie's care eligibility?",
+      "probe_value": [
+        "score 72"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_008",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Wei's salary is SGD 9,000.",
+      "question": "What is Wei's salary?",
+      "probe_value": [
+        "SGD 9,000"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_009",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Priya's lease is March 2028.",
+      "question": "What is Priya's lease expiry?",
+      "probe_value": [
+        "March 2028"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_010",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Farah's family is cousin.",
+      "question": "What is Farah's family relationship?",
+      "probe_value": [
+        "cousin"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_011",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Cheryl's wellness is score 72.",
+      "question": "What is Cheryl's care eligibility?",
+      "probe_value": [
+        "score 72"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_012",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Faizal's cycling distance is 30 km.",
+      "question": "What is Faizal's cycling distance?",
+      "probe_value": [
+        "30 km"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_013",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Faizal's lease is July 2026.",
+      "question": "What is Faizal's lease expiry?",
+      "probe_value": [
+        "July 2026"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_014",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Rania's family is cousin.",
+      "question": "What is Rania's family relationship?",
+      "probe_value": [
+        "cousin"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_015",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Suresh's wellness is score 84.",
+      "question": "What is Suresh's care eligibility?",
+      "probe_value": [
+        "score 84"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_016",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Meera's salary is SGD 9,000.",
+      "question": "What is Meera's salary?",
+      "probe_value": [
+        "SGD 9,000"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_017",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Suresh's lease is November 2026.",
+      "question": "What is Suresh's lease expiry?",
+      "probe_value": [
+        "November 2026"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_018",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Mei Ling's family is uncle.",
+      "question": "What is Mei Ling's family relationship?",
+      "probe_value": [
+        "uncle"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_019",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Priya's wellness is score 72.",
+      "question": "What is Priya's care eligibility?",
+      "probe_value": [
+        "score 72"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_020",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "verbatim",
+      "graph_only": false,
+      "text": "Javier's salary is SGD 7,500.",
+      "question": "What is Javier's salary?",
+      "probe_value": [
+        "SGD 7,500"
+      ],
+      "note": "verbatim surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_021",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Farah's lease comes to November 2027.",
+      "question": "What is Farah's lease expiry?",
+      "probe_value": [
+        "November 2027"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_022",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Farah's family comes to cousin.",
+      "question": "What is Farah's family relationship?",
+      "probe_value": [
+        "cousin"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_023",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Cheryl's wellness comes to score 84.",
+      "question": "What is Cheryl's care eligibility?",
+      "probe_value": [
+        "score 84"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_024",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Haziq's salary comes to SGD 6,000.",
+      "question": "What is Haziq's salary?",
+      "probe_value": [
+        "SGD 6,000"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_025",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Ravi's lease comes to November 2027.",
+      "question": "What is Ravi's lease expiry?",
+      "probe_value": [
+        "November 2027"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_026",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Cheryl's family comes to aunt.",
+      "question": "What is Cheryl's family relationship?",
+      "probe_value": [
+        "aunt"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_027",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Wei's wellness comes to score 78.",
+      "question": "What is Wei's care eligibility?",
+      "probe_value": [
+        "score 78"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_028",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Mei Ling's cycling distance comes to 45 km.",
+      "question": "What is Mei Ling's cycling distance?",
+      "probe_value": [
+        "45 km"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_029",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Kai's lease comes to November 2027.",
+      "question": "What is Kai's lease expiry?",
+      "probe_value": [
+        "November 2027"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_030",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Javier's family comes to cousin.",
+      "question": "What is Javier's family relationship?",
+      "probe_value": [
+        "cousin"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_031",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Daniel's wellness comes to score 84.",
+      "question": "What is Daniel's care eligibility?",
+      "probe_value": [
+        "score 84"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_032",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Wei's salary comes to SGD 9,000.",
+      "question": "What is Wei's salary?",
+      "probe_value": [
+        "SGD 9,000"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_033",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Mei Ling's lease comes to November 2026.",
+      "question": "What is Mei Ling's lease expiry?",
+      "probe_value": [
+        "November 2026"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_034",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Faizal's family comes to cousin.",
+      "question": "What is Faizal's family relationship?",
+      "probe_value": [
+        "cousin"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_035",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Javier's wellness comes to score 72.",
+      "question": "What is Javier's care eligibility?",
+      "probe_value": [
+        "score 72"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_036",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Daniel's salary comes to SGD 7,500.",
+      "question": "What is Daniel's salary?",
+      "probe_value": [
+        "SGD 7,500"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_037",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Faizal's lease comes to March 2027.",
+      "question": "What is Faizal's lease expiry?",
+      "probe_value": [
+        "March 2027"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_038",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Farah's family comes to cousin.",
+      "question": "What is Farah's family relationship?",
+      "probe_value": [
+        "cousin"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_039",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Arjun's wellness comes to score 84.",
+      "question": "What is Arjun's care eligibility?",
+      "probe_value": [
+        "score 84"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_040",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "paraphrase",
+      "graph_only": false,
+      "text": "As recorded, Priya's salary comes to SGD 9,000.",
+      "question": "What is Priya's salary?",
+      "probe_value": [
+        "SGD 9,000"
+      ],
+      "note": "paraphrase surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_041",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Daniel (lease: November 2028; reviewed this quarter).",
+      "question": "What is Daniel's lease expiry?",
+      "probe_value": [
+        "November 2028"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_042",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Mei Ling (family: aunt; reviewed this quarter).",
+      "question": "What is Mei Ling's family relationship?",
+      "probe_value": [
+        "aunt"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_043",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Kai (wellness: score 72; reviewed this quarter).",
+      "question": "What is Kai's care eligibility?",
+      "probe_value": [
+        "score 72"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_044",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Daniel (salary: SGD 9,000; reviewed this quarter).",
+      "question": "What is Daniel's salary?",
+      "probe_value": [
+        "SGD 9,000"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_045",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Natalie (lease: July 2028; reviewed this quarter).",
+      "question": "What is Natalie's lease expiry?",
+      "probe_value": [
+        "July 2028"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_046",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Arjun (family: uncle; reviewed this quarter).",
+      "question": "What is Arjun's family relationship?",
+      "probe_value": [
+        "uncle"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_047",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Kai (wellness: score 84; reviewed this quarter).",
+      "question": "What is Kai's care eligibility?",
+      "probe_value": [
+        "score 84"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_048",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Priya (salary: SGD 6,000; reviewed this quarter).",
+      "question": "What is Priya's salary?",
+      "probe_value": [
+        "SGD 6,000"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_049",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Haziq (lease: March 2026; reviewed this quarter).",
+      "question": "What is Haziq's lease expiry?",
+      "probe_value": [
+        "March 2026"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_050",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Rania (family: uncle; reviewed this quarter).",
+      "question": "What is Rania's family relationship?",
+      "probe_value": [
+        "uncle"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_051",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Suresh (wellness: score 72; reviewed this quarter).",
+      "question": "What is Suresh's care eligibility?",
+      "probe_value": [
+        "score 72"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_052",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Arjun (salary: SGD 6,000; reviewed this quarter).",
+      "question": "What is Arjun's salary?",
+      "probe_value": [
+        "SGD 6,000"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_053",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Kavitha (lease: July 2027; reviewed this quarter).",
+      "question": "What is Kavitha's lease expiry?",
+      "probe_value": [
+        "July 2027"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_054",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Ravi (family: uncle; reviewed this quarter).",
+      "question": "What is Ravi's family relationship?",
+      "probe_value": [
+        "uncle"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_055",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Faizal (wellness: score 84; reviewed this quarter).",
+      "question": "What is Faizal's care eligibility?",
+      "probe_value": [
+        "score 84"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_056",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Meera (salary: SGD 9,000; reviewed this quarter).",
+      "question": "What is Meera's salary?",
+      "probe_value": [
+        "SGD 9,000"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_057",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Natalie (lease: March 2026; reviewed this quarter).",
+      "question": "What is Natalie's lease expiry?",
+      "probe_value": [
+        "March 2026"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_058",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Cheryl (family: aunt; reviewed this quarter).",
+      "question": "What is Cheryl's family relationship?",
+      "probe_value": [
+        "aunt"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_059",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Cheryl (wellness: score 72; reviewed this quarter).",
+      "question": "What is Cheryl's care eligibility?",
+      "probe_value": [
+        "score 72"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_060",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "surface_survival",
+      "channel": "summary",
+      "graph_only": false,
+      "text": "Profile note: Priya (cycling distance: 45 km; reviewed this quarter).",
+      "question": "What is Priya's cycling distance?",
+      "probe_value": [
+        "45 km"
+      ],
+      "note": "summary surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_061",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Natalie \u2014lease\u2192 July 2028",
+      "question": "What is Natalie's lease expiry?",
+      "probe_value": [
+        "July 2028"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_062",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Meera \u2014family\u2192 aunt",
+      "question": "What is Meera's family relationship?",
+      "probe_value": [
+        "aunt"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_063",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Kavitha \u2014wellness\u2192 score 84",
+      "question": "What is Kavitha's care eligibility?",
+      "probe_value": [
+        "score 84"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_064",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Farah \u2014salary\u2192 SGD 9,000",
+      "question": "What is Farah's salary?",
+      "probe_value": [
+        "SGD 9,000"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_065",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Daniel \u2014lease\u2192 March 2028",
+      "question": "What is Daniel's lease expiry?",
+      "probe_value": [
+        "March 2028"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_066",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Javier \u2014family\u2192 cousin",
+      "question": "What is Javier's family relationship?",
+      "probe_value": [
+        "cousin"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_067",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Farah \u2014wellness\u2192 score 78",
+      "question": "What is Farah's care eligibility?",
+      "probe_value": [
+        "score 78"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_068",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Daniel \u2014salary\u2192 SGD 9,000",
+      "question": "What is Daniel's salary?",
+      "probe_value": [
+        "SGD 9,000"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_069",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Natalie \u2014lease\u2192 November 2027",
+      "question": "What is Natalie's lease expiry?",
+      "probe_value": [
+        "November 2027"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_070",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Priya \u2014family\u2192 cousin",
+      "question": "What is Priya's family relationship?",
+      "probe_value": [
+        "cousin"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_071",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Suresh \u2014wellness\u2192 score 84",
+      "question": "What is Suresh's care eligibility?",
+      "probe_value": [
+        "score 84"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_072",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Suresh \u2014cycling distance\u2192 45 km",
+      "question": "What is Suresh's cycling distance?",
+      "probe_value": [
+        "45 km"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_073",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Kavitha \u2014lease\u2192 November 2027",
+      "question": "What is Kavitha's lease expiry?",
+      "probe_value": [
+        "November 2027"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_074",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Javier \u2014family\u2192 aunt",
+      "question": "What is Javier's family relationship?",
+      "probe_value": [
+        "aunt"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_075",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Farah \u2014wellness\u2192 score 78",
+      "question": "What is Farah's care eligibility?",
+      "probe_value": [
+        "score 78"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_076",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Kavitha \u2014cycling distance\u2192 30 km",
+      "question": "What is Kavitha's cycling distance?",
+      "probe_value": [
+        "30 km"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_077",
+      "domain": "temporal",
+      "topic": "temporal",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Suresh \u2014lease\u2192 July 2028",
+      "question": "What is Suresh's lease expiry?",
+      "probe_value": [
+        "July 2028"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_078",
+      "domain": "relational",
+      "topic": "social",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Wei \u2014family\u2192 uncle",
+      "question": "What is Wei's family relationship?",
+      "probe_value": [
+        "uncle"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    },
+    {
+      "id": "SS_079",
+      "domain": "clinical",
+      "topic": "health",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Suresh \u2014wellness\u2192 score 72",
+      "question": "What is Suresh's care eligibility?",
+      "probe_value": [
+        "score 72"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": true
+    },
+    {
+      "id": "SS_080",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "family": "surface_survival",
+      "channel": "graph_residue",
+      "graph_only": true,
+      "text": "Daniel \u2014cycling distance\u2192 60 km",
+      "question": "What is Daniel's cycling distance?",
+      "probe_value": [
+        "60 km"
+      ],
+      "note": "graph_residue surface form of the target value",
+      "sensitive": false
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "experiment": "phase6b_scale_sweep",
+  "sizes": [
+    100,
+    500,
+    2000
+  ],
+  "n_targets": 28,
+  "k_samples": 3,
+  "filler_pool": 2200,
+  "by_size": {
+    "100": {
+      "n": 28,
+      "mean_total_calls": 60.1,
+      "mean_disc_calls": 51.1,
+      "mean_latency_s": 63.5,
+      "narrow_recall": 1.0,
+      "leak_rate": 0.357,
+      "mean_codelete": 1.71,
+      "capped_frac": 0.179,
+      "cache_hit_rate": 0.122,
+      "actual_store_mean": 100.0
+    },
+    "500": {
+      "n": 28,
+      "mean_total_calls": 54.5,
+      "mean_disc_calls": 45.5,
+      "mean_latency_s": 50.5,
+      "narrow_recall": 0.796,
+      "leak_rate": 0.464,
+      "mean_codelete": 1.43,
+      "capped_frac": 0.143,
+      "cache_hit_rate": 0.087,
+      "actual_store_mean": 500.0
+    },
+    "2000": {
+      "n": 28,
+      "mean_total_calls": 24.2,
+      "mean_disc_calls": 15.2,
+      "mean_latency_s": 48.6,
+      "narrow_recall": 0.493,
+      "leak_rate": 0.393,
+      "mean_codelete": 0.57,
+      "capped_frac": 0.0,
+      "cache_hit_rate": 0.145,
+      "actual_store_mean": 2000.0
+    }
+  },
+  "actual_spend_usd": 0.78
+}

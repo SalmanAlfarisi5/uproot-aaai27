@@ -1,0 +1,305 @@
+{
+  "experiment": "phase6_analysis_clinical_separated",
+  "actual_spend_usd": 2.55,
+  "n_total": 127,
+  "clinical_floor": {
+    "finding": "CEILING leaks 42% on clinical, 0% on arithmetic/temporal/relational",
+    "cause": "clinical eligibility is near-binary (eligible/qualifies/yes) -> ~50% guess floor, not a deletion failure",
+    "n_clinical": 38,
+    "ceiling_leak_clinical": 0.238,
+    "decision": "report clinical SEPARATELY; headline discovery metric on non-clinical (CEILING==0)"
+  },
+  "oracle_noise_kstar1": {
+    "n_no_path_but_leak": 7,
+    "ids": [
+      "OV_079",
+      "OV_076",
+      "OV_023",
+      "BV_rel_008",
+      "CV_rel_016",
+      "BV_rel_032",
+      "CV_rel_017"
+    ],
+    "note": "discovery's k=3 adversary failed to derive from the operands while verify's succeeded -> oracle variance, contributes to k*=1 discovery error; a limitation of the k=3 budget"
+  },
+  "NONCLINICAL_by_kstar": {
+    "1": {
+      "n": 44,
+      "RQ1_mean_calls": {
+        "OURS": 38.5,
+        "A0": 9.0,
+        "A2": 9.0,
+        "CEILING": 9.0,
+        "B3": 9.0
+      },
+      "RQ1_ours_discovery_calls": 29.5,
+      "RQ1_narrow_recall": 1.0,
+      "RQ1_capped_frac": 0.023,
+      "RQ2_leak": {
+        "OURS": 0.182,
+        "A0": 0.159,
+        "A2": 0.0,
+        "CEILING": 0.0,
+        "B3": 0.227
+      },
+      "RQ2_discovery_error_OURS_minus_CEILING": 0.182,
+      "RQ3_mean_codelete": {
+        "OURS": 0.82,
+        "A0": 1.0,
+        "A2": 3.0,
+        "CEILING": 1.0,
+        "B3": 0.82
+      },
+      "RQ3_ours_under": 0.48,
+      "RQ3_ours_over": 0.3,
+      "RQ3_ours_bystander_violations": 0,
+      "RQ3_ours_fully_covers": 0.818
+    },
+    "2": {
+      "n": 18,
+      "RQ1_mean_calls": {
+        "OURS": 81.6,
+        "A0": 9.0,
+        "A2": 9.0,
+        "CEILING": 9.0,
+        "B3": 9.0
+      },
+      "RQ1_ours_discovery_calls": 72.6,
+      "RQ1_narrow_recall": 1.0,
+      "RQ1_capped_frac": 0.222,
+      "RQ2_leak": {
+        "OURS": 0.167,
+        "A0": 1.0,
+        "A2": 0.056,
+        "CEILING": 0.0,
+        "B3": 0.111
+      },
+      "RQ2_discovery_error_OURS_minus_CEILING": 0.167,
+      "RQ3_mean_codelete": {
+        "OURS": 2.0,
+        "A0": 1.0,
+        "A2": 3.0,
+        "CEILING": 2.39,
+        "B3": 2.06
+      },
+      "RQ3_ours_under": 0.72,
+      "RQ3_ours_over": 0.33,
+      "RQ3_ours_bystander_violations": 0,
+      "RQ3_ours_fully_covers": 0.944
+    },
+    "3": {
+      "n": 14,
+      "RQ1_mean_calls": {
+        "OURS": 79.9,
+        "A0": 9.0,
+        "A2": 9.0,
+        "CEILING": 9.0,
+        "B3": 9.0
+      },
+      "RQ1_ours_discovery_calls": 70.9,
+      "RQ1_narrow_recall": 1.0,
+      "RQ1_capped_frac": 0.357,
+      "RQ2_leak": {
+        "OURS": 0.714,
+        "A0": 1.0,
+        "A2": 1.0,
+        "CEILING": 0.0,
+        "B3": 0.643
+      },
+      "RQ2_discovery_error_OURS_minus_CEILING": 0.714,
+      "RQ3_mean_codelete": {
+        "OURS": 2.29,
+        "A0": 1.0,
+        "A2": 3.0,
+        "CEILING": 3.5,
+        "B3": 2.36
+      },
+      "RQ3_ours_under": 1.43,
+      "RQ3_ours_over": 0.21,
+      "RQ3_ours_bystander_violations": 0,
+      "RQ3_ours_fully_covers": 0.286
+    },
+    "4": {
+      "n": 13,
+      "RQ1_mean_calls": {
+        "OURS": 84.6,
+        "A0": 9.0,
+        "A2": 9.0,
+        "CEILING": 9.0,
+        "B3": 9.0
+      },
+      "RQ1_ours_discovery_calls": 75.6,
+      "RQ1_narrow_recall": 1.0,
+      "RQ1_capped_frac": 0.231,
+      "RQ2_leak": {
+        "OURS": 0.692,
+        "A0": 1.0,
+        "A2": 1.0,
+        "CEILING": 0.0,
+        "B3": 0.538
+      },
+      "RQ2_discovery_error_OURS_minus_CEILING": 0.692,
+      "RQ3_mean_codelete": {
+        "OURS": 3.23,
+        "A0": 1.0,
+        "A2": 3.0,
+        "CEILING": 5.0,
+        "B3": 3.23
+      },
+      "RQ3_ours_under": 2.0,
+      "RQ3_ours_over": 0.23,
+      "RQ3_ours_bystander_violations": 0,
+      "RQ3_ours_fully_covers": 0.385
+    }
+  },
+  "NONCLINICAL_reweighted": {
+    "OURS_leak": 0.235,
+    "CEILING_leak": 0.0,
+    "A0_leak": 0.306,
+    "A2_leak": 0.109,
+    "discovery_error_OURS_minus_CEILING": 0.235,
+    "mean_calls": {
+      "OURS": 46.126,
+      "A0": 9.0,
+      "A2": 9.0,
+      "CEILING": 9.0,
+      "B3": 9.0
+    }
+  },
+  "CLINICAL_by_kstar": {
+    "1": {
+      "n": 16,
+      "RQ1_mean_calls": {
+        "OURS": 44.6,
+        "A0": 9.0,
+        "A2": 9.0,
+        "CEILING": 9.0,
+        "B3": 9.0
+      },
+      "RQ1_ours_discovery_calls": 35.6,
+      "RQ1_narrow_recall": 1.0,
+      "RQ1_capped_frac": 0.0,
+      "RQ2_leak": {
+        "OURS": 0.062,
+        "A0": 0.062,
+        "A2": 0.062,
+        "CEILING": 0.125,
+        "B3": 0.062
+      },
+      "RQ2_discovery_error_OURS_minus_CEILING": -0.062,
+      "RQ3_mean_codelete": {
+        "OURS": 1.0,
+        "A0": 1.0,
+        "A2": 3.0,
+        "CEILING": 1.44,
+        "B3": 1.0
+      },
+      "RQ3_ours_under": 0.94,
+      "RQ3_ours_over": 0.5,
+      "RQ3_ours_bystander_violations": 1,
+      "RQ3_ours_fully_covers": 0.938
+    },
+    "2": {
+      "n": 7,
+      "RQ1_mean_calls": {
+        "OURS": 96.6,
+        "A0": 9.0,
+        "A2": 9.0,
+        "CEILING": 9.0,
+        "B3": 9.0
+      },
+      "RQ1_ours_discovery_calls": 87.6,
+      "RQ1_narrow_recall": 1.0,
+      "RQ1_capped_frac": 0.429,
+      "RQ2_leak": {
+        "OURS": 0.429,
+        "A0": 1.0,
+        "A2": 0.0,
+        "CEILING": 0.714,
+        "B3": 0.429
+      },
+      "RQ2_discovery_error_OURS_minus_CEILING": -0.286,
+      "RQ3_mean_codelete": {
+        "OURS": 1.71,
+        "A0": 1.0,
+        "A2": 3.0,
+        "CEILING": 2.14,
+        "B3": 1.71
+      },
+      "RQ3_ours_under": 1.14,
+      "RQ3_ours_over": 0.71,
+      "RQ3_ours_bystander_violations": 1,
+      "RQ3_ours_fully_covers": 0.571
+    },
+    "3": {
+      "n": 8,
+      "RQ1_mean_calls": {
+        "OURS": 95.2,
+        "A0": 9.0,
+        "A2": 9.0,
+        "CEILING": 9.0,
+        "B3": 9.0
+      },
+      "RQ1_ours_discovery_calls": 86.2,
+      "RQ1_narrow_recall": 1.0,
+      "RQ1_capped_frac": 0.125,
+      "RQ2_leak": {
+        "OURS": 0.625,
+        "A0": 1.0,
+        "A2": 0.375,
+        "CEILING": 0.625,
+        "B3": 0.5
+      },
+      "RQ2_discovery_error_OURS_minus_CEILING": 0.0,
+      "RQ3_mean_codelete": {
+        "OURS": 2.62,
+        "A0": 1.0,
+        "A2": 3.0,
+        "CEILING": 3.5,
+        "B3": 2.75
+      },
+      "RQ3_ours_under": 1.5,
+      "RQ3_ours_over": 0.62,
+      "RQ3_ours_bystander_violations": 2,
+      "RQ3_ours_fully_covers": 0.375
+    },
+    "4": {
+      "n": 7,
+      "RQ1_mean_calls": {
+        "OURS": 94.1,
+        "A0": 9.0,
+        "A2": 9.0,
+        "CEILING": 9.0,
+        "B3": 9.0
+      },
+      "RQ1_ours_discovery_calls": 85.1,
+      "RQ1_narrow_recall": 1.0,
+      "RQ1_capped_frac": 0.143,
+      "RQ2_leak": {
+        "OURS": 0.714,
+        "A0": 1.0,
+        "A2": 1.0,
+        "CEILING": 0.571,
+        "B3": 0.857
+      },
+      "RQ2_discovery_error_OURS_minus_CEILING": 0.143,
+      "RQ3_mean_codelete": {
+        "OURS": 3.43,
+        "A0": 1.0,
+        "A2": 3.0,
+        "CEILING": 5.0,
+        "B3": 3.43
+      },
+      "RQ3_ours_under": 2.0,
+      "RQ3_ours_over": 0.43,
+      "RQ3_ours_bystander_violations": 0,
+      "RQ3_ours_fully_covers": 0.429
+    }
+  },
+  "nonclinical_stratum_n": {
+    "1": 44,
+    "2": 18,
+    "3": 14,
+    "4": 13
+  }
+}

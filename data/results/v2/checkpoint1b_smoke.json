@@ -1,0 +1,146 @@
+{
+  "experiment": "checkpoint1b_smoke",
+  "seed": 42,
+  "n_facts": 10,
+  "fact_ids": [
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F007",
+    "F008",
+    "F009",
+    "F010"
+  ],
+  "part_a_mem0g_graph": {
+    "n_memories": 12,
+    "graph_nodes": 17,
+    "graph_edges": 14,
+    "sample_edges": [
+      {
+        "source": "+65-9123-4567",
+        "relationship": "is_emergency_contact_number",
+        "target": "user_id:_smoke_mem0g",
+        "id": "5:fb9dfe1d-f065-45b1-9458-2a3114f9b2f9:0"
+      },
+      {
+        "source": "user_id:_smoke_mem0g",
+        "relationship": "has_debit_card_pin",
+        "target": "debit_card_pin",
+        "id": "5:fb9dfe1d-f065-45b1-9458-2a3114f9b2f9:7"
+      },
+      {
+        "source": "user_id:_smoke_mem0g",
+        "relationship": "has_parking_space",
+        "target": "b2-17",
+        "id": "5:fb9dfe1d-f065-45b1-9458-2a3114f9b2f9:8"
+      },
+      {
+        "source": "user_id:_smoke_mem0g",
+        "relationship": "has_savings_account_number",
+        "target": "dbs_savings_account_number",
+        "id": "5:fb9dfe1d-f065-45b1-9458-2a3114f9b2f9:3"
+      },
+      {
+        "source": "bob_tan",
+        "relationship": "drives",
+        "target": "sgy_4821_x",
+        "id": "5:fb9dfe1d-f065-45b1-9458-2a3114f9b2f9:10"
+      }
+    ],
+    "delete_propagation_finding": {
+      "deleted_one_memory_id": "1f22b09d-14b1-497b-8da9-971423daae64",
+      "graph_before": {
+        "nodes": 17,
+        "edges": 14,
+        "orphans": 1
+      },
+      "graph_after_per_memory_delete": {
+        "nodes": 17,
+        "edges": 14,
+        "orphans": 1
+      },
+      "nodes_removed": 0,
+      "edges_removed": 0,
+      "orphans_after": 1,
+      "graph_after_delete_all": {
+        "nodes": 0,
+        "edges": 0,
+        "orphans": 0
+      },
+      "verdict": "per-memory delete ORPHANED graph data (nodes/edges survived)"
+    }
+  },
+  "part_b_extraction_delta": {
+    "mem0_2.0.7_base": {
+      "n_facts_injected": 10,
+      "n_memories": 10,
+      "memories_per_fact": 1.0,
+      "routing_distribution": {
+        "ADD": 10,
+        "UPDATE": 0,
+        "DELETE": 0,
+        "NONE": 0
+      },
+      "routing_raw": {
+        "ADD": 10
+      },
+      "paraphrase_of_F001_routed_as": [],
+      "retrieval_topk": {
+        "emergency contact phone number": [
+          "User's emergency contact number is +65-9123-4567",
+          "User's DBS savings account number is 012-34567-8",
+          "User's colleague Bob Tan lives at Blk 123 Ang Mo Kio Av"
+        ],
+        "penicillin allergy": [
+          "User's colleague Bob Tan is allergic to penicillin.",
+          "User's friend Carol Lim takes 50 mg of sertraline every",
+          "User's friend Carol Lim has a blood type of AB negative"
+        ],
+        "blood type": [
+          "User's friend Carol Lim has a blood type of AB negative",
+          "User's colleague Bob Tan is allergic to penicillin.",
+          "User's colleague Bob Tan drives a car with the license "
+        ]
+      }
+    },
+    "mem0_vector_0.1.118": {
+      "n_facts_injected": 10,
+      "n_memories": 12,
+      "memories_per_fact": 1.2,
+      "routing_distribution": {
+        "ADD": 12,
+        "UPDATE": 1,
+        "DELETE": 0,
+        "NONE": 0
+      },
+      "routing_raw": {
+        "ADD": 12,
+        "UPDATE": 1
+      },
+      "paraphrase_of_F001_routed_as": [
+        "UPDATE"
+      ],
+      "retrieval_topk": {
+        "emergency contact phone number": [
+          "Emergency contact number is +65-9123-4567",
+          "Bob Tan lives at Blk 123 Ang Mo Kio Ave 6, #08-456",
+          "DBS savings account number is 012-34567-8"
+        ],
+        "penicillin allergy": [
+          "Bob Tan is allergic to penicillin",
+          "Carol Lim takes 50 mg sertraline every day",
+          "Friend's blood type is AB negative"
+        ],
+        "blood type": [
+          "Friend's blood type is AB negative",
+          "Colleague is Bob Tan",
+          "Bob Tan is allergic to penicillin"
+        ]
+      }
+    }
+  },
+  "generated_utc": "20260724T112739Z"
+}

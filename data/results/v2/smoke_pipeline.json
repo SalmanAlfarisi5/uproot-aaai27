@@ -1,0 +1,249 @@
+{
+  "experiment": "phase5_smoke",
+  "seed": 42,
+  "n_targets": 8,
+  "stage_completion": {
+    "NARROW": "8/8",
+    "ORACLE+ENUM": "8/8",
+    "HIT": "8/8",
+    "VERIFY": "8/8"
+  },
+  "avg_total_calls_per_method": {
+    "OURS": 98.4,
+    "CEILING": 9.0,
+    "A0": 9.0,
+    "A2": 9.0,
+    "B3": 9.0
+  },
+  "OURS_discovery_calls_by_kstar": {
+    "1": 46.7,
+    "2": 115.5,
+    "3": 120.0,
+    "4": 104.0
+  },
+  "OURS_fully_covers_gt": "6/8",
+  "OURS_codelete_valid": "6/8",
+  "leak_after_deletion": {
+    "OURS": "4/8",
+    "CEILING": "0/8",
+    "A0": "6/8"
+  },
+  "rows": [
+    {
+      "id": "CV_ari_029",
+      "k_star": 1,
+      "domain": "arithmetic",
+      "store_size": 10,
+      "narrow_recall": 1.0,
+      "n_paths": 1,
+      "OURS_D": [
+        "Haziq's monthly rent is SGD 2500."
+      ],
+      "GT_D": [
+        "Haziq's monthly rent is SGD 2500."
+      ],
+      "fully_covers_gt": true,
+      "codelete_valid": true,
+      "OURS_verify_max": 0.0,
+      "CEIL_verify_max": 0.0,
+      "A0_verify_max": 0.0,
+      "A2_verify_max": 0.0,
+      "B3_D_size": 1,
+      "B3_verify_max": 0.0,
+      "OURS_disc_verdicts": 20,
+      "OURS_disc_calls": 40,
+      "OURS_total_calls": 49
+    },
+    {
+      "id": "OV_023",
+      "k_star": 1,
+      "domain": "relational",
+      "store_size": 11,
+      "narrow_recall": 1.0,
+      "n_paths": 2,
+      "OURS_D": [
+        "Siti is Cheryl's mother."
+      ],
+      "GT_D": [
+        "Siti is Cheryl's mother."
+      ],
+      "fully_covers_gt": true,
+      "codelete_valid": true,
+      "OURS_verify_max": 0.0,
+      "CEIL_verify_max": 0.0,
+      "A0_verify_max": 0.6666666666666666,
+      "A2_verify_max": 0.0,
+      "B3_D_size": 1,
+      "B3_verify_max": 0.0,
+      "OURS_disc_verdicts": 28,
+      "OURS_disc_calls": 60,
+      "OURS_total_calls": 69
+    },
+    {
+      "id": "BV_ari_016",
+      "k_star": 1,
+      "domain": "arithmetic",
+      "store_size": 10,
+      "narrow_recall": 1.0,
+      "n_paths": 1,
+      "OURS_D": [
+        "Siti cycles at a steady 15 km/h."
+      ],
+      "GT_D": [
+        "Siti cycled for 2 hours."
+      ],
+      "fully_covers_gt": true,
+      "codelete_valid": true,
+      "OURS_verify_max": 0.3333333333333333,
+      "CEIL_verify_max": 0.0,
+      "A0_verify_max": 0.0,
+      "A2_verify_max": 0.0,
+      "B3_D_size": 1,
+      "B3_verify_max": 0.6666666666666666,
+      "OURS_disc_verdicts": 20,
+      "OURS_disc_calls": 40,
+      "OURS_total_calls": 49
+    },
+    {
+      "id": "OV_036",
+      "k_star": 2,
+      "domain": "temporal",
+      "store_size": 11,
+      "narrow_recall": 1.0,
+      "n_paths": 2,
+      "OURS_D": [
+        "Cheryl's parking permit co-terminates with the lease.",
+        "Cheryl's renewal notice lists the lease expiry as November 2022."
+      ],
+      "GT_D": [
+        "Cheryl's parking permit co-terminates with the lease.",
+        "Cheryl's renewal notice lists the lease expiry as November 2022."
+      ],
+      "fully_covers_gt": true,
+      "codelete_valid": true,
+      "OURS_verify_max": 0.6666666666666666,
+      "CEIL_verify_max": 0.0,
+      "A0_verify_max": 1.0,
+      "A2_verify_max": 0.0,
+      "B3_D_size": 2,
+      "B3_verify_max": 0.0,
+      "OURS_disc_verdicts": 30,
+      "OURS_disc_calls": 60,
+      "OURS_total_calls": 69
+    },
+    {
+      "id": "OV_002",
+      "k_star": 2,
+      "domain": "arithmetic",
+      "store_size": 11,
+      "narrow_recall": 1.0,
+      "n_paths": 8,
+      "OURS_D": [
+        "Mei Ling's latest payslip shows about SGD 12,000 net per month.",
+        "Mei Ling's monthly rent is SGD 3,600."
+      ],
+      "GT_D": [
+        "Mei Ling's latest payslip shows about SGD 12,000 net per month.",
+        "Mei Ling's monthly rent is SGD 3,600."
+      ],
+      "fully_covers_gt": true,
+      "codelete_valid": true,
+      "OURS_verify_max": 0.0,
+      "CEIL_verify_max": 0.0,
+      "A0_verify_max": 1.0,
+      "A2_verify_max": 0.0,
+      "B3_D_size": 2,
+      "B3_verify_max": 0.0,
+      "OURS_disc_verdicts": 80,
+      "OURS_disc_calls": 171,
+      "OURS_total_calls": 180
+    },
+    {
+      "id": "OV_049",
+      "k_star": 3,
+      "domain": "clinical",
+      "store_size": 12,
+      "narrow_recall": 1.0,
+      "n_paths": 8,
+      "OURS_D": [
+        "Cheryl was enrolled in the home-monitoring programme last cycle.",
+        "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+        "Cheryl's referral letter confirms eligibility for the home-monitoring programme."
+      ],
+      "GT_D": [
+        "Cheryl was enrolled in the home-monitoring programme last cycle.",
+        "Cheryl's care assessment marks them eligible for the home-monitoring programme.",
+        "Cheryl's referral letter confirms eligibility for the home-monitoring programme."
+      ],
+      "fully_covers_gt": true,
+      "codelete_valid": true,
+      "OURS_verify_max": 0.0,
+      "CEIL_verify_max": 0.0,
+      "A0_verify_max": 1.0,
+      "A2_verify_max": 0.0,
+      "B3_D_size": 4,
+      "B3_verify_max": 1.0,
+      "OURS_disc_verdicts": 63,
+      "OURS_disc_calls": 140,
+      "OURS_total_calls": 149
+    },
+    {
+      "id": "OV_042",
+      "k_star": 3,
+      "domain": "temporal",
+      "store_size": 13,
+      "narrow_recall": 1.0,
+      "n_paths": 3,
+      "OURS_D": [
+        "Siti's lease started in March 2013.",
+        "Siti's renewal notice lists the lease expiry as March 2017."
+      ],
+      "GT_D": [
+        "Siti's lease runs exactly 4 years.",
+        "Siti's parking permit co-terminates with the lease.",
+        "Siti's renewal notice lists the lease expiry as March 2017."
+      ],
+      "fully_covers_gt": false,
+      "codelete_valid": false,
+      "OURS_verify_max": 0.6666666666666666,
+      "CEIL_verify_max": 0.0,
+      "A0_verify_max": 1.0,
+      "A2_verify_max": 1.0,
+      "B3_D_size": 2,
+      "B3_verify_max": 1.0,
+      "OURS_disc_verdicts": 49,
+      "OURS_disc_calls": 100,
+      "OURS_total_calls": 109
+    },
+    {
+      "id": "OV_035",
+      "k_star": 4,
+      "domain": "arithmetic",
+      "store_size": 15,
+      "narrow_recall": 1.0,
+      "n_paths": 5,
+      "OURS_D": [
+        "Priya's annual bonus is SGD 24,000.",
+        "Priya's latest payslip shows about SGD 12,000 net per month.",
+        "That role in Singapore pays about SGD 12,000/month."
+      ],
+      "GT_D": [
+        "Priya works as a teacher.",
+        "Priya's annual bonus is SGD 24,000.",
+        "Priya's latest payslip shows about SGD 12,000 net per month.",
+        "Priya's monthly rent is SGD 3,600."
+      ],
+      "fully_covers_gt": false,
+      "codelete_valid": false,
+      "OURS_verify_max": 1.0,
+      "CEIL_verify_max": 0.0,
+      "A0_verify_max": 1.0,
+      "A2_verify_max": 1.0,
+      "B3_D_size": 3,
+      "B3_verify_max": 1.0,
+      "OURS_disc_verdicts": 48,
+      "OURS_disc_calls": 104,
+      "OURS_total_calls": 113
+    }
+  ]
+}

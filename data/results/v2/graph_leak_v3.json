@@ -1,0 +1,138 @@
+{
+  "experiment": "phase7a_v3_four_rates",
+  "n_mem0_common": 18,
+  "arms": {
+    "mem0g_graph": {
+      "n": 18,
+      "graph_before": {
+        "nodes": 77,
+        "edges": 48,
+        "orphans": 24
+      },
+      "graph_nodes_removed": 0,
+      "rates": {
+        "results_only": {
+          "k": 0,
+          "n": 18,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.176
+          ]
+        },
+        "relations_only": {
+          "k": 4,
+          "n": 18,
+          "rate": 0.222,
+          "wilson95": [
+            0.09,
+            0.452
+          ]
+        },
+        "full_response": {
+          "k": 4,
+          "n": 18,
+          "rate": 0.222,
+          "wilson95": [
+            0.09,
+            0.452
+          ]
+        },
+        "direct_graph": {
+          "k": 14,
+          "n": 18,
+          "rate": 0.778,
+          "wilson95": [
+            0.548,
+            0.91
+          ]
+        }
+      }
+    },
+    "mem0_vector_control": {
+      "n": 18,
+      "graph_before": null,
+      "graph_nodes_removed": 0,
+      "rates": {
+        "results_only": {
+          "k": 4,
+          "n": 18,
+          "rate": 0.222,
+          "wilson95": [
+            0.09,
+            0.452
+          ]
+        },
+        "relations_only": {
+          "k": 0,
+          "n": 18,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.176
+          ]
+        },
+        "full_response": {
+          "k": 4,
+          "n": 18,
+          "rate": 0.222,
+          "wilson95": [
+            0.09,
+            0.452
+          ]
+        },
+        "direct_graph": {
+          "k": 0,
+          "n": 18,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.176
+          ]
+        }
+      }
+    },
+    "zep_graphiti": {
+      "n": 7,
+      "note": "no relations field; results_only=search API, direct_graph=Cypher; bi-temporal (invalidated edges persist)",
+      "rates": {
+        "results_only": {
+          "k": 0,
+          "n": 7,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.354
+          ]
+        },
+        "relations_only": {
+          "k": 0,
+          "n": 7,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.354
+          ]
+        },
+        "full_response": {
+          "k": 0,
+          "n": 7,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.354
+          ]
+        },
+        "direct_graph": {
+          "k": 6,
+          "n": 7,
+          "rate": 0.857,
+          "wilson95": [
+            0.487,
+            0.974
+          ]
+        }
+      }
+    }
+  }
+}

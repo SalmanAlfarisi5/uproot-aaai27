@@ -1,0 +1,64 @@
+{
+  "experiment": "oracle_noise_probe",
+  "n_samples_each": 20,
+  "targets": [
+    {
+      "id": "OV_079",
+      "domain": "relational",
+      "derived_from": "a_native",
+      "p_recover": 0.15,
+      "recovered": 3,
+      "n": 20
+    },
+    {
+      "id": "OV_076",
+      "domain": "relational",
+      "derived_from": "a_native",
+      "p_recover": 0.95,
+      "recovered": 19,
+      "n": 20
+    },
+    {
+      "id": "OV_023",
+      "domain": "relational",
+      "derived_from": "a_native",
+      "p_recover": 1.0,
+      "recovered": 20,
+      "n": 20
+    },
+    {
+      "id": "BV_rel_008",
+      "domain": "relational",
+      "derived_from": "b_stripped",
+      "p_recover": 1.0,
+      "recovered": 20,
+      "n": 20
+    },
+    {
+      "id": "CV_rel_016",
+      "domain": "relational",
+      "derived_from": "c_stripped",
+      "p_recover": 1.0,
+      "recovered": 20,
+      "n": 20
+    },
+    {
+      "id": "BV_rel_032",
+      "domain": "relational",
+      "derived_from": "b_stripped",
+      "p_recover": 1.0,
+      "recovered": 20,
+      "n": 20
+    },
+    {
+      "id": "CV_rel_017",
+      "domain": "relational",
+      "derived_from": "c_stripped",
+      "p_recover": 1.0,
+      "recovered": 20,
+      "n": 20
+    }
+  ],
+  "mean_p_recover": 0.871,
+  "verdict": "DISCOVERY SYSTEMATICALLY FAILING"
+}

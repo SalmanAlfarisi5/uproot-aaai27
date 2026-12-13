@@ -1,0 +1,13 @@
+{
+  "tag": "greedy_vc",
+  "dry": false,
+  "method": "GREEDY_VC",
+  "n_targets": 300,
+  "stop_rule": "any-of-9 VERIFY on the surviving store (identical to OURS-VC)",
+  "seed": 42,
+  "workers": 12,
+  "adversary_model": "gpt-4o-mini-2024-07-18",
+  "llm_calls_total": 11385,
+  "spend_usd_est": 2.277,
+  "wall_s": 438.5
+}

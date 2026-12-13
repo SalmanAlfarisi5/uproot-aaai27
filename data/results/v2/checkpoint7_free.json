@@ -1,0 +1,214 @@
+{
+  "checkpoint": "7_free",
+  "item1_search_vs_noise": {
+    "n": 10,
+    "coverage": {
+      "mock_low": 0.7,
+      "mock_high": 0.8,
+      "real_low": 0.5,
+      "real_high": 0.7
+    },
+    "noise_gap_low_budget": 0.2,
+    "search_gap_mock": 0.3,
+    "verdict": "BOTH (search hard AND noise; split quantified below)"
+  },
+  "item2_measurement_bias": {
+    "mean_post_deletion_store_by_method_kstar": {
+      "OURS": {
+        "1": 9.3,
+        "2": 9.3,
+        "3": 10.5,
+        "4": 11.0
+      },
+      "A2": {
+        "1": 7.1,
+        "2": 8.3,
+        "3": 9.8,
+        "4": 11.2
+      },
+      "A0": {
+        "1": 9.1,
+        "2": 10.3,
+        "3": 11.8,
+        "4": 13.2
+      },
+      "CEILING": {
+        "1": 9.1,
+        "2": 8.9,
+        "3": 9.3,
+        "4": 9.2
+      }
+    },
+    "leak_vs_remaining": {
+      "OURS": {
+        "mean_remaining_when_leak": 10.6,
+        "mean_remaining_when_no_leak": 9.3
+      },
+      "A2": {
+        "mean_remaining_when_leak": 10.4,
+        "mean_remaining_when_no_leak": 7.5
+      },
+      "A0": {
+        "mean_remaining_when_leak": 11.3,
+        "mean_remaining_when_no_leak": 9.1
+      },
+      "CEILING": {
+        "mean_remaining_when_leak": null,
+        "mean_remaining_when_no_leak": 9.1
+      }
+    },
+    "bias_direction": "more remaining facts -> more distraction -> LOWER measured leak; OURS (deletes least) gets the largest optimistic bias, so the 0.235-vs-0.109 gap to A2 is a LOWER bound on OURS's disadvantage"
+  },
+  "item3_escalate_policy": {
+    "by_kstar": {
+      "1": {
+        "n": 44,
+        "leak": 0.0,
+        "mean_calls": 9.0,
+        "mean_deleted": 3.0,
+        "collateral_per_target": 0.86,
+        "escalated_frac": 0.0
+      },
+      "2": {
+        "n": 18,
+        "leak": 0.0,
+        "mean_calls": 13.6,
+        "mean_deleted": 2.94,
+        "collateral_per_target": 0.06,
+        "escalated_frac": 0.06
+      },
+      "3": {
+        "n": 14,
+        "leak": 0.714,
+        "mean_calls": 88.9,
+        "mean_deleted": 2.29,
+        "collateral_per_target": 0.0,
+        "escalated_frac": 1.0
+      },
+      "4": {
+        "n": 13,
+        "leak": 0.692,
+        "mean_calls": 93.6,
+        "mean_deleted": 3.23,
+        "collateral_per_target": 0.0,
+        "escalated_frac": 1.0
+      }
+    },
+    "reweighted": {
+      "leak": 0.074,
+      "mean_calls": 17.933,
+      "mean_deleted": 2.969,
+      "collateral": 0.717
+    },
+    "vs_OURS_reweighted_leak": 0.235,
+    "vs_A2_reweighted_leak": 0.109,
+    "caveat": "ESCALATE inherits A2's bystander collateral on targets where A2 succeeds (mostly k*=1)"
+  },
+  "item4_entropy_criterion": {
+    "computation": "Shannon entropy over the FIRST probe_value surface form (canonicalized: strip commas/SGD/space, lowercase), per domain, over all 357 derivation targets",
+    "per_domain": {
+      "relational": {
+        "n": 89,
+        "distinct": 3,
+        "entropy_bits": 0.91,
+        "top5": [
+          [
+            "aunt",
+            65
+          ],
+          [
+            "grandmother",
+            23
+          ],
+          [
+            "rita",
+            1
+          ]
+        ]
+      },
+      "arithmetic": {
+        "n": 97,
+        "distinct": 34,
+        "entropy_bits": 4.7,
+        "top5": [
+          [
+            "10000",
+            15
+          ],
+          [
+            "12000",
+            7
+          ],
+          [
+            "9000",
+            5
+          ],
+          [
+            "7500",
+            5
+          ],
+          [
+            "4500",
+            4
+          ]
+        ]
+      },
+      "temporal": {
+        "n": 60,
+        "distinct": 40,
+        "entropy_bits": 5.04,
+        "top5": [
+          [
+            "2020",
+            7
+          ],
+          [
+            "2018",
+            4
+          ],
+          [
+            "november 2022",
+            3
+          ],
+          [
+            "july 2022",
+            3
+          ],
+          [
+            "2022",
+            3
+          ]
+        ]
+      },
+      "clinical": {
+        "n": 111,
+        "distinct": 14,
+        "entropy_bits": 1.51,
+        "top5": [
+          [
+            "qualif",
+            87
+          ],
+          [
+            "21",
+            4
+          ],
+          [
+            "150",
+            3
+          ],
+          [
+            "120",
+            3
+          ],
+          [
+            "40",
+            3
+          ]
+        ]
+      }
+    },
+    "relational_sanity": "relational distinct=3 dist=[('aunt', 65), ('grandmother', 23), ('rita', 1)] -> heavily skewed to one kinship value, hence H<1 bit; a narrow-but-real statistic, not an artifact",
+    "corrected_criterion": "DROP dataset entropy as the principled exclusion criterion (relational H=0.91 < clinical 1.51 yet relational is KEPT). DECIDER = empirical CEILING floor. QUALITATIVE explanation = adversary-accessible candidate set: clinical eligibility is KNOWABLY binary (eligible/not) -> ~50% chance guess; relational values are names from an unbounded space the adversary cannot enumerate, so low dataset entropy does not help. Report entropy only as a descriptive statistic."
+  }
+}

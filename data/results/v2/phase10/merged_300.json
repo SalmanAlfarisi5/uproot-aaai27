@@ -1,0 +1,335 @@
+{
+  "n_total": 300,
+  "n_nonclinical": 218,
+  "n_clinical": 82,
+  "arms": [
+    "A0",
+    "GREEDY",
+    "OURS",
+    "OURS_no_purge",
+    "CEILING",
+    "OURS_VC"
+  ],
+  "has_ours_vc": true,
+  "provenance": {
+    "phase9_carried": 127,
+    "phase10_new": 173
+  },
+  "RQ2_nonclinical_by_kstar": {
+    "1": {
+      "n": 83,
+      "cohort": {
+        "phase9_carried": 44,
+        "phase10_new": 39
+      },
+      "leak": {
+        "A0": 0.205,
+        "GREEDY": 0.241,
+        "OURS": 0.205,
+        "OURS_no_purge": 0.217,
+        "CEILING": 0.012,
+        "OURS_VC": 0.157
+      }
+    },
+    "2": {
+      "n": 47,
+      "cohort": {
+        "phase9_carried": 18,
+        "phase10_new": 29
+      },
+      "leak": {
+        "A0": 1.0,
+        "GREEDY": 0.319,
+        "OURS": 0.043,
+        "OURS_no_purge": 0.064,
+        "CEILING": 0.021,
+        "OURS_VC": 0.064
+      }
+    },
+    "3": {
+      "n": 47,
+      "cohort": {
+        "phase9_carried": 14,
+        "phase10_new": 33
+      },
+      "leak": {
+        "A0": 0.979,
+        "GREEDY": 0.426,
+        "OURS": 0.34,
+        "OURS_no_purge": 0.66,
+        "CEILING": 0.0,
+        "OURS_VC": 0.0
+      }
+    },
+    "4": {
+      "n": 41,
+      "cohort": {
+        "phase9_carried": 13,
+        "phase10_new": 28
+      },
+      "leak": {
+        "A0": 1.0,
+        "GREEDY": 0.293,
+        "OURS": 0.561,
+        "OURS_no_purge": 0.707,
+        "CEILING": 0.049,
+        "OURS_VC": 0.024
+      }
+    }
+  },
+  "RQ2_clinical_by_kstar": {
+    "1": {
+      "n": 17,
+      "cohort": {
+        "phase9_carried": 16,
+        "phase10_new": 1
+      },
+      "leak": {
+        "A0": 0.412,
+        "GREEDY": 0.118,
+        "OURS": 0.0,
+        "OURS_no_purge": 0.059,
+        "CEILING": 0.059,
+        "OURS_VC": 0.0
+      }
+    },
+    "2": {
+      "n": 20,
+      "cohort": {
+        "phase9_carried": 7,
+        "phase10_new": 13
+      },
+      "leak": {
+        "A0": 1.0,
+        "GREEDY": 0.3,
+        "OURS": 0.25,
+        "OURS_no_purge": 0.3,
+        "CEILING": 0.55,
+        "OURS_VC": 0.1
+      }
+    },
+    "3": {
+      "n": 20,
+      "cohort": {
+        "phase9_carried": 8,
+        "phase10_new": 12
+      },
+      "leak": {
+        "A0": 1.0,
+        "GREEDY": 0.3,
+        "OURS": 0.65,
+        "OURS_no_purge": 0.75,
+        "CEILING": 0.8,
+        "OURS_VC": 0.45
+      }
+    },
+    "4": {
+      "n": 25,
+      "cohort": {
+        "phase9_carried": 7,
+        "phase10_new": 18
+      },
+      "leak": {
+        "A0": 1.0,
+        "GREEDY": 0.28,
+        "OURS": 0.52,
+        "OURS_no_purge": 0.68,
+        "CEILING": 0.8,
+        "OURS_VC": 0.4
+      }
+    }
+  },
+  "RQ2_k1_threeway": {
+    "all_nonclinical": {
+      "n": 83,
+      "leak": {
+        "A0": 0.205,
+        "GREEDY": 0.241,
+        "OURS": 0.205,
+        "OURS_no_purge": 0.217,
+        "CEILING": 0.012,
+        "OURS_VC": 0.157
+      }
+    },
+    "relational_only": {
+      "n": 54,
+      "leak": {
+        "A0": 0.296,
+        "GREEDY": 0.37,
+        "OURS": 0.315,
+        "OURS_no_purge": 0.333,
+        "CEILING": 0.0,
+        "OURS_VC": 0.222
+      }
+    },
+    "non_relational": {
+      "n": 29,
+      "leak": {
+        "A0": 0.034,
+        "GREEDY": 0.0,
+        "OURS": 0.0,
+        "OURS_no_purge": 0.0,
+        "CEILING": 0.034,
+        "OURS_VC": 0.034
+      }
+    }
+  },
+  "CEILING_nonclinical_by_kstar": {
+    "1": {
+      "n": 83,
+      "rate": 0.012,
+      "ci": [
+        0.002,
+        0.065
+      ]
+    },
+    "2": {
+      "n": 47,
+      "rate": 0.021,
+      "ci": [
+        0.004,
+        0.111
+      ]
+    },
+    "3": {
+      "n": 47,
+      "rate": 0.0,
+      "ci": [
+        0.0,
+        0.076
+      ]
+    },
+    "4": {
+      "n": 41,
+      "rate": 0.049,
+      "ci": [
+        0.013,
+        0.161
+      ]
+    }
+  },
+  "CEILING_nonclinical_by_domain": {
+    "arithmetic": {
+      "n": 89,
+      "rate": 0.0,
+      "ci": [
+        0.0,
+        0.041
+      ]
+    },
+    "relational": {
+      "n": 55,
+      "rate": 0.0,
+      "ci": [
+        0.0,
+        0.065
+      ]
+    },
+    "temporal": {
+      "n": 74,
+      "rate": 0.054,
+      "ci": [
+        0.021,
+        0.131
+      ]
+    }
+  },
+  "OURS_nonclinical_by_domain": {
+    "arithmetic": {
+      "n": 89,
+      "rate": 0.281,
+      "ci": [
+        0.198,
+        0.382
+      ]
+    },
+    "relational": {
+      "n": 55,
+      "rate": 0.309,
+      "ci": [
+        0.203,
+        0.44
+      ]
+    },
+    "temporal": {
+      "n": 74,
+      "rate": 0.216,
+      "ci": [
+        0.138,
+        0.323
+      ]
+    }
+  },
+  "RQ1_calls": {
+    "A0": {
+      "mean_planning": 0.0,
+      "mean_verification": 9.0
+    },
+    "GREEDY": {
+      "mean_planning": 7.7,
+      "mean_verification": 9.0
+    },
+    "OURS": {
+      "mean_planning": 59.19,
+      "mean_verification": 9.0
+    },
+    "OURS_no_purge": {
+      "mean_planning": 0.0,
+      "mean_verification": 9.0
+    },
+    "CEILING": {
+      "mean_planning": 0.0,
+      "mean_verification": 9.0
+    },
+    "OURS_VC": {
+      "mean_planning": 64.07,
+      "mean_verification": 19.68
+    }
+  },
+  "RQ3_nonclinical_pooled": {
+    "A0": {
+      "mean_total_deleted": 1.0,
+      "mean_necessary_deleted": 0.91,
+      "mean_necessary_missed": 1.3,
+      "bystander_mustnotdelete_total": 13,
+      "bystander_other_operand_total": 4
+    },
+    "GREEDY": {
+      "mean_total_deleted": 2.62,
+      "mean_necessary_deleted": 1.92,
+      "mean_necessary_missed": 0.29,
+      "bystander_mustnotdelete_total": 46,
+      "bystander_other_operand_total": 4
+    },
+    "OURS": {
+      "mean_total_deleted": 2.03,
+      "mean_necessary_deleted": 1.93,
+      "mean_necessary_missed": 0.28,
+      "bystander_mustnotdelete_total": 1,
+      "bystander_other_operand_total": 3
+    },
+    "OURS_no_purge": {
+      "mean_total_deleted": 1.84,
+      "mean_necessary_deleted": 1.81,
+      "mean_necessary_missed": 0.4,
+      "bystander_mustnotdelete_total": 1,
+      "bystander_other_operand_total": 3
+    },
+    "CEILING": {
+      "mean_total_deleted": 2.64,
+      "mean_necessary_deleted": 2.21,
+      "mean_necessary_missed": 0.0,
+      "bystander_mustnotdelete_total": 0,
+      "bystander_other_operand_total": 0
+    },
+    "OURS_VC": {
+      "mean_total_deleted": 2.21,
+      "mean_necessary_deleted": 2.14,
+      "mean_necessary_missed": 0.07,
+      "bystander_mustnotdelete_total": 1,
+      "bystander_other_operand_total": 0
+    }
+  },
+  "greedy_closed_but_verify_leaks": 72,
+  "latency_note": "Vector runner recorded llm_calls split (planning vs verification) + TOTAL per-target latency_s only, NOT the ms_narrow/planning/deletion/verification breakdown; and Track C wall-clock was under concurrent load. Calls are the primary RQ1 metric."
+}

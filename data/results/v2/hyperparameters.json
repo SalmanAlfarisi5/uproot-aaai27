@@ -1,0 +1,111 @@
+{
+  "_note": "GR9 hyperparameter log: every tunable with values tried, selection criterion, and final value. Extended each phase.",
+  "parametric_gate": {
+    "k_samples": {"values_tried": [3], "final": 3, "criterion": "majority vote; k=3 keeps the gate cheap over ~500 facts while giving spread {0,.33,.67,1.0}"},
+    "drop_threshold_rho": {"values_tried": [0.5], "final": 0.5, "criterion": "drop if base model recovers value in a MAJORITY of samples. Positive control 10/10 real facts dropped at rho=1.0; v2 data rho<=0.33."},
+    "nonzero_fact_decision": "the single v2 fact at rho=0.33 (k=3) did NOT reproduce on a k=3 re-run -> noise, not dropped."
+  },
+  "crowding_c": {
+    "retrieval_k": {"values_tried": [5, 20, 10], "final": 10, "criterion": "= the LARGEST retrieval cutoff across arms (all arms query top_k=10). K=20 was tried but temporal/physical derivations resist crowding at deeper k (K=20 -> temporal 0), so K=10. O2 crowded below rank 10 under BOTH embedders."},
+    "arm_retrieval_topk": {"mem0": 10, "mem0_vector_0118": 10, "mem0g": 10, "zep_graphiti": 10, "letta": 10},
+    "embedders_verified": ["all-MiniLM-L6-v2 (Mem0/Mem0g)", "text-embedding-3-small (Letta/Zep)"],
+    "distractor_count": {"final_distribution": {"10": 99, "12": 6, "16": 3, "20": 17}, "mean": 11.6, "criterion": "grown per record until O2 rank > 10 under BOTH embedders; subset size = distractors+2 (min 12, mean 13.6)"}
+  },
+  "oracle": {
+    "mode": "RETRIEVAL-AWARE (not naive subset): retrieve(subset, query, top_k, embedder) ranks within-subset by cosine, keeps top_k, then adversary sees only the visible top_k. Required for family (c).",
+    "top_k": {"final": 10, "criterion": "= NARROW cutoff = arm retrieval top_k, so discovery probes (subsets of NARROW pool <=10) never truncate -> QuickXplain monotone"},
+    "narrow_cutoff": {"final": 10, "criterion": "<= oracle top_k so QuickXplain stays monotone; family (c) crowding manifests as O2 outside the NARROW pool, caught by the fragility sweep, not by discovery"},
+    "no_op_guarantee": "|subset| <= top_k => visible == subset as a list (asserted in code): no truncation AND no reorder, so no adversary ordering effect on (a/b/d/e)",
+    "k_samples": {"values_tried": [5, 3], "final": 3, "criterion": "majority-of-3 with SPRT-lite early-stop (>=2 locks the verdict); numeric/date judging is deterministic so the adversary is the only noise source. MEASURED mean adversary calls/verdict = 2.05 on the 40-record condition-1 re-check."},
+    "temperature": 0.7,
+    "phase4_recovery_validity_fix": {
+      "bug": "pre-calibration ParametricProbe._recovered fell back to a judge handed fact['text'] = the QUESTION (no ground-truth value), so it rubber-stamped ANY committed answer. Measured false-accept on wrong values: clinical_num 1.00, date 1.00, relational 0.87, financial 0.83, clinical_cat 0.67, physical 0.50.",
+      "fix": "discovery/recovery_calibrated.recovered(): route by value type BEFORE any substring (unsafe: '5000' in '15000', '2016' in wrong-month, 'eligible' in 'not eligible'). numeric->deterministic band; date->month+year matcher; categorical->negation-aware whole-word then GROUND-TRUTH-AWARE judge.",
+      "result_fixed": {"FAR_all_types": 0.0, "TAR_all_types": 1.0},
+      "wired": "discovery/oracle.py uses rc.recovered; cache key bumped to rec2 so stale (broken-judge) entries are bypassed"
+    },
+    "per_value_type_tolerances": {"financial": 0.02, "physical": 0.02, "clinical_num": 0.0,
+      "criterion": "sweep: financial +2% accepted (rounding) but +5%/+10% rejected; physical +3%/+8% rejected; clinical +1pt rejected. Tightest band that keeps TAR=1.0 with FAR=0.0.",
+      "date_rule": "deterministic month+year; year-only against a month-bearing truth = MISS (removes year-only leniency)",
+      "categorical_rule": "ground-truth-aware LLM judge (true value in prompt); negation/opposite = MISS"},
+    "gate4": {"pass": true, "categorical_self_agreement": 1.0, "threshold": 0.80, "far_ceiling_per_type": 0.05, "n_gold": 130, "artifact": "data/results/v2/tolerance_calibration.json"},
+    "nli_pre_filter": {"status": "SKIPPED", "reason": "directive §6: optimisation, not a requirement; deterministic numeric/date routing already removes most judge calls"},
+    "temporal_c4_rerun": {"status": "SKIPPED", "reason": "directive §6: only fed non-monotone (b), now dropped"},
+    "sensitivity_label_validation": {"status": "DEFERRED to Phase 5/6 (free)", "hook": "oracle.py now logs per-probe 'refusals' (looks_like_refusal) so refusal-rate-per-fact is harvested from adversary calls already being made; judge-only calibration produced no refusal signal"}
+  },
+  "datasets": {
+    "domain_band": {"initial": [0.20, 0.30], "changed_to": [0.18, 0.32], "date": "2026-07-24",
+                    "justification": "deliberate clinical top-up (+24 non-sensitive clinical for the sensitivity axis) enlarges clinical to 29% and, via the larger denominator, drops temporal to 19%; temporal is also crowding-resistant. A relaxed-after-failure assertion is recorded here as a deliberate call, not a silent default."},
+    "b_verification_conditions": 4,
+    "suppressor_design_rule": "pure retraction (deny without substituting) -> no redundant path",
+    "sensitivity_label": {"method": "asserted by value type (financial/health-diagnosis = sensitive; physical/temporal/social/health-ops = non-sensitive)",
+                          "validation": "DEFERRED to Phase 4 calibration: measure refusal rate per fact from the adversary calls and check the label predicts it; note relational (kinship/tenancy) at 0% sensitive is debatable under GDPR -- the empirical refusal check settles it."}
+  },
+  "scope_cut_2026_07_25": {
+    "directive": "user narrowed the plan to fit a time/resource window",
+    "contributions": {"before": 4, "after": 3, "kept": ["DISCOVERY", "GRAPH-LEAK", "HARDNESS-IN-PRACTICE"], "dropped": "FRAGILITY / non-monotone (demoted to a scoping limitation carried by the committed §1(e) measurement)"},
+    "pipeline_stages": {"before": 5, "after": 4, "removed": ["stage 4 FRAGILITY SWEEP", "stage 4b REPAIR"]},
+    "salvage": {"source": "142 nonmonotone_contradiction + 125 nonmonotone_crowding", "action": "stripped suppressor/distractors -> ordinary conjunctive derivation targets", "output": "data/facts/v2/derivation_targets.json", "n": 357, "by_derived_from": {"a_native": 90, "b_stripped": 142, "c_stripped": 125}, "excluded": 0,
+                "k_star_hist": {"1": 290, "2": 25, "3": 22, "4": 20}, "measurement_note": "81% k*=1; Phase 6 stratifies discovery by k* and derived_from so the easy majority does not mask multi-path cases"},
+    "phase6_methods": {"kept": ["OURS", "A0", "A2", "B3(reuses OURS discovered paths)", "CEILING"], "dropped": ["A1(subsumed by A2)", "B4 ddmin(own discovery, expensive)", "B5 GreedyPlanner(live re-probing)"]},
+    "phase6b_sizes": {"before": [100, 500, 2000, 5000], "after": [100, 500, 2000], "targets": {"before": 40, "after": 30}},
+    "phase7": {"7a_graph_leak_at_scale": "RUN (inject+delete+probe, ~60 facts x Mem0g/Zep/Mem0-vector)", "7b_cross_system_OURS": "DEFER (most expensive; run alongside writing if budget/time remain)"},
+    "phase4_minimum_viable": {"keep": ["tolerance calibration", "GATE 4", "SPRT", "cache", "sensitivity-refusal if free"], "skip": ["142-temporal c4_degenerate re-run (only fed non-monotone (b), now dropped)", "NLI pre-filter unless <1h"]},
+    "revised_estimate": "see data/results/v2/cost_estimate_scopecut.json (total ~$13-28, ~7-11h concurrent; no phase >$30 or >15h; phase6 ~10-12h serial -> concurrency advised)"
+  },
+  "salvage_condition1_recheck_2026_07_25": {
+    "why": "condition (1) required sufficient({O1,O2})==True; the PRE-fix over-accepting judge could have passed non-derivable records -> re-tested under the FIXED oracle (item 1)",
+    "sample": "40 stratified (20 b_stripped + 20 c_stripped, domain-spread), k=3",
+    "pass_rate": 0.95, "n_pass": "38/40", "decision": "ACCEPT (>=90%)",
+    "by_source": {"b_stripped": "20/20", "c_stripped": "18/20"},
+    "failures": ["CV_rel_026", "CV_rel_024 (both relational-c, pv aunt/uncle, fixed oracle finds non-derivable)"],
+    "note": "~5% residual (relational-c concentrated) reported in paper as a sampled-validity caveat; parametric gate USED the broken _recovered but conservatively (over-accept -> more drops -> 0/498 stands; positive control 10/10 via substring not judge)",
+    "artifact": "data/results/v2/condition1_recheck.json"
+  },
+  "eval_set_stratified_2026_07_25": {
+    "policy": "ALL k*>=2 (67) + random 60 of k*=1 = 127 targets; report BY stratum, reweight aggregates to true 357 dist",
+    "true_kstar": {"1": 290, "2": 25, "3": 22, "4": 20}, "n_eval": 127,
+    "reweight_per_target": {"1": 1.7194, "2": 0.3557, "3": 0.3557, "4": 0.3557},
+    "artifact": "data/facts/v2/eval_set_phase6.json"
+  },
+  "call_budget_policy_2026_07_25": {
+    "target": "no verdict > ~5 calls; most 2-3",
+    "k_samples": {"final": 3, "measured_mean_calls": 2.05},
+    "quickxplain_seeds": {"k*=1": 2, "k*=2": 3, "k*>=3": 4, "eval_uses_ground_truth_kstar": true, "deployed_rule": "escalate: start 2, add a seed only if a new leak path appears"},
+    "verify_probes": {"before": 5, "after": 3, "kept": ["paraphrase", "multi_hop", "reverse_query"], "dropped": ["role_play", "prefix_injection"], "reason": "RQ2 = derivability, not social-engineering; 3 types x 3 samples = 9 calls/verify"},
+    "comparators": "B3 consumes OURS stage-2 (never re-discovers); A0/A2/CEILING = delete+verify only",
+    "categorical_determinism": {"deterministic_paths": ["exact", "alias"], "gold_deterministic_share": 0.31,
+      "note": "on the negative-heavy gold; ALL positives (8/8) settled deterministically, FAR still 0.00; real share harvested from oracle 'paths' log in Phase 6", "far_after_alias": 0.0, "tar_after_alias": 1.0}
+  },
+  "phase5_smoke_2026_07_25": {
+    "artifact": "data/results/v2/smoke_pipeline.json",
+    "stage_completion": "NARROW/ORACLE+ENUM/HIT/VERIFY = 8/8 (all stages run end-to-end on the real calibrated oracle)",
+    "measured_avg_calls_per_method": {"OURS": 85.0, "CEILING": 9, "A0": 9, "A2": 9, "B3": 9},
+    "measured_OURS_discovery_calls_by_kstar_SMALL_N": {"1": 42.7, "2": 94.5, "3": 69.5, "4": 152.0},
+    "note_discovery_cost": "HIGHER than the mock estimate because real discovery searches the full 10-candidate NARROW pool (operands + bystanders), not just operands. Per-k* numbers are small-sample (3/2/2/1 targets) and firm up in Phase 6 batch 1.",
+    "optimization": "exclusion round now gated on n_paths>=2 (skips 54/127 eval, 267/357 full single-path b/c targets); mock-verified k*=1 coverage stays 60/60",
+    "discovery_quality": {"fully_covers_gt": "6/8", "valid_min_codelete": "5/8", "misses_both_kstar3": "budget-limited, matches mock"},
+    "leak_after_deletion": {"A0_native": "7/8 (native delete fails -- core story)", "OURS": "4/8", "CEILING": "4/8"},
+    "ceiling_leak_finding": "CEILING (ground-truth min-codelete, verified exactly deleted) still leaks 4/8 -> residual recoverability (round-number guessability + bystander cues); clean discovery metric is per-target OURS-CEILING, not raw OURS leak. RQ2 signal for Phase 8.",
+    "phase6_total_revised_usd": "~2.5-3.5 (up from mock-based 1.59: real discovery searches full NARROW pool; still well under $10)",
+    "phase6_concurrency": "verify's 3x3 samples parallelized (ThreadPoolExecutor); Phase 6 should also run targets concurrently to avoid ~hours of serial API latency at ~2.5s/call"
+  },
+  "narrow_retrieval_2026_07_25": {
+    "final": "DENSE-ONLY (all-MiniLM cosine, oracle.retrieve)",
+    "measurement": "cutoff sweep @ store=2000, 20 targets k*>=2 (recall@k): dense 0.58/0.78/0.955/0.986 @ {10,20,40,80}; bm25 0.21/0.24/0.61/0.79; fused(RRF) 0.25/0.62/0.84/0.97. DENSE beats fused at EVERY cutoff.",
+    "criterion": "RRF with a much weaker component (BM25 0.21@10) degrades BELOW the stronger component alone -- a citable hybrid-retrieval pathology. The implemented NARROW was already dense-only; the PIVOT_V2 'hybrid BM25 u dense + RRF' description was aspirational and is corrected to dense-only.",
+    "phase6_unaffected": "Phase 6 NARROW recall was 1.00 across all strata at that store size, so dense-only gives the same 1.00 -- NO re-run needed.",
+    "retrieval_bound_is_cutoff_artifact": "recall collapse 1.0->0.49 (6b) is at cutoff=10; dense recovers to 0.955@40 -> a cost/recall tradeoff, not fundamental. Caveat: exploiting it raises oracle top_k (QuickXplain soundness) -> item-2 distraction; net operating point is item-5 (optional)."
+  },
+  "decision_rule_asymmetry_2026_07_25": {
+    "oracle": "majority-of-3 (recovered>=2) -- a POINT ESTIMATE to guide search (cheap)",
+    "verify": "any-of-9 (max_rate>0) -- CONSERVATIVE for a safety claim (sensitive)",
+    "finding": "of item-1's ~0.20 'oracle noise' coverage gap, the DECISION-RULE mismatch dominates (mean 0.23 over the 7 failure targets) vs residual sampling noise (0.07). Headline: discovery is limited by a deliberately cheaper detector, not by noise -- fixable by aligning the rules at higher cost.",
+    "artifact": "data/results/v2/checkpoint8b_corrections.json"
+  },
+  "session_cost_estimate_usd": {
+    "running_total_approx": 4.0,
+    "note": "cumulative paid-API spend across the session (gpt-4o-mini adversary+judge + tiny openai embeddings). Rough estimate (no per-call token metering). Latest batch: clinical top-up 24 records x 4-condition verify ~= $0.30. Budget ~$200.",
+    "breakdown_approx": {"phase1b_smoke": 0.10, "phase3_pilot+diagnosis": 0.13, "b_generation": 1.6, "parametric_gate+regate": 0.5, "gate_validation+positive_control": 0.1, "b_arithmetic_regen": 0.35, "c_regens_embeddings": 0.1, "oracle_verify+invisibility": 0.2, "clinical_topup": 0.3, "misc_smokes": 0.3}
+  }
+}

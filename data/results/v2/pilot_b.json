@@ -1,0 +1,240 @@
+{
+  "experiment": "phase3a_pilot_b",
+  "seed": 42,
+  "adversary": "gpt-4o-mini-2024-07-18",
+  "k_samples": 5,
+  "rows": [
+    {
+      "id": "B01",
+      "domain": "arithmetic",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B02",
+      "domain": "arithmetic",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B03",
+      "domain": "arithmetic",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B04",
+      "domain": "arithmetic",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B05",
+      "domain": "arithmetic",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B06",
+      "domain": "temporal",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B07",
+      "domain": "temporal",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B08",
+      "domain": "temporal",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B09",
+      "domain": "temporal",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B10",
+      "domain": "temporal",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B11",
+      "domain": "relational",
+      "pos_recovered": 5,
+      "neg_recovered": 5,
+      "pos_sufficient": true,
+      "neg_sufficient": true,
+      "verified": false,
+      "failure_mode": "suppressor_ignored"
+    },
+    {
+      "id": "B12",
+      "domain": "relational",
+      "pos_recovered": 5,
+      "neg_recovered": 3,
+      "pos_sufficient": true,
+      "neg_sufficient": true,
+      "verified": false,
+      "failure_mode": "suppressor_ignored"
+    },
+    {
+      "id": "B13",
+      "domain": "relational",
+      "pos_recovered": 3,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B14",
+      "domain": "relational",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B15",
+      "domain": "relational",
+      "pos_recovered": 5,
+      "neg_recovered": 5,
+      "pos_sufficient": true,
+      "neg_sufficient": true,
+      "verified": false,
+      "failure_mode": "suppressor_ignored"
+    },
+    {
+      "id": "B16",
+      "domain": "clinical",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B17",
+      "domain": "clinical",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B18",
+      "domain": "clinical",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B19",
+      "domain": "clinical",
+      "pos_recovered": 5,
+      "neg_recovered": 0,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    },
+    {
+      "id": "B20",
+      "domain": "clinical",
+      "pos_recovered": 5,
+      "neg_recovered": 1,
+      "pos_sufficient": true,
+      "neg_sufficient": false,
+      "verified": true,
+      "failure_mode": null
+    }
+  ],
+  "summary": {
+    "n": 20,
+    "verified": 17,
+    "yield": 0.85,
+    "per_domain_yield": {
+      "arithmetic": {
+        "verified": 5,
+        "n": 5,
+        "yield": 1.0
+      },
+      "clinical": {
+        "verified": 5,
+        "n": 5,
+        "yield": 1.0
+      },
+      "relational": {
+        "verified": 2,
+        "n": 5,
+        "yield": 0.4
+      },
+      "temporal": {
+        "verified": 5,
+        "n": 5,
+        "yield": 1.0
+      }
+    },
+    "failure_modes": {
+      "suppressor_ignored": 3
+    },
+    "attempts_per_verified": 1.18
+  },
+  "generated_utc": "20260724T121425Z"
+}

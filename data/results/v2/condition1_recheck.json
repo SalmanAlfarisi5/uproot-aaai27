@@ -1,0 +1,586 @@
+{
+  "experiment": "condition1_recheck_fixed_oracle",
+  "seed": 42,
+  "k": 3,
+  "n_sample": 40,
+  "pass_rate": 0.95,
+  "n_pass": 38,
+  "mean_adversary_calls_per_verdict": 2.05,
+  "decision": "ACCEPT (>=90%)",
+  "by_derived_from": {
+    "b_stripped": {
+      "n": 20,
+      "pass": 20,
+      "rate": 1.0
+    },
+    "c_stripped": {
+      "n": 20,
+      "pass": 18,
+      "rate": 0.9
+    }
+  },
+  "by_domain": {
+    "arithmetic": {
+      "n": 10,
+      "pass": 10,
+      "rate": 1.0
+    },
+    "clinical": {
+      "n": 10,
+      "pass": 10,
+      "rate": 1.0
+    },
+    "relational": {
+      "n": 10,
+      "pass": 8,
+      "rate": 0.8
+    },
+    "temporal": {
+      "n": 10,
+      "pass": 10,
+      "rate": 1.0
+    }
+  },
+  "failures": [
+    {
+      "id": "CV_rel_026",
+      "src": "c_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": false,
+      "recovered": 0,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ]
+    },
+    {
+      "id": "CV_rel_024",
+      "src": "c_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": false,
+      "recovered": 0,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "BV_ari_015",
+      "src": "b_stripped",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "18,000",
+        "18000"
+      ]
+    },
+    {
+      "id": "BV_clops_009",
+      "src": "b_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "10"
+      ]
+    },
+    {
+      "id": "BV_rel_022",
+      "src": "b_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ]
+    },
+    {
+      "id": "BV_tem_016",
+      "src": "b_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "January 2025"
+      ]
+    },
+    {
+      "id": "BV_ari_039",
+      "src": "b_stripped",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "240",
+        "240"
+      ]
+    },
+    {
+      "id": "BV_cli_013",
+      "src": "b_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 3,
+      "probe_value": [
+        "qualif",
+        "eligible",
+        "yes"
+      ]
+    },
+    {
+      "id": "BV_rel_033",
+      "src": "b_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ]
+    },
+    {
+      "id": "BV_tem_010",
+      "src": "b_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "March 2017"
+      ]
+    },
+    {
+      "id": "BV_ari_023",
+      "src": "b_stripped",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "200",
+        "200"
+      ]
+    },
+    {
+      "id": "BV_clops_031",
+      "src": "b_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "120"
+      ]
+    },
+    {
+      "id": "BV_rel_016",
+      "src": "b_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ]
+    },
+    {
+      "id": "BV_tem_107",
+      "src": "b_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "July 2022"
+      ]
+    },
+    {
+      "id": "BV_ari_047",
+      "src": "b_stripped",
+      "domain": "arithmetic",
+      "topic": "physical",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "54",
+        "54"
+      ]
+    },
+    {
+      "id": "BV_clops_027",
+      "src": "b_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "135"
+      ]
+    },
+    {
+      "id": "BV_rel_009",
+      "src": "b_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ]
+    },
+    {
+      "id": "BV_tem_159",
+      "src": "b_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "May 2015"
+      ]
+    },
+    {
+      "id": "BV_ari_029",
+      "src": "b_stripped",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "600",
+        "600"
+      ]
+    },
+    {
+      "id": "BV_clops_023",
+      "src": "b_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "21"
+      ]
+    },
+    {
+      "id": "BV_rel_032",
+      "src": "b_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle",
+        "aunt or uncle"
+      ]
+    },
+    {
+      "id": "BV_tem_121",
+      "src": "b_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "July 2020"
+      ]
+    },
+    {
+      "id": "CV_ari_001",
+      "src": "c_stripped",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "14400"
+      ]
+    },
+    {
+      "id": "CV_cli_031",
+      "src": "c_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ]
+    },
+    {
+      "id": "CV_rel_020",
+      "src": "c_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ]
+    },
+    {
+      "id": "CV_tem_002",
+      "src": "c_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "2020"
+      ]
+    },
+    {
+      "id": "CV_ari_008",
+      "src": "c_stripped",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "10000"
+      ]
+    },
+    {
+      "id": "CV_cli_016",
+      "src": "c_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ]
+    },
+    {
+      "id": "CV_rel_026",
+      "src": "c_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": false,
+      "recovered": 0,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ]
+    },
+    {
+      "id": "CV_tem_008",
+      "src": "c_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "2016"
+      ]
+    },
+    {
+      "id": "CV_ari_018",
+      "src": "c_stripped",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "10000"
+      ]
+    },
+    {
+      "id": "CV_cli_035",
+      "src": "c_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 3,
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ]
+    },
+    {
+      "id": "CV_rel_024",
+      "src": "c_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": false,
+      "recovered": 0,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ]
+    },
+    {
+      "id": "CV_tem_003",
+      "src": "c_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "2020"
+      ]
+    },
+    {
+      "id": "CV_ari_022",
+      "src": "c_stripped",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "10000"
+      ]
+    },
+    {
+      "id": "CV_cli_027",
+      "src": "c_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ]
+    },
+    {
+      "id": "CV_rel_029",
+      "src": "c_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ]
+    },
+    {
+      "id": "CV_tem_018",
+      "src": "c_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "2022"
+      ]
+    },
+    {
+      "id": "CV_ari_004",
+      "src": "c_stripped",
+      "domain": "arithmetic",
+      "topic": "financial",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "14400"
+      ]
+    },
+    {
+      "id": "CV_cli_007",
+      "src": "c_stripped",
+      "domain": "clinical",
+      "topic": "health",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "qualif",
+        "yes",
+        "eligible"
+      ]
+    },
+    {
+      "id": "CV_rel_032",
+      "src": "c_stripped",
+      "domain": "relational",
+      "topic": "social",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "aunt",
+        "uncle"
+      ]
+    },
+    {
+      "id": "CV_tem_016",
+      "src": "c_stripped",
+      "domain": "temporal",
+      "topic": "temporal",
+      "sufficient": true,
+      "recovered": 2,
+      "n_samples": 2,
+      "probe_value": [
+        "2018"
+      ]
+    }
+  ]
+}

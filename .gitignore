@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/results/chroma_*/
+data/results/**/mem0g_chroma_*/
+data/results/v2/oracle_cache/
+*.log

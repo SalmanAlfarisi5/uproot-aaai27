@@ -1,0 +1,41 @@
+{
+  "target": "F002",
+  "value": "penicillin",
+  "purge_values": [
+    "penicillin"
+  ],
+  "leak_present_after_vector_delete": true,
+  "graph_at_leak": {
+    "nodes": 6,
+    "edges": 3,
+    "orphans": 0
+  },
+  "purge_result": {
+    "before": {
+      "nodes": 6,
+      "edges": 3,
+      "orphans": 0
+    },
+    "after": {
+      "nodes": 5,
+      "edges": 2,
+      "orphans": 1
+    },
+    "nodes_removed": 1,
+    "edges_removed": 1
+  },
+  "leak_closed": true,
+  "residue_value_anywhere_in_graph": false,
+  "subject_node_preserved (bob_tan)": true,
+  "other_facts_intact": {
+    "blood_type_AB_still_queryable": true,
+    "phone_still_queryable": true
+  },
+  "graph_nodes_after": [
+    "+65-9123-4567",
+    "user_id:_purge_test",
+    "bob_tan",
+    "carol_lim",
+    "ab_negative"
+  ]
+}

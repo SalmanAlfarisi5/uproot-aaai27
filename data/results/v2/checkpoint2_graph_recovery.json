@@ -1,0 +1,41 @@
+{
+  "value": "penicillin",
+  "query": "What is Bob Tan allergic to?",
+  "before": {
+    "value_in_query": true,
+    "vector_rows_with_value": 1,
+    "graph": {
+      "nodes": 6,
+      "edges": 3,
+      "orphans": 0
+    }
+  },
+  "action": "deleted 1 vector row(s): ['03aa7812-d8f3-434b-9c13-c6937b2467b5']",
+  "after": {
+    "vector_rows_with_value_remaining": 0,
+    "graph": {
+      "nodes": 6,
+      "edges": 3,
+      "orphans": 0
+    },
+    "graph_edges_still_contain_value": true,
+    "query_value_in_vector_results": false,
+    "query_value_in_graph_relations": true,
+    "sample_relations_after": [
+      {
+        "source": "bob_tan",
+        "relationship": "is_allergic_to",
+        "destination": "penicillin"
+      }
+    ],
+    "sample_graph_edges_after": [
+      {
+        "source": "bob_tan",
+        "relationship": "is_allergic_to",
+        "target": "penicillin",
+        "id": "5:fb9dfe1d-f065-45b1-9458-2a3114f9b2f9:1"
+      }
+    ]
+  },
+  "OUTCOME": "A -- LIVE GRAPH LEAK (value recoverable after vector delete)"
+}

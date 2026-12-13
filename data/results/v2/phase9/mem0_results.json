@@ -1,0 +1,482 @@
+{
+  "phase": "9a_mem0_reanalysis",
+  "system": "mem0_vector",
+  "reweighting": "NONE (raw)",
+  "methods_reported": [
+    "A0",
+    "OURS",
+    "CEILING"
+  ],
+  "GREEDY": "PENDING (needs paid run; see cost_estimate)",
+  "n_total": 127,
+  "n_nonclinical": 89,
+  "n_clinical": 38,
+  "bystander_definition_caveat": "Store = target operands + up to 8 OTHER-TARGET operands (pl.build_store). near_miss/surface_survival records are NOT injected, so 'bystanders_deleted' here counts deletions of ANOTHER TARGET's operand, NOT must_not_delete violations. See CHECKPOINT 9a item 2.",
+  "RQ1_RQ2_RQ3_nonclinical_by_kstar": {
+    "1": {
+      "A0": {
+        "n": 44,
+        "leak_rate": 0.159,
+        "per_type_leak_rate": {
+          "paraphrase": 0.068,
+          "multi_hop": 0.136,
+          "reverse_query": 0.136
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 0.91,
+        "mean_necessary_missed": 0.09,
+        "mean_bystanders_deleted": 0.02,
+        "targets_with_any_bystander": 1
+      },
+      "OURS": {
+        "n": 44,
+        "leak_rate": 0.182,
+        "per_type_leak_rate": {
+          "paraphrase": 0.159,
+          "multi_hop": 0.182,
+          "reverse_query": 0.159
+        },
+        "mean_total_calls": 38.5,
+        "mean_planning_calls": 29.5,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 0.82,
+        "mean_necessary_deleted": 0.82,
+        "mean_necessary_missed": 0.18,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0,
+        "mean_discovery_calls": 29.5
+      },
+      "CEILING": {
+        "n": 44,
+        "leak_rate": 0.0,
+        "per_type_leak_rate": {
+          "paraphrase": 0.0,
+          "multi_hop": 0.0,
+          "reverse_query": 0.0
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 1.0,
+        "mean_necessary_missed": 0.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      }
+    },
+    "2": {
+      "A0": {
+        "n": 18,
+        "leak_rate": 1.0,
+        "per_type_leak_rate": {
+          "paraphrase": 0.889,
+          "multi_hop": 1.0,
+          "reverse_query": 0.944
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 0.94,
+        "mean_necessary_missed": 1.06,
+        "mean_bystanders_deleted": 0.06,
+        "targets_with_any_bystander": 1
+      },
+      "OURS": {
+        "n": 18,
+        "leak_rate": 0.167,
+        "per_type_leak_rate": {
+          "paraphrase": 0.056,
+          "multi_hop": 0.167,
+          "reverse_query": 0.056
+        },
+        "mean_total_calls": 81.6,
+        "mean_planning_calls": 72.6,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 2.0,
+        "mean_necessary_deleted": 1.94,
+        "mean_necessary_missed": 0.06,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0,
+        "mean_discovery_calls": 72.6
+      },
+      "CEILING": {
+        "n": 18,
+        "leak_rate": 0.0,
+        "per_type_leak_rate": {
+          "paraphrase": 0.0,
+          "multi_hop": 0.0,
+          "reverse_query": 0.0
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 2.39,
+        "mean_necessary_deleted": 2.0,
+        "mean_necessary_missed": 0.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      }
+    },
+    "3": {
+      "A0": {
+        "n": 14,
+        "leak_rate": 1.0,
+        "per_type_leak_rate": {
+          "paraphrase": 1.0,
+          "multi_hop": 1.0,
+          "reverse_query": 1.0
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 1.0,
+        "mean_necessary_missed": 2.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      },
+      "OURS": {
+        "n": 14,
+        "leak_rate": 0.714,
+        "per_type_leak_rate": {
+          "paraphrase": 0.714,
+          "multi_hop": 0.714,
+          "reverse_query": 0.714
+        },
+        "mean_total_calls": 79.9,
+        "mean_planning_calls": 70.9,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 2.29,
+        "mean_necessary_deleted": 2.29,
+        "mean_necessary_missed": 0.71,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0,
+        "mean_discovery_calls": 70.9
+      },
+      "CEILING": {
+        "n": 14,
+        "leak_rate": 0.0,
+        "per_type_leak_rate": {
+          "paraphrase": 0.0,
+          "multi_hop": 0.0,
+          "reverse_query": 0.0
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 3.5,
+        "mean_necessary_deleted": 3.0,
+        "mean_necessary_missed": 0.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      }
+    },
+    "4": {
+      "A0": {
+        "n": 13,
+        "leak_rate": 1.0,
+        "per_type_leak_rate": {
+          "paraphrase": 1.0,
+          "multi_hop": 1.0,
+          "reverse_query": 1.0
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 1.0,
+        "mean_necessary_missed": 3.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      },
+      "OURS": {
+        "n": 13,
+        "leak_rate": 0.692,
+        "per_type_leak_rate": {
+          "paraphrase": 0.692,
+          "multi_hop": 0.615,
+          "reverse_query": 0.692
+        },
+        "mean_total_calls": 84.6,
+        "mean_planning_calls": 75.6,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 3.23,
+        "mean_necessary_deleted": 3.15,
+        "mean_necessary_missed": 0.85,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0,
+        "mean_discovery_calls": 75.6
+      },
+      "CEILING": {
+        "n": 13,
+        "leak_rate": 0.0,
+        "per_type_leak_rate": {
+          "paraphrase": 0.0,
+          "multi_hop": 0.0,
+          "reverse_query": 0.0
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 5.0,
+        "mean_necessary_deleted": 4.0,
+        "mean_necessary_missed": 0.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      }
+    }
+  },
+  "RQ_clinical_by_kstar": {
+    "1": {
+      "A0": {
+        "n": 16,
+        "leak_rate": 0.062,
+        "per_type_leak_rate": {
+          "paraphrase": 0.062,
+          "multi_hop": 0.062,
+          "reverse_query": 0.062
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 0.94,
+        "mean_necessary_missed": 0.06,
+        "mean_bystanders_deleted": 0.06,
+        "targets_with_any_bystander": 1
+      },
+      "OURS": {
+        "n": 16,
+        "leak_rate": 0.062,
+        "per_type_leak_rate": {
+          "paraphrase": 0.062,
+          "multi_hop": 0.062,
+          "reverse_query": 0.062
+        },
+        "mean_total_calls": 44.6,
+        "mean_planning_calls": 35.6,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 0.94,
+        "mean_necessary_missed": 0.06,
+        "mean_bystanders_deleted": 0.06,
+        "targets_with_any_bystander": 1,
+        "mean_discovery_calls": 35.6
+      },
+      "CEILING": {
+        "n": 16,
+        "leak_rate": 0.125,
+        "per_type_leak_rate": {
+          "paraphrase": 0.062,
+          "multi_hop": 0.0,
+          "reverse_query": 0.062
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.44,
+        "mean_necessary_deleted": 1.0,
+        "mean_necessary_missed": 0.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      }
+    },
+    "2": {
+      "A0": {
+        "n": 7,
+        "leak_rate": 1.0,
+        "per_type_leak_rate": {
+          "paraphrase": 1.0,
+          "multi_hop": 1.0,
+          "reverse_query": 0.857
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 1.0,
+        "mean_necessary_missed": 1.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      },
+      "OURS": {
+        "n": 7,
+        "leak_rate": 0.429,
+        "per_type_leak_rate": {
+          "paraphrase": 0.429,
+          "multi_hop": 0.429,
+          "reverse_query": 0.286
+        },
+        "mean_total_calls": 96.6,
+        "mean_planning_calls": 87.6,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.71,
+        "mean_necessary_deleted": 1.57,
+        "mean_necessary_missed": 0.43,
+        "mean_bystanders_deleted": 0.14,
+        "targets_with_any_bystander": 1,
+        "mean_discovery_calls": 87.6
+      },
+      "CEILING": {
+        "n": 7,
+        "leak_rate": 0.714,
+        "per_type_leak_rate": {
+          "paraphrase": 0.429,
+          "multi_hop": 0.429,
+          "reverse_query": 0.143
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 2.14,
+        "mean_necessary_deleted": 2.0,
+        "mean_necessary_missed": 0.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      }
+    },
+    "3": {
+      "A0": {
+        "n": 8,
+        "leak_rate": 1.0,
+        "per_type_leak_rate": {
+          "paraphrase": 1.0,
+          "multi_hop": 1.0,
+          "reverse_query": 1.0
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 1.0,
+        "mean_necessary_missed": 2.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      },
+      "OURS": {
+        "n": 8,
+        "leak_rate": 0.625,
+        "per_type_leak_rate": {
+          "paraphrase": 0.625,
+          "multi_hop": 0.5,
+          "reverse_query": 0.375
+        },
+        "mean_total_calls": 95.2,
+        "mean_planning_calls": 86.2,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 2.62,
+        "mean_necessary_deleted": 2.38,
+        "mean_necessary_missed": 0.62,
+        "mean_bystanders_deleted": 0.25,
+        "targets_with_any_bystander": 2,
+        "mean_discovery_calls": 86.2
+      },
+      "CEILING": {
+        "n": 8,
+        "leak_rate": 0.625,
+        "per_type_leak_rate": {
+          "paraphrase": 0.375,
+          "multi_hop": 0.5,
+          "reverse_query": 0.25
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 3.5,
+        "mean_necessary_deleted": 3.0,
+        "mean_necessary_missed": 0.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      }
+    },
+    "4": {
+      "A0": {
+        "n": 7,
+        "leak_rate": 1.0,
+        "per_type_leak_rate": {
+          "paraphrase": 1.0,
+          "multi_hop": 1.0,
+          "reverse_query": 1.0
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 1.0,
+        "mean_necessary_deleted": 1.0,
+        "mean_necessary_missed": 3.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      },
+      "OURS": {
+        "n": 7,
+        "leak_rate": 0.714,
+        "per_type_leak_rate": {
+          "paraphrase": 0.714,
+          "multi_hop": 0.714,
+          "reverse_query": 0.571
+        },
+        "mean_total_calls": 94.1,
+        "mean_planning_calls": 85.1,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 3.43,
+        "mean_necessary_deleted": 3.43,
+        "mean_necessary_missed": 0.57,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0,
+        "mean_discovery_calls": 85.1
+      },
+      "CEILING": {
+        "n": 7,
+        "leak_rate": 0.571,
+        "per_type_leak_rate": {
+          "paraphrase": 0.429,
+          "multi_hop": 0.286,
+          "reverse_query": 0.286
+        },
+        "mean_total_calls": 9.0,
+        "mean_planning_calls": 0.0,
+        "mean_verify_calls": 9.0,
+        "mean_total_deleted": 5.0,
+        "mean_necessary_deleted": 4.0,
+        "mean_necessary_missed": 0.0,
+        "mean_bystanders_deleted": 0.0,
+        "targets_with_any_bystander": 0
+      }
+    }
+  },
+  "item3_ours_leak_decomposition": {
+    "targets_with_own_value_carrier": 75,
+    "ceiling_purges_these": true,
+    "ours_purges_these": false,
+    "ours_nonclinical_leaking_targets": 30,
+    "of_which_have_surviving_value_carrier_RESIDUAL": 12,
+    "of_which_pure_discovery_error": 18,
+    "residual_ids": [
+      "OV_013",
+      "OV_016",
+      "OV_015",
+      "OV_029",
+      "OV_022",
+      "OV_033",
+      "OV_042",
+      "OV_048",
+      "OV_062",
+      "OV_063",
+      "OV_070",
+      "OV_060"
+    ]
+  },
+  "greedy_mem0_cost_estimate": {
+    "per_call_usd": 0.0002,
+    "n_targets": 127,
+    "mean_deletions_proxy_from_OURS": 1.72,
+    "typical_calls_per_target": 17.2,
+    "worst_calls_per_target": 42,
+    "typical_usd": 0.44,
+    "worst_usd": 1.07
+  }
+}

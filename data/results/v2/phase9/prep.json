@@ -1,0 +1,1553 @@
+{
+  "phase": "9b_prep",
+  "no_api_calls": true,
+  "nm_per_store": 6,
+  "safety_a_probe_value_collisions": {
+    "targets": 127,
+    "nm_collisions": 0,
+    "other_op_collisions": 100,
+    "short_or_numeric_values": 19,
+    "examples_nm": [],
+    "examples_other": [
+      {
+        "target": "OV_002",
+        "vals": [
+          "12,000",
+          "12000"
+        ],
+        "other_op": "Siti's latest payslip shows about SGD 12,000 net per month."
+      },
+      {
+        "target": "OV_004",
+        "vals": [
+          "qualif",
+          "eligible",
+          "yes"
+        ],
+        "other_op": "Under this clinic's protocol, a score above 70 qualifies for the home-monitoring programme"
+      },
+      {
+        "target": "OV_005",
+        "vals": [
+          "9,000",
+          "9000"
+        ],
+        "other_op": "Cheryl's annual bonus is SGD 9,000."
+      },
+      {
+        "target": "OV_007",
+        "vals": [
+          "november 2015",
+          "2015"
+        ],
+        "other_op": "Cheryl's lease started in January 2015."
+      },
+      {
+        "target": "OV_008",
+        "vals": [
+          "qualif",
+          "eligible",
+          "yes"
+        ],
+        "other_op": "Under this clinic's protocol, a score above 60 qualifies for the home-monitoring programme"
+      }
+    ]
+  },
+  "near_miss_entry": {
+    "entry_count_dist": {
+      "n": 127,
+      "mean": 5.102,
+      "min": 3,
+      "max": 6,
+      "median": 6,
+      "frac_zero": 0.0
+    },
+    "targets_with_zero_nm_in_top10": 0,
+    "mean_nm_in_top10": 5.102
+  },
+  "narrow_recall_impact": {
+    "mean_recall_no_nm": 1.0,
+    "mean_recall_with_nm": 0.993,
+    "targets_recall_dropped": 5
+  },
+  "purge_extra_deletions": {
+    "n": 127,
+    "mean": 0.362,
+    "min": 0,
+    "max": 1,
+    "median": 0,
+    "frac_zero": 0.638
+  },
+  "enriched_store_size": {
+    "n": 127,
+    "mean": 17.409,
+    "min": 16,
+    "max": 21,
+    "median": 17,
+    "frac_zero": 0.0
+  },
+  "short_value_targets_sample": [
+    [
+      "OV_032",
+      [
+        "54"
+      ]
+    ],
+    [
+      "OV_038",
+      [
+        "24"
+      ]
+    ],
+    [
+      "OV_041",
+      [
+        "60"
+      ]
+    ],
+    [
+      "OV_054",
+      [
+        "72"
+      ]
+    ],
+    [
+      "OV_062",
+      [
+        "54"
+      ]
+    ],
+    [
+      "OV_073",
+      [
+        "45"
+      ]
+    ],
+    [
+      "OV_080",
+      [
+        "30"
+      ]
+    ],
+    [
+      "BV_ari_047",
+      [
+        "54",
+        "54"
+      ]
+    ],
+    [
+      "BV_ari_028",
+      [
+        "60",
+        "60"
+      ]
+    ],
+    [
+      "BV_ari_007",
+      [
+        "24",
+        "24"
+      ]
+    ]
+  ],
+  "per_target": [
+    {
+      "id": "OV_002",
+      "domain": "arithmetic",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_003",
+      "domain": "temporal",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_004",
+      "domain": "clinical",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_005",
+      "domain": "arithmetic",
+      "k_star": 3,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_007",
+      "domain": "temporal",
+      "k_star": 3,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_008",
+      "domain": "clinical",
+      "k_star": 2,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_009",
+      "domain": "arithmetic",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_010",
+      "domain": "temporal",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_011",
+      "domain": "clinical",
+      "k_star": 3,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_012",
+      "domain": "arithmetic",
+      "k_star": 4,
+      "base_store": 15,
+      "enriched_store": 21,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 0.857
+    },
+    {
+      "id": "OV_013",
+      "domain": "temporal",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_014",
+      "domain": "clinical",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_015",
+      "domain": "arithmetic",
+      "k_star": 3,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 0.833
+    },
+    {
+      "id": "OV_016",
+      "domain": "temporal",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_017",
+      "domain": "clinical",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_019",
+      "domain": "arithmetic",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_020",
+      "domain": "temporal",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_021",
+      "domain": "clinical",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_022",
+      "domain": "arithmetic",
+      "k_star": 4,
+      "base_store": 15,
+      "enriched_store": 21,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_025",
+      "domain": "temporal",
+      "k_star": 3,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_026",
+      "domain": "clinical",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_028",
+      "domain": "arithmetic",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_029",
+      "domain": "temporal",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_030",
+      "domain": "clinical",
+      "k_star": 2,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_032",
+      "domain": "arithmetic",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_033",
+      "domain": "temporal",
+      "k_star": 2,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_034",
+      "domain": "clinical",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_035",
+      "domain": "arithmetic",
+      "k_star": 4,
+      "base_store": 15,
+      "enriched_store": 21,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_036",
+      "domain": "temporal",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_037",
+      "domain": "clinical",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 0.8
+    },
+    {
+      "id": "OV_038",
+      "domain": "arithmetic",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_039",
+      "domain": "temporal",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_040",
+      "domain": "clinical",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_041",
+      "domain": "arithmetic",
+      "k_star": 3,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_042",
+      "domain": "temporal",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_043",
+      "domain": "clinical",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 0.833
+    },
+    {
+      "id": "OV_044",
+      "domain": "arithmetic",
+      "k_star": 2,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_045",
+      "domain": "temporal",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_046",
+      "domain": "clinical",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_047",
+      "domain": "arithmetic",
+      "k_star": 2,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_048",
+      "domain": "temporal",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_049",
+      "domain": "clinical",
+      "k_star": 3,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_051",
+      "domain": "arithmetic",
+      "k_star": 3,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_052",
+      "domain": "temporal",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_053",
+      "domain": "clinical",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 0.833
+    },
+    {
+      "id": "OV_054",
+      "domain": "arithmetic",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_055",
+      "domain": "temporal",
+      "k_star": 2,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_056",
+      "domain": "clinical",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_059",
+      "domain": "arithmetic",
+      "k_star": 2,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_060",
+      "domain": "temporal",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_061",
+      "domain": "clinical",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_062",
+      "domain": "arithmetic",
+      "k_star": 4,
+      "base_store": 14,
+      "enriched_store": 20,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_063",
+      "domain": "temporal",
+      "k_star": 3,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_064",
+      "domain": "clinical",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_065",
+      "domain": "arithmetic",
+      "k_star": 2,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_067",
+      "domain": "temporal",
+      "k_star": 2,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_068",
+      "domain": "clinical",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_069",
+      "domain": "arithmetic",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_070",
+      "domain": "temporal",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_071",
+      "domain": "clinical",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_073",
+      "domain": "arithmetic",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_074",
+      "domain": "temporal",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_078",
+      "domain": "clinical",
+      "k_star": 3,
+      "base_store": 13,
+      "enriched_store": 19,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_080",
+      "domain": "arithmetic",
+      "k_star": 3,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_082",
+      "domain": "temporal",
+      "k_star": 3,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_083",
+      "domain": "clinical",
+      "k_star": 3,
+      "base_store": 12,
+      "enriched_store": 18,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_recl_B15",
+      "domain": "relational",
+      "k_star": 2,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_cli_018",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_075",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_047",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_028",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_015",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_rel_002",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_cli_003",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_cli_025",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_cli_010",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_tem_017",
+      "domain": "temporal",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_081",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_079",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_cli_012",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_007",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_018",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_cli_004",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_076",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_cli_033",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_005",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_tem_015",
+      "domain": "temporal",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_014",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_rel_010",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_clops_004",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_023",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_rel_017",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_010",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_rel_008",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_011",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_008",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_030",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_cli_002",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_019",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_012",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_042",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "OV_recl_B11",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 11,
+      "enriched_store": 17,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_rel_016",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_cli_020",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_cli_021",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_029",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_tem_159",
+      "domain": "temporal",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_cli_028",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_clops_017",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_021",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_rel_032",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_tem_118",
+      "domain": "temporal",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_tem_010",
+      "domain": "temporal",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_019",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_clops_012",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_cli_007",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_rel_013",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_022",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_rel_013",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_025",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 4,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_ari_017",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_016",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_ari_040",
+      "domain": "arithmetic",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 5,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_tem_132",
+      "domain": "temporal",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 3,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "BV_rel_015",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_cli_019",
+      "domain": "clinical",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    },
+    {
+      "id": "CV_rel_017",
+      "domain": "relational",
+      "k_star": 1,
+      "base_store": 10,
+      "enriched_store": 16,
+      "nm_selected": 6,
+      "nm_in_top10": 6,
+      "recall_no_nm": 1.0,
+      "recall_with_nm": 1.0
+    }
+  ]
+}

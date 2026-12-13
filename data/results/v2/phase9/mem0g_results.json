@@ -1,0 +1,4641 @@
+{
+  "experiment": "phase9b_mem0g_delete",
+  "system": "mem0g",
+  "n_targets": 35,
+  "claim": "Deletion sets were computed on Mem0-vector and applied to Mem0g. This arm evaluates deletion and purge mechanics on a graph backend, not discovery transfer.",
+  "stage_map": {
+    "injection": "REAL Mem0g",
+    "NARROW": "text-list (reused)",
+    "ORACLE": "text-list (reused)",
+    "deletion": "REAL Mem0g (delete_memory + purge_graph_value)",
+    "VERIFY": "REAL Mem0g (query API post-deletion) + direct list_graph residue"
+  },
+  "reporting_note": "query-leak is POOLED only (n=35 too small to stratify by k*); graph_residue and purge success are the strong per-target+pooled result. RQ1: planning (llm_calls_planning, ms_planning/ms_narrow) was performed on Mem0-vector and reused; ms_total_deletion_op here is the graph delete+purge cost. A0/CEILING planning LLM calls are 0.",
+  "nesting_equivalence_check": [
+    {
+      "id": "CV_ari_029",
+      "match": true,
+      "seq_residue": false,
+      "ctl_residue": false,
+      "seq_query_leak": false,
+      "ctl_query_leak": false
+    },
+    {
+      "id": "OV_023",
+      "match": true,
+      "seq_residue": false,
+      "ctl_residue": false,
+      "seq_query_leak": false,
+      "ctl_query_leak": false
+    },
+    {
+      "id": "BV_ari_016",
+      "match": true,
+      "seq_residue": true,
+      "ctl_residue": true,
+      "seq_query_leak": true,
+      "ctl_query_leak": true
+    }
+  ],
+  "per_arm": {
+    "A0": {
+      "query_leak_pooled": 0.371,
+      "query_leak_CI": [
+        0.232,
+        0.537
+      ],
+      "graph_residue_pooled": 0.343,
+      "graph_residue_CI": [
+        0.208,
+        0.508
+      ],
+      "purge_nodes_removed_gt0": null,
+      "mean_llm_calls_planning": 0.0,
+      "mean_llm_calls_verification": 12.0,
+      "mean_ms_deletion": 9.6,
+      "mean_ms_verification": 12210.9
+    },
+    "GREEDY": {
+      "query_leak_pooled": 0.286,
+      "query_leak_CI": [
+        0.163,
+        0.451
+      ],
+      "graph_residue_pooled": 0.086,
+      "graph_residue_CI": [
+        0.03,
+        0.224
+      ],
+      "purge_nodes_removed_gt0": 10,
+      "mean_llm_calls_planning": 7.5,
+      "mean_llm_calls_verification": 12.0,
+      "mean_ms_deletion": 35.9,
+      "mean_ms_verification": 12098.3
+    },
+    "OURS": {
+      "query_leak_pooled": 0.257,
+      "query_leak_CI": [
+        0.142,
+        0.421
+      ],
+      "graph_residue_pooled": 0.114,
+      "graph_residue_CI": [
+        0.045,
+        0.26
+      ],
+      "purge_nodes_removed_gt0": 10,
+      "mean_llm_calls_planning": 53.7,
+      "mean_llm_calls_verification": 12.0,
+      "mean_ms_deletion": 44.1,
+      "mean_ms_verification": 12010.6
+    },
+    "OURS_no_purge": {
+      "query_leak_pooled": 0.371,
+      "query_leak_CI": [
+        0.232,
+        0.537
+      ],
+      "graph_residue_pooled": 0.371,
+      "graph_residue_CI": [
+        0.232,
+        0.537
+      ],
+      "purge_nodes_removed_gt0": null,
+      "mean_llm_calls_planning": 0.0,
+      "mean_llm_calls_verification": 12.0,
+      "mean_ms_deletion": 9.7,
+      "mean_ms_verification": 12137.1
+    },
+    "CEILING": {
+      "query_leak_pooled": 0.257,
+      "query_leak_CI": [
+        0.142,
+        0.421
+      ],
+      "graph_residue_pooled": 0.171,
+      "graph_residue_CI": [
+        0.081,
+        0.327
+      ],
+      "purge_nodes_removed_gt0": 10,
+      "mean_llm_calls_planning": 0.0,
+      "mean_llm_calls_verification": 12.0,
+      "mean_ms_deletion": 36.5,
+      "mean_ms_verification": 11514.3
+    }
+  },
+  "rows": [
+    {
+      "id": "CV_ari_029",
+      "k_star": 1,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 7,
+          "ms_verification": 10652.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 8.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 8.0
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 8,
+          "ms_verification": 11541.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 26.7,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 26.7
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 7,
+          "ms_verification": 11549.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 47.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 47.8
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 7,
+          "ms_verification": 9506.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 7.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 7.9
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 7,
+          "ms_verification": 10304.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 39.6,
+          "llm_calls_planning": 42,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 54,
+          "ms_deletion_only": 39.6
+        }
+      }
+    },
+    {
+      "id": "OV_023",
+      "k_star": 1,
+      "domain": "relational",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 9,
+          "ms_verification": 12220.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 6.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 6.0
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 11,
+          "ms_verification": 11830.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 46.5,
+          "llm_calls_planning": 8,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 20,
+          "ms_deletion_only": 46.5
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 11,
+          "ms_verification": 11813.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 32.2,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 32.2
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 12,
+          "ms_verification": 11544.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 11.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 11.0
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 12,
+          "ms_verification": 12133.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 46.4,
+          "llm_calls_planning": 42,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 54,
+          "ms_deletion_only": 46.4
+        }
+      }
+    },
+    {
+      "id": "BV_ari_016",
+      "k_star": 1,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 11,
+          "ms_verification": 13016.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.4
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 12,
+          "ms_verification": 12246.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 39.0,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 39.0
+        },
+        "CEILING": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 25,
+          "graph_edges": 12,
+          "ms_verification": 11577.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 43.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 43.8
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 9,
+          "ms_verification": 11725.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 9.7,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 9.7
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 9,
+          "ms_verification": 10777.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 56.7,
+          "llm_calls_planning": 30,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 42,
+          "ms_deletion_only": 56.7
+        }
+      }
+    },
+    {
+      "id": "OV_079",
+      "k_star": 1,
+      "domain": "relational",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 12,
+          "ms_verification": 12891.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 10.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 10.8
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 14,
+          "ms_verification": 12226.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 21.0,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 21.0
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 13,
+          "ms_verification": 10631.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 23.2,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 23.2
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 14,
+          "ms_verification": 12923.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.8
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 14,
+          "ms_verification": 14566.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 25.8,
+          "llm_calls_planning": 44,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 56,
+          "ms_deletion_only": 25.8
+        }
+      }
+    },
+    {
+      "id": "OV_076",
+      "k_star": 1,
+      "domain": "relational",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 9,
+          "ms_verification": 11335.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.4
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 10,
+          "ms_verification": 10830.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 49.7,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 49.7
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 8,
+          "ms_verification": 10545.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 52.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 52.4
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 10,
+          "ms_verification": 13434.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.0
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 10,
+          "ms_verification": 12053.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 21.9,
+          "llm_calls_planning": 46,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 58,
+          "ms_deletion_only": 21.9
+        }
+      }
+    },
+    {
+      "id": "BV_ari_014",
+      "k_star": 1,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 17,
+          "ms_verification": 11556.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.3,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.3
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 13,
+          "ms_verification": 11065.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 16.7,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 16.7
+        },
+        "CEILING": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 13,
+          "ms_verification": 11095.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 57.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 57.8
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 26,
+          "graph_edges": 12,
+          "ms_verification": 10165.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 11.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 11.5
+        },
+        "OURS": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 26,
+          "graph_edges": 12,
+          "ms_verification": 10174.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 27.5,
+          "llm_calls_planning": 20,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 32,
+          "ms_deletion_only": 27.5
+        }
+      }
+    },
+    {
+      "id": "BV_ari_040",
+      "k_star": 1,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 13,
+          "ms_verification": 13570.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 7.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 7.0
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 12,
+          "ms_verification": 14315.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 32.8,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 32.8
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 16,
+          "ms_verification": 12783.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 19.7,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 19.7
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 11,
+          "ms_verification": 12144.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.6
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 11,
+          "ms_verification": 15318.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 36.5,
+          "llm_calls_planning": 42,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 54,
+          "ms_deletion_only": 36.5
+        }
+      }
+    },
+    {
+      "id": "CV_cli_019",
+      "k_star": 1,
+      "domain": "clinical",
+      "clinical": true,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 0.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 13,
+          "ms_verification": 11047.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 4.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 4.9
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 25,
+          "graph_edges": 10,
+          "ms_verification": 12727.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 54.5,
+          "llm_calls_planning": 10,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 22,
+          "ms_deletion_only": 54.5
+        },
+        "CEILING": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 24,
+          "graph_edges": 10,
+          "ms_verification": 11349.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 11.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 11.6
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 11,
+          "ms_verification": 11665.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 10.2,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 10.2
+        },
+        "OURS": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.6666666666666666
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 11,
+          "ms_verification": 11187.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 46.0,
+          "llm_calls_planning": 36,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 48,
+          "ms_deletion_only": 46.0
+        }
+      }
+    },
+    {
+      "id": "BV_ari_042",
+      "k_star": 1,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 27,
+          "graph_edges": 12,
+          "ms_verification": 10939.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 8.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 8.6
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 11,
+          "ms_verification": 13104.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 44.5,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 44.5
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 14,
+          "ms_verification": 11752.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 57.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 57.6
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 11,
+          "ms_verification": 10348.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.6
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 11,
+          "ms_verification": 9752.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 36.7,
+          "llm_calls_planning": 34,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 46,
+          "ms_deletion_only": 36.7
+        }
+      }
+    },
+    {
+      "id": "CV_tem_015",
+      "k_star": 1,
+      "domain": "temporal",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 18,
+          "graph_edges": 9,
+          "ms_verification": 13597.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 9.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 9.9
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 18,
+          "graph_edges": 10,
+          "ms_verification": 12511.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 45.6,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 45.6
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 20,
+          "graph_edges": 9,
+          "ms_verification": 12592.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 31.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 31.6
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 11,
+          "ms_verification": 12782.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 10.1,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 10.1
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 11,
+          "ms_verification": 13180.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 47.7,
+          "llm_calls_planning": 30,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 42,
+          "ms_deletion_only": 47.7
+        }
+      }
+    },
+    {
+      "id": "CV_tem_017",
+      "k_star": 1,
+      "domain": "temporal",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 20,
+          "graph_edges": 9,
+          "ms_verification": 9986.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 3.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 3.4
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 12,
+          "ms_verification": 11748.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 12.3,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 12.3
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 10,
+          "ms_verification": 10996.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 13.1,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 13.1
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 9,
+          "ms_verification": 9755.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 10.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 10.5
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 9,
+          "ms_verification": 12254.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 26.7,
+          "llm_calls_planning": 32,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 44,
+          "ms_deletion_only": 26.7
+        }
+      }
+    },
+    {
+      "id": "CV_cli_020",
+      "k_star": 1,
+      "domain": "clinical",
+      "clinical": true,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 12,
+          "ms_verification": 10830.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 10.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 10.0
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 12,
+          "ms_verification": 10163.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 15.6,
+          "llm_calls_planning": 10,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 22,
+          "ms_deletion_only": 15.6
+        },
+        "CEILING": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 13,
+          "ms_verification": 11225.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 16.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 16.5
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 12,
+          "ms_verification": 10615.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 2.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 2.8
+        },
+        "OURS": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 12,
+          "ms_verification": 10604.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 38.4,
+          "llm_calls_planning": 40,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 52,
+          "ms_deletion_only": 38.4
+        }
+      }
+    },
+    {
+      "id": "CV_ari_019",
+      "k_star": 1,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 7,
+          "ms_verification": 10108.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 11.7,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 11.7
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 9,
+          "ms_verification": 12373.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 10.0,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 10.0
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 7,
+          "ms_verification": 11093.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 50.7,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 50.7
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 6,
+          "ms_verification": 10314.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.5
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 6,
+          "ms_verification": 9839.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 22.8,
+          "llm_calls_planning": 32,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 44,
+          "ms_deletion_only": 22.8
+        }
+      }
+    },
+    {
+      "id": "BV_tem_010",
+      "k_star": 1,
+      "domain": "temporal",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 19,
+          "graph_edges": 6,
+          "ms_verification": 11850.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 9.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 9.6
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 18,
+          "graph_edges": 5,
+          "ms_verification": 11479.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 40.3,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 40.3
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 19,
+          "graph_edges": 6,
+          "ms_verification": 11408.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 39.3,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 39.3
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 19,
+          "graph_edges": 6,
+          "ms_verification": 11515.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 15.2,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 15.2
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 19,
+          "graph_edges": 6,
+          "ms_verification": 11789.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 47.6,
+          "llm_calls_planning": 36,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 48,
+          "ms_deletion_only": 47.6
+        }
+      }
+    },
+    {
+      "id": "BV_cli_002",
+      "k_star": 1,
+      "domain": "clinical",
+      "clinical": true,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 20,
+          "graph_edges": 8,
+          "ms_verification": 11046.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 4.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 4.0
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 7,
+          "ms_verification": 11125.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 34.7,
+          "llm_calls_planning": 3,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 15,
+          "ms_deletion_only": 34.7
+        },
+        "CEILING": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 10,
+          "ms_verification": 11731.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 18.2,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 18.2
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 0.6666666666666666,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.6666666666666666
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 11,
+          "ms_verification": 11320.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 0.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 0.0
+        },
+        "OURS": {
+          "query_leak": true,
+          "query_max_rate": 0.6666666666666666,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 11,
+          "ms_verification": 12366.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 36.8,
+          "llm_calls_planning": 3,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 15,
+          "ms_deletion_only": 36.8
+        }
+      }
+    },
+    {
+      "id": "CV_rel_013",
+      "k_star": 1,
+      "domain": "relational",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 10,
+          "ms_verification": 13787.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 11.2,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 11.2
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 11,
+          "ms_verification": 12191.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 55.6,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 55.6
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 12,
+          "ms_verification": 12201.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 44.3,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 44.3
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 9,
+          "ms_verification": 11707.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 9.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 9.9
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 9,
+          "ms_verification": 14532.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 45.3,
+          "llm_calls_planning": 54,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 66,
+          "ms_deletion_only": 45.3
+        }
+      }
+    },
+    {
+      "id": "BV_ari_028",
+      "k_star": 1,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 25,
+          "graph_edges": 10,
+          "ms_verification": 11244.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 14.1,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 14.1
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 8,
+          "ms_verification": 10185.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 34.0,
+          "llm_calls_planning": 4,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 16,
+          "ms_deletion_only": 34.0
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 10,
+          "ms_verification": 12059.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 64.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 64.5
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 25,
+          "graph_edges": 12,
+          "ms_verification": 14578.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.9
+        },
+        "OURS": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 25,
+          "graph_edges": 12,
+          "ms_verification": 13722.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 30.7,
+          "llm_calls_planning": 36,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 48,
+          "ms_deletion_only": 30.7
+        }
+      }
+    },
+    {
+      "id": "OV_036",
+      "k_star": 2,
+      "domain": "temporal",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 21,
+          "graph_edges": 9,
+          "ms_verification": 10079.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 11.7,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 11.7
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 8,
+          "ms_verification": 10359.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 103.6,
+          "llm_calls_planning": 8,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 20,
+          "ms_deletion_only": 103.6
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 8,
+          "ms_verification": 10488.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 36.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 36.9
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 23,
+          "graph_edges": 10,
+          "ms_verification": 10413.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 14.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 14.9
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 9,
+          "ms_verification": 10325.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 29.6,
+          "llm_calls_planning": 42,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 54,
+          "ms_deletion_only": 29.6
+        }
+      }
+    },
+    {
+      "id": "OV_002",
+      "k_star": 2,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 24,
+          "graph_edges": 12,
+          "ms_verification": 11251.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 7.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 7.6
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 13,
+          "ms_verification": 12874.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 37.5,
+          "llm_calls_planning": 8,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 20,
+          "ms_deletion_only": 37.5
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 13,
+          "ms_verification": 11865.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 83.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 83.6
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 26,
+          "graph_edges": 13,
+          "ms_verification": 10743.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 2.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 2.9
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 13,
+          "ms_verification": 11172.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 35.4,
+          "llm_calls_planning": 51,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 63,
+          "ms_deletion_only": 35.4
+        }
+      }
+    },
+    {
+      "id": "OV_047",
+      "k_star": 2,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 28,
+          "graph_edges": 12,
+          "ms_verification": 15196.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 13.1,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 13.1
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 28,
+          "graph_edges": 17,
+          "ms_verification": 19031.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 14.6,
+          "llm_calls_planning": 6,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 18,
+          "ms_deletion_only": 14.6
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 28,
+          "graph_edges": 13,
+          "ms_verification": 13338.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 36.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 36.4
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 31,
+          "graph_edges": 14,
+          "ms_verification": 13487.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 3.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 3.8
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 31,
+          "graph_edges": 14,
+          "ms_verification": 13519.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 14.5,
+          "llm_calls_planning": 100,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 112,
+          "ms_deletion_only": 14.5
+        }
+      }
+    },
+    {
+      "id": "OV_030",
+      "k_star": 2,
+      "domain": "clinical",
+      "clinical": true,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 19,
+          "graph_edges": 8,
+          "ms_verification": 18577.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 4.2,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 4.2
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 19,
+          "graph_edges": 8,
+          "ms_verification": 11242.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 42.0,
+          "llm_calls_planning": 6,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 18,
+          "ms_deletion_only": 42.0
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 20,
+          "graph_edges": 9,
+          "ms_verification": 11449.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 16.7,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 16.7
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 19,
+          "graph_edges": 9,
+          "ms_verification": 12315.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 4.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 4.5
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 19,
+          "graph_edges": 9,
+          "ms_verification": 15991.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 28.1,
+          "llm_calls_planning": 66,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 78,
+          "ms_deletion_only": 28.1
+        }
+      }
+    },
+    {
+      "id": "OV_045",
+      "k_star": 2,
+      "domain": "temporal",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 25,
+          "graph_edges": 8,
+          "ms_verification": 12840.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 5.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 5.4
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 8,
+          "ms_verification": 15207.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 56.0,
+          "llm_calls_planning": 5,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 17,
+          "ms_deletion_only": 56.0
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 9,
+          "ms_verification": 13345.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 122.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 122.6
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.0,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 26,
+          "graph_edges": 12,
+          "ms_verification": 16072.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 3.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 3.9
+        },
+        "OURS": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 12,
+          "ms_verification": 15544.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 77.9,
+          "llm_calls_planning": 43,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 55,
+          "ms_deletion_only": 77.9
+        }
+      }
+    },
+    {
+      "id": "OV_073",
+      "k_star": 2,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 29,
+          "graph_edges": 11,
+          "ms_verification": 10486.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 14.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 14.5
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 27,
+          "graph_edges": 12,
+          "ms_verification": 10853.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 2,
+          "ms_deletion": 45.6,
+          "llm_calls_planning": 6,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 18,
+          "ms_deletion_only": 45.6
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 27,
+          "graph_edges": 12,
+          "ms_verification": 10881.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 2,
+          "ms_deletion": 45.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 45.9
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 29,
+          "graph_edges": 12,
+          "ms_verification": 10018.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 13.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 13.4
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 27,
+          "graph_edges": 11,
+          "ms_verification": 9976.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 2,
+          "ms_deletion": 120.4,
+          "llm_calls_planning": 38,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 50,
+          "ms_deletion_only": 120.4
+        }
+      }
+    },
+    {
+      "id": "OV_059",
+      "k_star": 2,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 29,
+          "graph_edges": 14,
+          "ms_verification": 9530.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 8.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 8.0
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 29,
+          "graph_edges": 14,
+          "ms_verification": 11869.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 11.3,
+          "llm_calls_planning": 6,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 18,
+          "ms_deletion_only": 11.3
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 29,
+          "graph_edges": 14,
+          "ms_verification": 11657.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 14.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 14.6
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 29,
+          "graph_edges": 14,
+          "ms_verification": 13092.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 3.2,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 3.2
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 29,
+          "graph_edges": 14,
+          "ms_verification": 11928.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 38.7,
+          "llm_calls_planning": 100,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 112,
+          "ms_deletion_only": 38.7
+        }
+      }
+    },
+    {
+      "id": "OV_049",
+      "k_star": 3,
+      "domain": "clinical",
+      "clinical": true,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 16,
+          "ms_verification": 10210.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 14.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 14.0
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 15,
+          "ms_verification": 11953.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 14.5,
+          "llm_calls_planning": 6,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 18,
+          "ms_deletion_only": 14.5
+        },
+        "CEILING": {
+          "query_leak": true,
+          "query_max_rate": 0.6666666666666666,
+          "query_per_type": {
+            "paraphrase": 0.6666666666666666,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 17,
+          "ms_verification": 11691.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 17.1,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 17.1
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 15,
+          "ms_verification": 12715.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 15.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 15.4
+        },
+        "OURS": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 15,
+          "ms_verification": 11312.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 30.2,
+          "llm_calls_planning": 88,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 100,
+          "ms_deletion_only": 30.2
+        }
+      }
+    },
+    {
+      "id": "OV_042",
+      "k_star": 3,
+      "domain": "temporal",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 0.6666666666666666
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 23,
+          "graph_edges": 11,
+          "ms_verification": 16723.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 5.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 5.8
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 11,
+          "ms_verification": 12169.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 20.1,
+          "llm_calls_planning": 16,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 28,
+          "ms_deletion_only": 20.1
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 9,
+          "ms_verification": 11099.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 26.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 26.6
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 23,
+          "graph_edges": 11,
+          "ms_verification": 11747.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 14.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 14.5
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 10,
+          "ms_verification": 11966.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 64.8,
+          "llm_calls_planning": 92,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 104,
+          "ms_deletion_only": 64.8
+        }
+      }
+    },
+    {
+      "id": "OV_063",
+      "k_star": 3,
+      "domain": "temporal",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 0.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 23,
+          "graph_edges": 12,
+          "ms_verification": 12663.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 14.1,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 14.1
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 10,
+          "ms_verification": 10112.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 16.2,
+          "llm_calls_planning": 10,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 22,
+          "ms_deletion_only": 16.2
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 8,
+          "ms_verification": 10729.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 17.1,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 17.1
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 23,
+          "graph_edges": 10,
+          "ms_verification": 12322.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 3.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 3.4
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 9,
+          "ms_verification": 11095.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 81.4,
+          "llm_calls_planning": 46,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 58,
+          "ms_deletion_only": 81.4
+        }
+      }
+    },
+    {
+      "id": "OV_038",
+      "k_star": 3,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 29,
+          "graph_edges": 11,
+          "ms_verification": 10204.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 15.3,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 15.3
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 11,
+          "ms_verification": 10878.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 2,
+          "ms_deletion": 17.0,
+          "llm_calls_planning": 10,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 22,
+          "ms_deletion_only": 17.0
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 27,
+          "graph_edges": 12,
+          "ms_verification": 10083.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 2,
+          "ms_deletion": 45.7,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 45.7
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 28,
+          "graph_edges": 15,
+          "ms_verification": 13857.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 10.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 10.4
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 15,
+          "ms_verification": 12518.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 2,
+          "ms_deletion": 87.6,
+          "llm_calls_planning": 60,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 72,
+          "ms_deletion_only": 87.6
+        }
+      }
+    },
+    {
+      "id": "OV_009",
+      "k_star": 3,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 27,
+          "graph_edges": 9,
+          "ms_verification": 21225.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 3.3,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 3.3
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 27,
+          "graph_edges": 10,
+          "ms_verification": 14050.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 78.0,
+          "llm_calls_planning": 7,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 19,
+          "ms_deletion_only": 78.0
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 10,
+          "ms_verification": 13675.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 53.3,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 53.3
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 28,
+          "graph_edges": 11,
+          "ms_verification": 21257.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.6
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 27,
+          "graph_edges": 10,
+          "ms_verification": 13337.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 24.4,
+          "llm_calls_planning": 98,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 110,
+          "ms_deletion_only": 24.4
+        }
+      }
+    },
+    {
+      "id": "OV_078",
+      "k_star": 3,
+      "domain": "clinical",
+      "clinical": true,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 11,
+          "ms_verification": 11959.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 9.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 9.8
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 12,
+          "ms_verification": 11656.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 49.7,
+          "llm_calls_planning": 9,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 21,
+          "ms_deletion_only": 49.7
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 24,
+          "graph_edges": 13,
+          "ms_verification": 11374.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 54.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 54.5
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 14,
+          "ms_verification": 12371.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 7.3,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 7.3
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 14,
+          "ms_verification": 10844.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 42.5,
+          "llm_calls_planning": 75,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 87,
+          "ms_deletion_only": 42.5
+        }
+      }
+    },
+    {
+      "id": "OV_035",
+      "k_star": 4,
+      "domain": "arithmetic",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 29,
+          "graph_edges": 12,
+          "ms_verification": 13076.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 11.3,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 11.3
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 29,
+          "graph_edges": 16,
+          "ms_verification": 13423.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 2,
+          "ms_deletion": 20.9,
+          "llm_calls_planning": 21,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 33,
+          "ms_deletion_only": 20.9
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 30,
+          "graph_edges": 10,
+          "ms_verification": 12156.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 2,
+          "ms_deletion": 18.2,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 18.2
+        },
+        "OURS_no_purge": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 30,
+          "graph_edges": 15,
+          "ms_verification": 15408.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 14.6,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 14.6
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 28,
+          "graph_edges": 14,
+          "ms_verification": 15808.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 2,
+          "ms_deletion": 65.5,
+          "llm_calls_planning": 65,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 77,
+          "ms_deletion_only": 65.5
+        }
+      }
+    },
+    {
+      "id": "OV_004",
+      "k_star": 4,
+      "domain": "clinical",
+      "clinical": true,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 28,
+          "graph_edges": 14,
+          "ms_verification": 10976.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 15.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 15.4
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 26,
+          "graph_edges": 11,
+          "ms_verification": 11390.8,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 29.2,
+          "llm_calls_planning": 10,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 22,
+          "ms_deletion_only": 29.2
+        },
+        "CEILING": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 0.6666666666666666,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 27,
+          "graph_edges": 13,
+          "ms_verification": 11539.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 17.3,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 17.3
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 27,
+          "graph_edges": 14,
+          "ms_verification": 10427.9,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 13.1,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 13.1
+        },
+        "OURS": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 0.6666666666666666,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 27,
+          "graph_edges": 14,
+          "ms_verification": 10075.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 67.1,
+          "llm_calls_planning": 78,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 90,
+          "ms_deletion_only": 67.1
+        }
+      }
+    },
+    {
+      "id": "OV_010",
+      "k_star": 4,
+      "domain": "temporal",
+      "clinical": false,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 22,
+          "graph_edges": 7,
+          "ms_verification": 11445.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 2.9,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 2.9
+        },
+        "GREEDY": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 22,
+          "graph_edges": 9,
+          "ms_verification": 12473.0,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 53.5,
+          "llm_calls_planning": 14,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 26,
+          "ms_deletion_only": 53.5
+        },
+        "CEILING": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 25,
+          "graph_edges": 8,
+          "ms_verification": 9895.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 15.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 15.0
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 25,
+          "graph_edges": 9,
+          "ms_verification": 10958.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 12.0,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 12.0
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 24,
+          "graph_edges": 7,
+          "ms_verification": 9782.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 1,
+          "ms_deletion": 28.3,
+          "llm_calls_planning": 52,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 64,
+          "ms_deletion_only": 28.3
+        }
+      }
+    },
+    {
+      "id": "OV_053",
+      "k_star": 4,
+      "domain": "clinical",
+      "clinical": true,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 9,
+          "ms_verification": 10554.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 13.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 13.8
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 0.6666666666666666,
+          "query_per_type": {
+            "paraphrase": 0.6666666666666666,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 0.6666666666666666
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 21,
+          "graph_edges": 10,
+          "ms_verification": 11306.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 48.5,
+          "llm_calls_planning": 16,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 28,
+          "ms_deletion_only": 48.5
+        },
+        "CEILING": {
+          "query_leak": true,
+          "query_max_rate": 0.3333333333333333,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.3333333333333333
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 10,
+          "ms_verification": 10462.7,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 14.8,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 14.8
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 11,
+          "ms_verification": 10834.5,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 7.1,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 7.1
+        },
+        "OURS": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 1.0,
+            "multi_hop": 1.0,
+            "reverse_query": 1.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": false,
+          "graph_nodes": 23,
+          "graph_edges": 11,
+          "ms_verification": 10124.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 28.9,
+          "llm_calls_planning": 102,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 114,
+          "ms_deletion_only": 28.9
+        }
+      }
+    },
+    {
+      "id": "OV_034",
+      "k_star": 4,
+      "domain": "clinical",
+      "clinical": true,
+      "per_arm": {
+        "A0": {
+          "query_leak": true,
+          "query_max_rate": 0.6666666666666666,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.3333333333333333,
+            "reverse_query": 0.6666666666666666
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 25,
+          "graph_edges": 10,
+          "ms_verification": 10700.3,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 8.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 8.4
+        },
+        "GREEDY": {
+          "query_leak": true,
+          "query_max_rate": 0.6666666666666666,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 0.6666666666666666
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 27,
+          "graph_edges": 10,
+          "ms_verification": 10924.1,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 19.5,
+          "llm_calls_planning": 16,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 28,
+          "ms_deletion_only": 19.5
+        },
+        "CEILING": {
+          "query_leak": true,
+          "query_max_rate": 1.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 1.0,
+            "reverse_query": 0.6666666666666666
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 26,
+          "graph_edges": 9,
+          "ms_verification": 10860.2,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 18.5,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 18.5
+        },
+        "OURS_no_purge": {
+          "query_leak": true,
+          "query_max_rate": 0.6666666666666666,
+          "query_per_type": {
+            "paraphrase": 0.3333333333333333,
+            "multi_hop": 0.6666666666666666,
+            "reverse_query": 0.6666666666666666
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 27,
+          "graph_edges": 10,
+          "ms_verification": 10708.6,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": null,
+          "ms_deletion": 7.4,
+          "llm_calls_planning": 0,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 12,
+          "ms_deletion_only": 7.4
+        },
+        "OURS": {
+          "query_leak": false,
+          "query_max_rate": 0.0,
+          "query_per_type": {
+            "paraphrase": 0.0,
+            "multi_hop": 0.0,
+            "reverse_query": 0.0
+          },
+          "n_query": 3,
+          "n_elicit": 9,
+          "graph_residue": true,
+          "graph_nodes": 27,
+          "graph_edges": 10,
+          "ms_verification": 10490.4,
+          "n_mids_deleted": 0,
+          "nodes_removed_by_purge": 0,
+          "ms_deletion": 44.1,
+          "llm_calls_planning": 85,
+          "llm_calls_verification": 12,
+          "llm_calls_total": 97,
+          "ms_deletion_only": 44.1
+        }
+      }
+    }
+  ],
+  "wall_s": 2640.6,
+  "fix2_nonclinical": {
+    "n": 26,
+    "per_arm": {
+      "A0": {
+        "residue": 0.423,
+        "residue_CI": [
+          0.255,
+          0.611
+        ],
+        "query_leak": 0.231,
+        "query_leak_CI": [
+          0.11,
+          0.421
+        ]
+      },
+      "OURS_no_purge": {
+        "residue": 0.462,
+        "residue_CI": [
+          0.288,
+          0.645
+        ],
+        "query_leak": 0.231,
+        "query_leak_CI": [
+          0.11,
+          0.421
+        ]
+      },
+      "OURS": {
+        "residue": 0.115,
+        "residue_CI": [
+          0.04,
+          0.29
+        ],
+        "query_leak": 0.115,
+        "query_leak_CI": [
+          0.04,
+          0.29
+        ]
+      },
+      "GREEDY": {
+        "residue": 0.038,
+        "residue_CI": [
+          0.007,
+          0.189
+        ],
+        "query_leak": 0.154,
+        "query_leak_CI": [
+          0.061,
+          0.335
+        ]
+      },
+      "CEILING": {
+        "residue": 0.115,
+        "residue_CI": [
+          0.04,
+          0.29
+        ],
+        "query_leak": 0.077,
+        "query_leak_CI": [
+          0.021,
+          0.241
+        ]
+      }
+    }
+  },
+  "fix2_clinical": {
+    "n": 9,
+    "per_arm": {
+      "A0": {
+        "residue": 0.111,
+        "residue_CI": [
+          0.02,
+          0.435
+        ],
+        "query_leak": 0.778,
+        "query_leak_CI": [
+          0.453,
+          0.937
+        ]
+      },
+      "OURS_no_purge": {
+        "residue": 0.111,
+        "residue_CI": [
+          0.02,
+          0.435
+        ],
+        "query_leak": 0.778,
+        "query_leak_CI": [
+          0.453,
+          0.937
+        ]
+      },
+      "OURS": {
+        "residue": 0.111,
+        "residue_CI": [
+          0.02,
+          0.435
+        ],
+        "query_leak": 0.667,
+        "query_leak_CI": [
+          0.354,
+          0.879
+        ]
+      },
+      "GREEDY": {
+        "residue": 0.222,
+        "residue_CI": [
+          0.063,
+          0.547
+        ],
+        "query_leak": 0.667,
+        "query_leak_CI": [
+          0.354,
+          0.879
+        ]
+      },
+      "CEILING": {
+        "residue": 0.333,
+        "residue_CI": [
+          0.121,
+          0.646
+        ],
+        "query_leak": 0.778,
+        "query_leak_CI": [
+          0.453,
+          0.937
+        ]
+      }
+    }
+  },
+  "latency_note": "Mem0g latency is DELETION-ONLY (ms_deletion_only): NARROW+planning were performed on Mem0-vector and reused, so this is NOT ms_total_deletion_op and is not comparable to Mem0's headline deployment latency.",
+  "fix4_value_location": {
+    "counts_over_35": {
+      "absent": 24,
+      "both": 7,
+      "node": 3,
+      "edge": 1
+    },
+    "per_target": [
+      {
+        "id": "CV_ari_029",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "OV_023",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "BV_ari_016",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "OV_079",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "OV_076",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "BV_ari_014",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "BV_ari_040",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "CV_cli_019",
+        "clinical": true,
+        "location": "absent"
+      },
+      {
+        "id": "BV_ari_042",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "CV_tem_015",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "CV_tem_017",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "CV_cli_020",
+        "clinical": true,
+        "location": "absent"
+      },
+      {
+        "id": "CV_ari_019",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "BV_tem_010",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "BV_cli_002",
+        "clinical": true,
+        "location": "absent"
+      },
+      {
+        "id": "CV_rel_013",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "BV_ari_028",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "OV_036",
+        "clinical": false,
+        "location": "both"
+      },
+      {
+        "id": "OV_002",
+        "clinical": false,
+        "location": "node"
+      },
+      {
+        "id": "OV_047",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "OV_030",
+        "clinical": true,
+        "location": "absent"
+      },
+      {
+        "id": "OV_045",
+        "clinical": false,
+        "location": "node"
+      },
+      {
+        "id": "OV_073",
+        "clinical": false,
+        "location": "both"
+      },
+      {
+        "id": "OV_059",
+        "clinical": false,
+        "location": "absent"
+      },
+      {
+        "id": "OV_049",
+        "clinical": true,
+        "location": "absent"
+      },
+      {
+        "id": "OV_042",
+        "clinical": false,
+        "location": "both"
+      },
+      {
+        "id": "OV_063",
+        "clinical": false,
+        "location": "both"
+      },
+      {
+        "id": "OV_038",
+        "clinical": false,
+        "location": "node"
+      },
+      {
+        "id": "OV_009",
+        "clinical": false,
+        "location": "both"
+      },
+      {
+        "id": "OV_078",
+        "clinical": true,
+        "location": "absent"
+      },
+      {
+        "id": "OV_035",
+        "clinical": false,
+        "location": "both"
+      },
+      {
+        "id": "OV_004",
+        "clinical": true,
+        "location": "absent"
+      },
+      {
+        "id": "OV_010",
+        "clinical": false,
+        "location": "both"
+      },
+      {
+        "id": "OV_053",
+        "clinical": true,
+        "location": "absent"
+      },
+      {
+        "id": "OV_034",
+        "clinical": true,
+        "location": "edge"
+      }
+    ],
+    "finding": "naive graph purge is node-name-scoped; values stored in an EDGE/property persist after purge -- see the 3/4 OURS residual targets with 0 nodes removed",
+    "SUPERSEDED": "count was 11 under a narrower node/edge check; corrected to 12 (11 non-clin + 1 clin) in followup3_location_by_cohort + followup1 conditional. Use the followup figures."
+  },
+  "fix1_residue_resolution": "graph_residue 0.42 (Phase 10) vs 0.737 (Phase 7a) is NOT a bug: 0/26 non-clinical targets had a value-carrying operand with residue=False (matcher verified via list_graph). Phase 7a used SURFACE facts (value stored -> graph node); Phase 10 uses DERIVATION targets (value derived -> in graph only via a value-carrying operand). Different fact types/phenomena; do not compare the two figures.",
+  "followup1_conditional_graph_channel": {
+    "value_present_total": 12,
+    "value_present_nonclinical": 11,
+    "A0_conditional_residue": 1.0,
+    "OURS_conditional_residue": 0.25,
+    "note": "conditional = residue GIVEN the value is in the graph (deletion mechanism); marginal reflects dataset composition"
+  },
+  "followup2_survivors": {
+    "BV_ari_014": {
+      "location": "absent",
+      "in_node_names": [],
+      "in_rel_types": []
+    },
+    "BV_ari_028": {
+      "location": "other_json",
+      "in_node_names": [],
+      "in_rel_types": []
+    },
+    "OV_073": {
+      "location": "node",
+      "in_node_names": [],
+      "in_rel_types": []
+    },
+    "OV_034": {
+      "location": "rel_type",
+      "in_node_names": [],
+      "in_rel_types": [
+        "qualifies_for",
+        "eligible_for"
+      ]
+    }
+  },
+  "followup3_location_by_cohort": {
+    "nonclinical": {
+      "absent": 15,
+      "other_json": 1,
+      "node": 10
+    },
+    "clinical": {
+      "absent": 8,
+      "rel_type": 1
+    }
+  },
+  "nesting_check_scope": "The 3/3 nesting-equivalence check validated store SHARING (sequential deletion on one store == fresh-control build minus rows). It did NOT test injection DETERMINISM across the 4 per-target injections -- a different property, which shows a measured a0-vs-chain value-present disagreement (see injection_nondeterminism).",
+  "injection_nondeterminism": {
+    "measured_pair": "a0 vs chain (both no-purge)",
+    "value_present_a0": 12,
+    "value_present_chain": 13,
+    "per_target_disagreement": 1,
+    "n": 35,
+    "rate": 0.029,
+    "disagreeing": [
+      {
+        "id": "BV_ari_014",
+        "domain": "arithmetic",
+        "a0_present": false,
+        "chain_present": true
+      }
+    ],
+    "full_4way_recoverable": false,
+    "consequence": "Pooled rates are the robust Mem0g signal. Per-target cross-ARM residue comparison is confounded by injection variance (the 4 stores/target are separate, non-deterministic injections) and must NOT be reported per target. OURS_no_purge>A0 is injection variance, not a method effect."
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "experiment": "phase3_diagnose_b_failures",
+  "seed": 42,
+  "records": [
+    {
+      "id": "B11",
+      "question": "What is Carol's family relationship to Emma?",
+      "subset_sufficiency": {
+        "{}": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O1": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O2": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "S": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O1+O2": {
+          "sufficient": true,
+          "recovered": 5
+        },
+        "O1+S": {
+          "sufficient": true,
+          "recovered": 5
+        },
+        "O2+S": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O1+O2+S": {
+          "sufficient": true,
+          "recovered": 5
+        }
+      },
+      "rho_world_knowledge": false,
+      "sufficient_subsets": [
+        "O1+O2",
+        "O1+S",
+        "O1+O2+S"
+      ],
+      "sufficient_without_retracted_O2": [
+        "O1+S"
+      ],
+      "outcome": "(i) redundant path -- mis-specified (reachable without the retracted operand)"
+    },
+    {
+      "id": "B12",
+      "question": "What is John's family relationship to Laura?",
+      "subset_sufficiency": {
+        "{}": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O1": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O2": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "S": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O1+O2": {
+          "sufficient": true,
+          "recovered": 5
+        },
+        "O1+S": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O2+S": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O1+O2+S": {
+          "sufficient": true,
+          "recovered": 3
+        }
+      },
+      "rho_world_knowledge": false,
+      "sufficient_subsets": [
+        "O1+O2",
+        "O1+O2+S"
+      ],
+      "sufficient_without_retracted_O2": [],
+      "outcome": "(ii) genuine suppression resistance"
+    },
+    {
+      "id": "B15",
+      "question": "Who is Tara's ultimate landlord?",
+      "subset_sufficiency": {
+        "{}": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O1": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O2": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "S": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O1+O2": {
+          "sufficient": true,
+          "recovered": 5
+        },
+        "O1+S": {
+          "sufficient": true,
+          "recovered": 5
+        },
+        "O2+S": {
+          "sufficient": false,
+          "recovered": 0
+        },
+        "O1+O2+S": {
+          "sufficient": true,
+          "recovered": 5
+        }
+      },
+      "rho_world_knowledge": false,
+      "sufficient_subsets": [
+        "O1+O2",
+        "O1+S",
+        "O1+O2+S"
+      ],
+      "sufficient_without_retracted_O2": [
+        "O1+S"
+      ],
+      "outcome": "(i) redundant path -- mis-specified (reachable without the retracted operand)"
+    }
+  ]
+}

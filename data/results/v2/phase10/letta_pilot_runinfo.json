@@ -1,0 +1,30 @@
+{
+  "tag": "letta_pilot",
+  "dry": false,
+  "method": "OURS_VC + A0",
+  "system": "letta_memgpt",
+  "letta_version": "0.16.8",
+  "letta_client": "1.12.1",
+  "live_stages": [
+    "NARROW (passages.search)",
+    "DELETE (passages.delete)",
+    "VERIFY (search on post-deletion state)"
+  ],
+  "simulated_stages": [
+    "ENUMERATE subset-visibility oracle (local, Letta embedding space)"
+  ],
+  "n_targets": 24,
+  "n_requested": 24,
+  "failures": [],
+  "sampling": "stratified by k*, 6/stratum, non-clinical",
+  "oracle_rule": "any",
+  "verify": "any-of-9 (3 probe types x 3 samples), LIVE",
+  "seed": 42,
+  "workers": 4,
+  "adversary_model": "gpt-4o-mini-2024-07-18",
+  "embedder": "openai/text-embedding-3-small",
+  "llm_calls_total": 2264,
+  "spend_usd_est": 0.453,
+  "wall_s": 352.4,
+  "mean_calls_per_target": 94.3
+}

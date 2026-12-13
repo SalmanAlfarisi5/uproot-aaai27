@@ -1,0 +1,60 @@
+{
+  "checkpoint": "8b_corrections",
+  "item1_decision_rule_mismatch": {
+    "rules_confirmed_from_code": {
+      "oracle_sufficient": "majority of k=3: need=k//2+1=2, sufficient = recovered>=2 (discovery/oracle.py:102,115)",
+      "verify_leak": "any of 9: leak = max_rate>0 = some probe type has >=1/3 over 3 types x 3 samples (discovery/pipeline.py:216-217)"
+    },
+    "detection_prob_by_rule": "maj3(p)=3p^2-2p^3 ; any9(p)=1-(1-p)^9",
+    "per_failure_target_full_pool_P": [
+      0.1,
+      0.25,
+      0.95,
+      0.95,
+      0.9,
+      0.75,
+      0.85
+    ],
+    "mean_over_7_failures": {
+      "oracle_majority3_detects": 0.7,
+      "RULE_attributable_miss": 0.23,
+      "residual_sampling_noise": 0.07
+    },
+    "three_way_split_of_item1_discovery_error": {
+      "search_difficulty": "~0.30 (mock/perfect oracle still misses at low budget)",
+      "decision_rule_mismatch": "DOMINANT part of the ~0.20 'noise' gap (~0.23 of failures) -- majority-3 under-detects vs any-9 at the operating P",
+      "residual_sampling_noise": "small (~0.07)"
+    },
+    "headline_change": "from 'the oracle is noisy' to 'discovery is limited by a deliberately CHEAPER, less-sensitive detector (majority-of-3) than verification (any-of-9)'. Fixable by aligning the rules at higher cost.",
+    "justification": "discovery needs a POINT ESTIMATE to guide search (cheap, majority-3); verification needs CONSERVATISM for a safety claim (sensitive, any-9). A deployed system could align them (raise discovery's sensitivity) at higher cost."
+  },
+  "item3_escalate_fn_correction": {
+    "committed_value_was": 0.119,
+    "committed_error": "used (1-0.6)^3 = 0.064 (treated 3 probe TYPES as the unit) -- conservative-by-fiat, NOT derived",
+    "derived_with_any_of_9_at_P0.6": {
+      "fn_prob_per_target": 0.000262,
+      "expected_fn_over_61": 0.016,
+      "adjusted_leak": 0.074
+    },
+    "why_fn_is_really_near_zero": "kept-at-A2 targets are those where A2 DELETED the value -> P(recover)~=0 -> 0/9 is CORRECT, not a false negative",
+    "crux": "the unmeasured P-distribution of the 61 kept targets. FN only matters if many have MODERATE P: P=0.1 -> (0.9)^9=0.387, P=0.3 -> 0.040, P=0.5 -> 0.002",
+    "honest_conclusion": "ESCALATE leak ~= 0.074; a rigorous bound needs the P-distribution of kept targets (the ~$1 k=5 validation, deferred). The committed 0.119 is retracted as unjustified."
+  },
+  "distraction_tradeoff_retraction": {
+    "asserted": "a larger NARROW cutoff re-introduces adversary distraction that negates the recall gain (asserted by both parties)",
+    "measured_false": "item 5: cutoff 10->40 lifts coverage 0.00->0.20 and drops leak 0.50->0.40 (net positive) at 4x discovery cost -> recall gain OUTWEIGHS distraction",
+    "source": "item5_cutoff.json"
+  },
+  "item5_bottleneck_relocation": {
+    "finding": "Fixing retrieval does not fix discovery. Cutoff 10->40 lifts operand recall 0.56->0.94 at 4x cost, yet path coverage rises only 0.00->0.20 and leak only 0.50->0.40. The bottleneck RELOCATES from narrowing to ENUMERATE: a larger candidate pool enlarges the search space faster than the probe budget can cover it.",
+    "converges_with": "provenance counterfactual (85% of OURS cost is ENUMERATE) -- same conclusion from two directions",
+    "rq1_narrative": "black-box discovery does not scale by tuning retrieval -> memory systems should maintain derivation provenance at write time",
+    "source": "item5_cutoff.json + checkpoint8_free.json B"
+  },
+  "disjointness_over_read_retraction": {
+    "claimed": "CHECKPOINT-9: 'mem0g and vector query-leaks are disjoint, so the graph surfaces ~6 DIFFERENT values' -> softened claim (a) to 'do not claim no query recovery'",
+    "evidence": "P(overlap=0) hypergeometric with N=43,K=6,n=5 = 0.453; expected overlap 0.70. Zero overlap is the most likely single outcome under chance. Rates 0.105[.05,.21] vs 0.089[.04,.19] indistinguishable.",
+    "corrected": "claim (a) restored UNMODIFIED: graph adds no MEASURABLE query-visible recovery; ~0.60 retained-but-query-invisible is the graph-specific exposure",
+    "retraction_number": 4
+  }
+}

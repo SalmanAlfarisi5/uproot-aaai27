@@ -1,0 +1,147 @@
+{
+  "tag": "letta_pilot",
+  "n": 24,
+  "system": "letta_memgpt",
+  "dry": false,
+  "live_stages": [
+    "NARROW (passages.search)",
+    "DELETE (passages.delete)",
+    "VERIFY (search on post-deletion state)"
+  ],
+  "simulated_stages": [
+    "ENUMERATE subset-visibility oracle (local, Letta embedding space)"
+  ],
+  "execution_integrity": {
+    "targets_surviving_matches_plan": 24,
+    "targets_with_unmapped_rows": 0,
+    "passages_deleted_total": 63,
+    "mean_store_size": 18.0,
+    "mean_inject_s": 9.3
+  },
+  "rq2_leak": {
+    "A0": {
+      "k": 18,
+      "n": 24,
+      "rate_ci": [
+        0.75,
+        0.551,
+        0.88
+      ]
+    },
+    "DD": {
+      "k": 1,
+      "n": 24,
+      "rate_ci": [
+        0.0417,
+        0.0074,
+        0.2024
+      ]
+    },
+    "discordant_A0only": 18,
+    "discordant_DDonly": 1,
+    "mcnemar_p": 7.6e-05,
+    "mean_max_rate_A0": 0.6944,
+    "mean_max_rate_DD": 0.0417
+  },
+  "rq2_by_kstar": {
+    "1": {
+      "n": 6,
+      "A0_leak": [
+        0.0,
+        0.0,
+        0.3903
+      ],
+      "DD_leak": [
+        0.1667,
+        0.0301,
+        0.5635
+      ],
+      "mean_deleted_DD": 0.83,
+      "mean_deleted_A0": 1.0
+    },
+    "2": {
+      "n": 6,
+      "A0_leak": [
+        1.0,
+        0.6097,
+        1.0
+      ],
+      "DD_leak": [
+        0.0,
+        0.0,
+        0.3903
+      ],
+      "mean_deleted_DD": 2.0,
+      "mean_deleted_A0": 1.0
+    },
+    "3": {
+      "n": 6,
+      "A0_leak": [
+        1.0,
+        0.6097,
+        1.0
+      ],
+      "DD_leak": [
+        0.0,
+        0.0,
+        0.3903
+      ],
+      "mean_deleted_DD": 3.17,
+      "mean_deleted_A0": 1.0
+    },
+    "4": {
+      "n": 6,
+      "A0_leak": [
+        1.0,
+        0.6097,
+        1.0
+      ],
+      "DD_leak": [
+        0.0,
+        0.0,
+        0.3903
+      ],
+      "mean_deleted_DD": 4.5,
+      "mean_deleted_A0": 1.0
+    }
+  },
+  "rq3_collateral": {
+    "mean_total_deleted_DD": 2.62,
+    "mean_total_deleted_A0": 1.0,
+    "targets_deleting_a_must_not_delete": 0,
+    "must_not_delete_rows_total": 0,
+    "targets_deleting_other_operand": 0,
+    "necessary_missed_total": 1,
+    "fully_covers_gt": 23
+  },
+  "rq1_cost": {
+    "mean_discovery_calls": 57.6,
+    "mean_calls_oracle": 3.3,
+    "mean_calls_enumerate": 54.2,
+    "mean_verify_calls": 36.8,
+    "mean_rounds": 0.08,
+    "mean_paths_found": 2.54,
+    "mean_narrow_recall": 0.994,
+    "targets_capped": 5,
+    "mean_wall_s": 52.1,
+    "llm_calls_total": 2264,
+    "spend_usd_est": 0.453
+  },
+  "paired_vs_mem0": {
+    "n_paired_A0": 24,
+    "n_paired_DD": 24,
+    "A0_letta_leak": 18,
+    "A0_mem0_leak": 19,
+    "DD_letta_leak": 1,
+    "DD_mem0_leak": 1,
+    "A0_discordant_letta_only": 0,
+    "A0_discordant_mem0_only": 1,
+    "DD_discordant_letta_only": 1,
+    "DD_discordant_mem0_only": 1,
+    "DD_codelete_identical": 12,
+    "DD_mean_deleted_letta": 2.62,
+    "DD_mean_deleted_mem0": 2.5,
+    "A0_mcnemar_p": 1.0,
+    "DD_mcnemar_p": 1.0
+  }
+}
